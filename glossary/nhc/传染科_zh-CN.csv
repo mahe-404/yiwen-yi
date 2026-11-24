@@ -1,0 +1,780 @@
+source,target,tgt_lng
+type I leprosy reaction,I型麻风反应,zh-CN
+type II leprosy reaction,II型麻风反应,zh-CN
+group A,A族链球菌败血症,zh-CN
+group B,B族链球菌败血症,zh-CN
+group D,D族链球菌败血症,zh-CN
+O'nyong-nyong fever,阿良良热,zh-CN
+amoebiasis,阿米巴病,zh-CN
+amoebic colitis,阿米巴肠炎,zh-CN
+amoebic liver abscess,阿米巴肝脓肿,zh-CN
+amoebic infection,阿米巴感染,zh-CN
+amoebic balanitis,阿米巴龟头炎,zh-CN
+amoebic seminal vesiculitis,阿米巴精囊炎,zh-CN
+amoebic cystitis,阿米巴膀胱炎,zh-CN
+Ebola hemorrhagic fever,埃博拉出血热,zh-CN
+schistosomiasis haematobium,埃及血吸虫病,zh-CN
+AIDS with virus infection,艾滋病伴病毒感染,zh-CN
+AIDS with Burkitt lymphoma,艾滋病伴伯基特淋巴瘤,zh-CN
+AIDS with multiple infection,艾滋病伴多发性感染,zh-CN
+AIDS with non-Hodgkin lymphoma,艾滋病伴非霍奇金淋巴瘤,zh-CN
+AIDS with mycobacterial infection,艾滋病伴分枝杆菌感染,zh-CN
+AIDS with parasitic disease,艾滋病伴寄生虫病,zh-CN
+AIDS with cytomegalovirus infection,艾滋病伴巨细胞病毒感染,zh-CN
+AIDS with Kaposi's sarcoma,艾滋病伴卡波西肉瘤,zh-CN
+AIDS with candidosis,艾滋病伴念珠菌病,zh-CN
+AIDS with bacterial infection,艾滋病伴细菌感染,zh-CN
+AIDS with mycosis,艾滋病伴真菌病,zh-CN
+Oropouche virus disease,奥罗普切病毒病,zh-CN
+Australian encephalitis,澳大利亚脑炎,zh-CN
+babesiasis,巴贝虫病,zh-CN
+pasteurella septicemia,巴斯德菌败血症,zh-CN
+pasteurellosis,巴斯德菌病,zh-CN
+Brazilian purpuric fever,巴西紫癜热,zh-CN
+diphtheria,白喉,zh-CN
+diphtheritic laryngotracheitis,白喉性喉气管炎,zh-CN
+diphtheritic myocarditis,白喉性心肌炎,zh-CN
+candida albicans infection,白念珠菌感染,zh-CN
+leukoencephalitis,白质脑炎,zh-CN
+pertussis,百日咳,zh-CN
+Bordetella pertussis,百日咳鲍特菌,zh-CN
+pertussis pneumonia,百日咳肺炎,zh-CN
+septicemia,败血症,zh-CN
+spotted leprosy,斑点样麻风,zh-CN
+bancroftian filariasis,斑氏丝虫病,zh-CN
+filariasis bancrofti,斑氏丝虫病,zh-CN
+maculoanesthetic leprosy,斑疹伤寒型麻风,zh-CN
+lobomycosis,瘢痕疙瘩性芽生菌病,zh-CN
+Acinetobacter baumannii infection,鲍曼不动杆菌感染,zh-CN
+bacillary dysentery due to Shigella boydii,鲍氏志贺菌菌性痢疾,zh-CN
+fulminant epidemic cerebrospinal meningitis,暴发型流行性脑脊髓膜炎,zh-CN
+fulminant meningococcemia,暴发型脑膜炎球菌败血症,zh-CN
+fulminant meningococcal meningoencephalitis,暴发型脑膜炎球菌脑膜炎,zh-CN
+fulminant melioidosis,暴发性类鼻疽,zh-CN
+North Asian tick-borne typhus,北亚蜱传斑疹伤寒,zh-CN
+rhinovirus infection,鼻病毒感染,zh-CN
+accessory nasal cavity mucormycosis,鼻脑毛霉菌,zh-CN
+syngamiasis,比翼线虫病,zh-CN
+ABPA,变形杆菌肺炎,zh-CN
+viral hepatitis C,丙型病毒性肝炎,zh-CN
+hepatitis C virus antibody positivity,丙型肝炎病毒抗体阳性,zh-CN
+hepatitis C virus associated nephritis,丙型肝炎病毒相关性肾炎,zh-CN
+influenza C,丙型流行性感冒,zh-CN
+viral intestinal infection,病毒性肠道感染,zh-CN
+viral diarrhea,病毒性腹泻,zh-CN
+viral encephalomyelitis,病毒性脑脊髓炎,zh-CN
+viral nephritis,病毒性肾炎,zh-CN
+allescheriasis boydii,波氏阿利什利霉病,zh-CN
+disseminated paracoccidioidomycosis,播散性副球孢子菌病,zh-CN
+disseminated histoplasmosis capsulati,播散性荚膜组织胞浆菌病,zh-CN
+disseminated nocardiosis,播散性诺卡菌病,zh-CN
+disseminated penicilliosis,播散性青霉菌病,zh-CN
+disseminated aspergillosis,播散性曲霉病,zh-CN
+disseminated varicella,播散性水痘,zh-CN
+disseminated blastomycosis,播散性芽生菌病,zh-CN
+disseminated fungal infection,播散性真菌感染,zh-CN
+human bocavirus infection,博卡病毒感染,zh-CN
+acinetobacter septicemia,不动杆菌败血症,zh-CN
+Brucella meningitis,布鲁氏菌脑膜炎,zh-CN
+trypanosoma brucei Gambiense trypanosomiasis,布氏冈比亚锥虫病,zh-CN
+fasciolopsis buski,布氏姜片虫病,zh-CN
+chilero ulcer,采胶工溃疡,zh-CN
+pilonidal abscess,藏毛脓肿,zh-CN
+toxigenic diarrhea,产毒性腹泻,zh-CN
+obstetric tetanus,产科破伤风,zh-CN
+hymenolepiasis diminuta,长膜壳绦虫病,zh-CN
+long-term irregular fever,长期不规则发热,zh-CN
+enterotoxigenic Escherichia coli infection,肠产毒性大肠埃希菌感染,zh-CN
+enterohemorrhagic Escherichia coli infection,肠出血性大肠埃希菌感染,zh-CN
+enterovirus encephalitis,肠道病毒性脑炎,zh-CN
+enteropathogenic Escherichia coli infection,肠道病原性大肠埃希菌感染,zh-CN
+enteric Escherichia coli infection,肠道大肠埃希菌感染,zh-CN
+protozoal intestinal infection,肠道原虫感染,zh-CN
+intestinal parasitic abscess,肠寄生虫性脓肿,zh-CN
+enteroinvasive Escherichia coli infection,肠侵袭性大肠埃希菌感染,zh-CN
+extraintestinal Yersiniosis,肠外耶尔森菌病,zh-CN
+intestinal trematodiasis,肠吸虫病,zh-CN
+filariasis due to Mansoniella perstans,常现曼森丝虫病,zh-CN
+urban yellow fever,城市型黄热病,zh-CN
+vector-borne parasitosis,虫媒寄生虫病,zh-CN
+hemorrhagic measles,出血性麻疹,zh-CN
+hemorrhagic gastritis,出血性胃炎,zh-CN
+hemorrhagic pancreatitis,出血性胰腺炎,zh-CN
+traumatic myiasis,创伤性蝇蛆病,zh-CN
+pituitary infection due to mold,垂体霉菌感染,zh-CN
+pure neuritic leprosy,纯神经炎麻风,zh-CN
+chancre of lip,唇下疳,zh-CN
+dientamoebiasis fragilis,脆弱双核阿米巴病,zh-CN
+cerebral cryptococcosis,大脑隐球菌病,zh-CN
+sequelae of herpes zoster,带状疱疹后遗症,zh-CN
+herpes zoster sciatica,带状疱疹性坐骨神经痛,zh-CN
+erysipelothrix septicemia,丹毒丝菌败血症,zh-CN
+herpes simplex virus vesicular dermatitis,单纯疱疹病毒性水疱皮炎,zh-CN
+herpes simplex virus ophthalmia,单纯疱疹病毒性眼炎,zh-CN
+herpes simplex virus keratitis,单纯疱疹病毒性角膜炎,zh-CN
+Listeria monocytogenes septicemia,单核细胞增多李斯特菌败血症,zh-CN
+biliary giardiasis,胆道贾第虫病,zh-CN
+bile reflux gastritis,胆汁反流性胃炎,zh-CN
+dengue hemorrhagic fever,登革出血热,zh-CN
+dengue shock syndrome,登革休克综合征,zh-CN
+filariasis due to brugia timori,帝汶丝虫病,zh-CN
+viral hepatitis D,丁型病毒性肝炎,zh-CN
+histoplasmosis duboisii,杜波组织胞浆菌病,zh-CN
+abortive plague,额外肠梗阻性腹绞痛,zh-CN
+echinococcosis multilocularis,多房棘球蚴病,zh-CN
+Omsk hemorrhagic fever,鄂木斯克出血热,zh-CN
+multisystem inflammatory syndrome in children,儿童多系统炎症综合征,zh-CN
+auricular aspergillosis,耳曲霉病,zh-CN
+severe fever with thrombocytopenia syndrome,发热伴血小板减少综合征,zh-CN
+generalized herpes zoster,泛发性带状疱疹,zh-CN
+atypical mycobacteriosis,非典型分枝杆菌病,zh-CN
+atypical measles,非典型麻疹,zh-CN
+nontuberculous mycobacterial disease,非结核分枝杆菌病,zh-CN
+nontuberculous mycobacterial lung disease,非结核分枝杆菌感染肺病,zh-CN
+pulmonary echinococcosis multilocularis,肺多房棘球蚴病,zh-CN
+pneumonic plague,肺鼠疫,zh-CN
+pulmonary anthrax,肺炭疽,zh-CN
+pulmonary tularemia,肺土拉菌病,zh-CN
+extrapulmonary nontuberculous mycobacterial disease,肺外非结核分枝杆菌病,zh-CN
+extrapulmonary mycobacterium kansasii disease,肺外堪萨斯分枝杆菌病,zh-CN
+extrapulmonary mycobacteria avium-intracellulare disease,肺外鸟-胞内分枝杆菌病,zh-CN
+extrapulmonary mycobacterium abscessus disease,肺外脓肿分枝杆菌病,zh-CN
+Klebsiella pneumoniae infection,肺炎克雷伯菌感染,zh-CN
+septicemia due to streptococcus pneumoniae,肺炎链球菌败血症,zh-CN
+pneumococcal infection,肺炎球菌感染,zh-CN
+pulmonary fungal infection,肺真菌感染,zh-CN
+cellulocutaneous plague,蜂窝织皮下型鼠疫,zh-CN
+parazoonosis,附红细胞体病,zh-CN
+recurrent case,复发病例,zh-CN
+Brill-Zinsser disease,复发性斑疹伤寒,zh-CN
+whooping cough due to Bordetella parapertussis,副百日咳鲍特菌百日咳,zh-CN
+paravaccinia,副痘,zh-CN
+parainfluenza virus infection,副流感病毒感染,zh-CN
+paratyphoid fever,副伤寒,zh-CN
+paratyphoid C,副伤寒丙,zh-CN
+paratyphoid A,副伤寒甲,zh-CN
+paratyphoid B,副伤寒乙,zh-CN
+abdominal angiostrongyliasis,腹部管圆线虫病,zh-CN
+abdominal tularemia,腹部土拉菌病,zh-CN
+retroperitoneal abscess,腹腔后脓肿,zh-CN
+ascites typical schistosomiasis,腹水型血吸虫病,zh-CN
+diarrhea,腹泻,zh-CN
+hepatic actinomycosis,肝放线菌病,zh-CN
+hepatic aspergillosis,肝曲霉病,zh-CN
+gonococcal infection of anus,肛门淋球菌感染,zh-CN
+chlamydial infection of anus,肛门衣原体感染,zh-CN
+highly active anti-retroviral therapy,高效抗逆转录病毒治疗,zh-CN
+HAART,高效抗逆转录病毒治疗,zh-CN
+toxoplasma chorioretinitis,弓形虫脉络膜视网膜炎,zh-CN
+toxoplasma myocarditis,弓形虫心肌炎,zh-CN
+echinococcosis multilocularis of bone,骨多房棘球蚴病,zh-CN
+echinococcus multilocularis infection of bone,骨多房棘球蚴感染,zh-CN
+skeleton echinococcosis,骨棘球蚴病,zh-CN
+pelvicrectal abscess,骨盆直肠窝脓肿,zh-CN
+echinococcosis granulosis of bone,骨细粒棘球蚴病,zh-CN
+metacestode of E.granulosus infection of bone,骨细粒棘球蚴感染,zh-CN
+Coronavirus-229E pneumonia,冠状病毒-229E肺炎,zh-CN
+Coronavirus-HKU1 pneumonia,冠状病毒-HKU1肺炎,zh-CN
+Coronavirus-NL63 pneumonia,冠状病毒-NL63肺炎,zh-CN
+Coronavirus-OC43 pneumonia,冠状病毒-OC43肺炎,zh-CN
+coronavirus infection,冠状病毒感染,zh-CN
+Hantavirus pulmonary syndrome,汉坦病毒肺综合征,zh-CN
+blackwater fever,黑尿热,zh-CN
+post-kala-azar dermal leishmaniasis,黑热病后皮肤利什曼病,zh-CN
+microsporis nigra,黑色小孢子菌病,zh-CN
+metagonimiasis yokogawai,横川后殖吸虫病,zh-CN
+opisthorchiasis,后睾吸虫病,zh-CN
+metastrongylosis,后圆线虫病,zh-CN
+metagonimiasis,后殖吸虫病,zh-CN
+acute bronchiolitis of respiratory syncytial virus,呼吸道合胞病毒性急性细支气管炎,zh-CN
+clonorchiasis sinensis,华支睾吸虫病,zh-CN
+purulent sinusitis,化脓性鼻窦炎,zh-CN
+necrotizing lymphadenitis,坏死性淋巴结炎,zh-CN
+necrotizing pancreatitis,坏死性胰腺炎,zh-CN
+mixed leprosy,混合型麻风,zh-CN
+opportunistic parasitosis,机会性寄生虫病,zh-CN
+gonococcal infection of musculoskeletal system,肌肉骨骼系统淋球菌感染,zh-CN
+Guillain-Barré syndrome,吉兰-巴雷综合征,zh-CN
+acute hepatitis C,急性丙型肝炎,zh-CN
+acute hemorrhagic pancreatitis,急性出血性胰腺炎,zh-CN
+acute pulmonary histoplasmosis capsulati,急性肺荚膜组织胞浆菌病,zh-CN
+acute and fulminant melioidosis,急性和暴发性类鼻疽,zh-CN
+acute necrotizing enteritis,急性坏死性肠炎,zh-CN
+acute icteric hepatitis A,急性黄疸型甲型肝炎,zh-CN
+acute ascaris lumbricoides pneumonia,急性蛔蚴性肺炎,zh-CN
+acute ascaris pneumonia,急性蛔蚴性肺炎,zh-CN
+acute hepatitis A,急性甲型肝炎,zh-CN
+acute melioidosis,急性类鼻疽,zh-CN
+acute paralytic poliomyelitis,急性麻痹性脊髓灰质炎,zh-CN
+acute meningococcal septicaemia,急性脑膜炎球菌败血症,zh-CN
+acute Chagas' disease,急性恰加斯病,zh-CN
+acute human immunodeficiency virus infection,急性人类免疫缺陷病毒感染,zh-CN
+acute anicteric hepatitis A,急性无黄疸型甲型肝炎,zh-CN
+acute schistosomiasis,急性血吸虫病,zh-CN
+acute hepatitis B,急性乙型肝炎,zh-CN
+acute cholestatic hepatitis A,急性淤胆型甲型肝炎,zh-CN
+acanthamoeba keratitis,棘阿米巴角膜炎,zh-CN
+echinostomiasis,棘口吸虫病,zh-CN
+secondary infection of echinococcosis,棘球蚴病继发感染,zh-CN
+echinococcus cyst break,棘球蚴囊肿破裂,zh-CN
+acanthocephaliasis,棘头虫病,zh-CN
+spinal cord cysticercosis,脊髓囊尾蚴病,zh-CN
+parasitic disease,寄生虫病,zh-CN
+parasitic uveitis,寄生虫性葡萄膜炎,zh-CN
+parasitic anterior chamber cyst,寄生虫性前房囊肿,zh-CN
+parasite retinal cyst,寄生虫性视网膜囊肿,zh-CN
+histoplasmosis capsulati,荚膜组织胞浆菌病,zh-CN
+influenza A (H₁N₁) flu,甲型H₁N₁流感,zh-CN
+influenza A (H₉N₂) flu,甲型H₉N₂流感,zh-CN
+influenza A,甲型流行性感冒,zh-CN
+schistosomiasis intercalata,间插血吸虫病,zh-CN
+tertian malaria with rupture of spleen,间日疟伴脾破裂,zh-CN
+clostridium difficile associated colitis,艰难梭菌相关性结肠炎,zh-CN
+CDAC,艰难梭菌相关性结肠炎,zh-CN
+zygomycosis,接合菌病,zh-CN
+balantidiasis coli,结肠小袋纤毛虫病,zh-CN
+colonic granulomatous proliferation of schistosomiasis,结肠增殖型血吸虫病,zh-CN
+latent tuberculosis infection,结核分枝杆菌潜伏感染,zh-CN
+tuberculous sacroiliitis,结核性骶髂关节炎,zh-CN
+tuberculous polyserositis,结核性多浆膜炎,zh-CN
+tuberculous perianal abscess,结核性肛门周围脓肿,zh-CN
+tuberculous cervicitis,结核性宫颈炎,zh-CN
+tuberculous scleritis,结核性巩膜炎,zh-CN
+tuberculous osteomyelitis,结核性骨髓炎,zh-CN
+tuberculous osteitis,结核性骨炎,zh-CN
+tuberculous spondylitis,结核性脊椎炎,zh-CN
+tuberculous tenosynovitis,结核性腱鞘炎,zh-CN
+tuberculous erythema nodosum,结核性结节性红斑,zh-CN
+tuberculous coxitis,结核性髋关节炎,zh-CN
+tuberculous dacryocystitis,结核性泪囊炎,zh-CN
+tuberculous chorioretinitis,结核性脉络膜视网膜炎,zh-CN
+tuberculous tracheitis,结核性气管炎,zh-CN
+tuberculous mastoiditis,结核性乳突炎,zh-CN
+tuberculous pyelonephritis,结核性肾盂肾炎,zh-CN
+tuberculous pyelitis,结核性肾盂炎,zh-CN
+tuberculous pericarditis,结核性心包炎,zh-CN
+tuberculous pleural effusion,结核性胸腔积液,zh-CN
+tuberculous endophthalmitis,结核性眼内炎,zh-CN
+tuberculous dactylitis,结核性指/趾炎,zh-CN
+Staphylococcus aureus septicemia,金黄色葡萄球菌败血症,zh-CN
+infiltrative pulmonary tuberculosis,浸润型肺结核,zh-CN
+advanced megasplenia schistosomiasis,巨脾型血吸虫病,zh-CN
+cytomegalovirus enteritis,巨细胞病毒性肠炎,zh-CN
+cytomegalovirus esophagitis,巨细胞病毒性食管炎,zh-CN
+Moraxella catarrhalis infection,卡他莫拉菌感染,zh-CN
+Kyasanur forest disease,凯萨努努森林病,zh-CN
+pulmonary disease due to Mycobacterium kansasii,堪萨斯分枝杆菌肺病,zh-CN
+antimony-resistant case,抗锑病例,zh-CN
+Colorado tick fever,科罗拉多蜱传热,zh-CN
+Klebsiella septicemia,克雷伯菌败血症,zh-CN
+Crimean hemorrhagic fever,克里米亚出血热,zh-CN
+oral trichomonas infection,口腔毛滴虫感染,zh-CN
+rabies,狂犬病,zh-CN
+ulceroglandular tularemia,溃疡腺型土拉菌病,zh-CN
+diphyllobothriasis latum,阔节裂头绦虫病,zh-CN
+eurytremiasis,阔盘吸虫病,zh-CN
+Lassa fever,拉沙热,zh-CN
+giardiasis lamblia,蓝氏贾第鞭毛虫病,zh-CN
+pertussis-like syndrome,类百日咳综合征,zh-CN
+Listerial septicemia,李斯特菌性败血症,zh-CN
+Listerial cerebral arteritis,李斯特菌性脑动脉炎,zh-CN
+Listerial meningoencephalitis,李斯特菌性脑膜脑炎,zh-CN
+Listerial meningitis,李斯特菌性脑膜炎,zh-CN
+Listerial endocarditis,李斯特菌性心内膜炎,zh-CN
+rickettsiosis,立克次体病,zh-CN
+rickettsial uveitis,立克次体葡萄膜炎,zh-CN
+dysentery,痢疾,zh-CN
+lophomonas blattarum disease,蠊缨滴虫病,zh-CN
+streptococcosis,链球菌病,zh-CN
+streptococcal infection,链球菌感染,zh-CN
+Rift valley fever,裂谷热,zh-CN
+lymphadenopathy,淋巴结病,zh-CN
+lymphatic filariasis,淋巴丝虫病,zh-CN
+gonococcal epididymitis,淋球菌附睾炎,zh-CN
+gonococcal infection,淋球菌感染,zh-CN
+gonococcal bursitis,淋球菌滑囊炎,zh-CN
+gonococcal female pelvic inflammatory disease,淋球菌女性盆腔炎性疾病,zh-CN
+gonococcal dermatitis,淋球菌皮炎,zh-CN
+gonococcal Bartholin gland abscess,淋球菌前庭大腺脓肿,zh-CN
+gonococcal vulvovaginitis,淋球菌外阴阴道炎,zh-CN
+gonococcal ophthalmia,淋球菌眼炎,zh-CN
+Haemophilus influenzae infection,流感嗜血杆菌感染,zh-CN
+mumps submandibular gland inflammation,流行性腮腺炎性颌下腺炎,zh-CN
+mumps encephalomyelitis,流行性腮腺炎性脑脊髓膜炎,zh-CN
+mumps myocarditis,流行性腮腺炎性心肌炎,zh-CN
+intracranial parasitic infection,颅内寄生虫感染,zh-CN
+rhodesiense trypanosomiasis,罗得西亚锥虫病,zh-CN
+Rocio virus disease,罗西奥病毒病,zh-CN
+sequelae of leprosy,麻风后遗症,zh-CN
+leprotic perforating plantar ulcer,麻风性穿孔足烂溃疡,zh-CN
+leprotic punctate keratitis,麻风性点状角膜炎,zh-CN
+leprotic choroiditis,麻风性脉络膜炎,zh-CN
+anesthetic leprosy,麻木型麻风,zh-CN
+measles pneumonia,麻疹肺炎,zh-CN
+measles keratoconjunctivitis,麻疹性角膜结膜炎,zh-CN
+measles meningitis,麻疹性脑膜炎,zh-CN
+measles encephalitis,麻疹性脑炎,zh-CN
+measles myocarditis,麻疹性心肌炎,zh-CN
+measles otitis media,麻疹性中耳炎,zh-CN
+filariasis malayi,马来丝虫病,zh-CN
+malaysia filariasis,马来丝虫病,zh-CN
+acariasis,螨病,zh-CN
+mansonielliasis,曼森丝虫病,zh-CN
+spirometrias mansoni,曼氏迭宫绦虫病,zh-CN
+sparganosis mansoni,曼氏裂头蚴病,zh-CN
+chronic pulmonary histoplasmosis capsulati,慢性肺荚膜组织胞浆菌病,zh-CN
+chronic pulmonary coccidioidomycosis,慢性肺球孢子菌病,zh-CN
+chronic icteric hepatitis C,慢性黄疸型丙肝,zh-CN
+chronic active Epstein-Barr virus infection,慢性活动性肝炎EB病毒感染,zh-CN
+chronic active hepatitis B,慢性活动性乙型肝炎,zh-CN
+chronic colonic schistosomiasis,慢性结肠血吸虫病,zh-CN
+chronic melioidosis,慢性类鼻疽,zh-CN
+chronic meningococcal septicaemia,慢性脑膜炎球菌败血症,zh-CN
+chronic mucocutaneous candidiasis,慢性皮肤黏膜念珠菌病,zh-CN
+chronic Chagas' disease,慢性恰加斯病,zh-CN
+chronic Chagas' disease with myocarditis,慢性恰加斯病伴心肌炎,zh-CN
+chronic persistent hepatitis B,慢性迁延型乙型肝炎,zh-CN
+chronic schistosomiasis,慢性血吸虫病,zh-CN
+trichomycosis,毛发真菌病,zh-CN
+syphilitic aneurysm,梅毒性动脉瘤,zh-CN
+syphilitic cirrhosis,梅毒性肝硬化,zh-CN
+syphilitic arthropathy,梅毒性关节病,zh-CN
+syphilitic heart disease,梅毒性心脏病,zh-CN
+syphilid,梅毒疹,zh-CN
+schistosomiasis mekongi,湄公血吸虫病,zh-CN
+genitourinary myiasis,泌尿生殖系统蝇蛆病,zh-CN
+immune reconstitution inflammatory syndrome,免疫重建炎症反应综合征,zh-CN
+IRIS,免疫重建炎症反应综合征,zh-CN
+methicillin-resistant Staphylococcus aureus infection,耐甲氧西林金黄色葡萄球菌感染,zh-CN
+methicillin-resistant coagulase-negative staphylococcus infection,耐甲氧西林凝固酶阴性葡萄球菌感染,zh-CN
+cysticercosis epilepsy,囊尾蚴病癫痫,zh-CN
+cerebral echinococcus multilocularis,脑多房棘球蚴病,zh-CN
+brain syphiloma,脑梅毒瘤,zh-CN
+meningococcal septicaemia,脑膜炎球菌败血症,zh-CN
+meningitic plague,脑膜脑炎鼠疫,zh-CN
+cerebral cysticercosis,脑囊尾蚴病,zh-CN
+cerebral nocardiosis,脑诺卡菌病,zh-CN
+cerebral trematodiasis,脑吸虫病,zh-CN
+cerebral schistosomiasis,脑型血吸虫病,zh-CN
+internal hirudiniasis,内部水肿病,zh-CN
+visceral leishmaniasis,内脏利什曼病,zh-CN
+Nipah virus disease,尼帕病毒病,zh-CN
+mucocutaneous bartonellosis,黏膜皮肤的巴尔通体病,zh-CN
+candidal balanitis,念珠菌龟头炎,zh-CN
+candidal angular cheilitis,念珠菌口角炎,zh-CN
+candidal urethritis,念珠菌尿道炎,zh-CN
+candidal vulvovaginitis,念珠菌外阴阴道炎,zh-CN
+candidal vaginitis,念珠菌阴道炎,zh-CN
+candidiasis of nail,念珠菌指甲炎,zh-CN
+candidiasis of toenail,念珠菌趾甲炎,zh-CN
+candidal otitis media,念珠菌中耳炎,zh-CN
+Mycobacterium avium-intracellulare pulmonary disease,鸟胞内分枝杆菌肺病,zh-CN
+urinary moniliasis,尿路念珠菌病,zh-CN
+septic arthritis,脓毒性关节炎,zh-CN
+Mycobacterium abscessus pulmonary disease,脓肿分枝杆菌肺病,zh-CN
+malaria relapse,疟疾复发,zh-CN
+Norwalk agents gastroenteritis,诺沃克组病毒性胃肠炎,zh-CN
+vesical schistosomiasis,膀胱血吸虫病,zh-CN
+herpes,疱疹,zh-CN
+herpes virus tonsillitis,疱疹病毒性扁桃体炎,zh-CN
+herpes virus dermatitis of eyelid,疱疹病毒性睑皮炎,zh-CN
+herpes virus stomatitis,疱疹病毒性口炎,zh-CN
+herpes virus meningoencephalitis,疱疹病毒性脑膜脑炎,zh-CN
+herpes virus encephalitis,疱疹病毒性脑炎,zh-CN
+herpes virus uveitis,疱疹病毒性葡萄膜炎,zh-CN
+herpes virus pharyngotonsillitis,疱疹病毒性咽扁桃体炎,zh-CN
+herpes virus proctitis,疱疹病毒性直肠炎,zh-CN
+pelvic cavity actinomycosis,盆腔放线菌病,zh-CN
+cutaneous Kaposi sarcoma,皮肤卡波西肉瘤,zh-CN
+cutaneous erysipelas,皮肤丹毒,zh-CN
+cutaneous listeriosis,皮肤李斯特菌病,zh-CN
+cutaneous cysticercosis,皮肤囊尾蚴病,zh-CN
+cutaneous plague,皮肤鼠疫,zh-CN
+dermatophytosis,皮肤癣菌病,zh-CN
+cutaneous chromomycosis,皮肤着色真菌病,zh-CN
+dermatomycosis,皮肤真菌病,zh-CN
+subcutaneous paragonimiasis,皮下并殖吸虫病,zh-CN
+subcutaneous sparganosis,皮下裂头蚴病,zh-CN
+subcutaneous abscess,皮下脓肿,zh-CN
+tick-borne typhus,蜱传斑疹伤寒,zh-CN
+tick-borne relapsing fever,蜱媒回归热,zh-CN
+borderline tuberculoid leprosy,偏结核样型界线类麻风,zh-CN
+fascioliasis,片形吸虫病,zh-CN
+primary lesion of pinta,品他病初期损害,zh-CN
+late lesion of pinta,品他病晚期损害,zh-CN
+intermediate lesion of pinta,品他病中期损害,zh-CN
+staphylococcus infection,葡萄球菌感染,zh-CN
+common type,普通型流行性脑脊髓膜炎,zh-CN
+chikungunya fever,奇昆古尼亚热,zh-CN
+aerococcus infection,气球菌感染,zh-CN
+Chagas' disease,恰加斯病,zh-CN
+iliac abscess,髂窝脓肿,zh-CN
+tinea glabrosa,钱癣,zh-CN
+latent late congenital syphilis,潜伏性晚期先天性梅毒,zh-CN
+latent yaws,潜伏性雅司病,zh-CN
+latent early congenital syphilis,潜伏性早期先天性梅毒,zh-CN
+superficial mycosis,浅部真菌病,zh-CN
+invasive pulmonary aspergillosis,侵袭性肺曲霉病,zh-CN
+aspergillus pneumonia,曲霉菌肺炎,zh-CN
+pancolitis,全结肠炎,zh-CN
+systemic bartonellosis,全身性巴尔通体病,zh-CN
+human monocytotropic ehrlichiosis,人单核细胞埃立克体病,zh-CN
+human infection with avian influenza H₅N₁,人感染H₅N₁禽流感,zh-CN
+human infection with the highly pathogenic avian influenza A/H₅N₁,人感染高致病性禽流感H₅N₁,zh-CN
+human infection with monkey herpes virus type 1,人感染猴痘病毒1型,zh-CN
+human infection with avian influenza,人感染禽流感,zh-CN
+human immunodeficiency virus associated encephalopathy,人类免疫缺陷病毒相关脑病,zh-CN
+human immunodeficiency virus associated wasting syndrome,人类免疫缺陷病毒相关消耗综合征,zh-CN
+human immunodeficiency virus positive,人类免疫缺陷病毒阳性,zh-CN
+human Streptococcus suis infection,人猪链球菌病,zh-CN
+human granulocytic anaplasmosis,人粒细胞无形体病,zh-CN
+trichomoniasis hominis,人毛滴虫病,zh-CN
+HIV infection,人免疫缺陷病毒感染,zh-CN
+blastocystis hominis disease,人芽囊原虫病,zh-CN
+gestational malaria,妊娠期疟疾,zh-CN
+diphyllobothriasis nihonkaiense,日本海裂头绦虫病,zh-CN
+Japanese encephalitis,日本脑炎,zh-CN
+botulism,肉毒中毒,zh-CN
+helminthiasis,蠕虫病,zh-CN
+raillietiniasis,瑞列绦虫病,zh-CN
+quartan malaria with nephropathy,三日疟伴肾病,zh-CN
+quartan malaria with glomerulonephritis,三日疟伴肾小球肾炎,zh-CN
+sylvan yellow fever,森林型黄热病,zh-CN
+arenaviral hemorrhagic fever,沙粒病毒性出血热,zh-CN
+Salmonella infection,沙门菌感染,zh-CN
+typhoid fever,伤寒,zh-CN
+typhoid septicemia,伤寒杆菌败血症,zh-CN
+typhoid hepatitis,伤寒性肝炎,zh-CN
+typhoid meningitis,伤寒性脑膜炎,zh-CN
+linguatulosis,舌形虫病,zh-CN
+deep mycosis,深部真菌病,zh-CN
+renal nocardiosis,肾诺卡菌病,zh-CN
+dirofilariasis renale,肾脏丝虫病,zh-CN
+renal fungous disease,肾真菌病,zh-CN
+genital chlamydia trachomatis infection,生殖道沙眼衣原体感染,zh-CN
+genital tract infection with chlamydia trachomatis,生殖道沙眼衣原体感染,zh-CN
+vocal cord aspergillosis,声带曲霉病,zh-CN
+louse-borne relapsing fever,虱媒介的回归热,zh-CN
+food-borne parasitic disease,食源性寄生虫病,zh-CN
+subretinal cysticercosis,视网膜下囊尾蚴病,zh-CN
+transfusion malaria,输血性疟疾,zh-CN
+plague septicemia,鼠疫败血症,zh-CN
+postoperative empyema,术后脓胸,zh-CN
+varicella myelitis,水痘性脊髓炎,zh-CN
+paragonimiasis skrjabini,斯氏并殖吸虫病,zh-CN
+smear-positive pulmonary tuberculosis,痰涂片阳性肺结核,zh-CN
+anthrax septicemia,炭疽败血症,zh-CN
+anthrax meningitis,炭疽脑膜炎,zh-CN
+pediculosis corporis,体虱病,zh-CN
+pseudomonas aeruginosa septicemia,铜绿假单胞菌败血症,zh-CN
+gongylonemiasis,筒线虫病,zh-CN
+soil-transmitted parasitosis,土源性寄生虫病,zh-CN
+rabbit fever,兔热病,zh-CN
+tularemia,兔热病,zh-CN
+elephantiasis of leg,腿象皮肿,zh-CN
+external hirudiniasis,外部水蛭病,zh-CN
+late syphilis,晚期梅毒,zh-CN
+late congenital syphilis,晚期先天性梅毒,zh-CN
+advanced stage of schistosomiasis,晚期血吸虫病,zh-CN
+microsporidiosis,微孢子虫病,zh-CN
+micrococcus septicemia,微球菌性败血症,zh-CN
+cercarial dermatitis,尾蚴性皮炎,zh-CN
+Venezuelan equine encephalitis,委内瑞拉马脑炎,zh-CN
+paragonimiasis westermani,卫氏并殖吸虫病,zh-CN
+fever of unknown origin,未明原因发热,zh-CN
+gastrointestinal candidiasis,胃肠念珠菌病,zh-CN
+gastrointestinal anthrax,胃肠炭疽,zh-CN
+stomachic ancylostomiasis,胃钩虫病,zh-CN
+asymptomatic plague,无症状鼠疫,zh-CN
+asymptomatic SARS-CoV-2 infection,无症状感染者新冠病毒感染,zh-CN
+viral hepatitis E,戊型病毒性肝炎,zh-CN
+thelaziasis,吸吮线虫病,zh-CN
+bacterial septicemia,细菌性败血症,zh-CN
+bacterial diarrhea,细菌性腹泻,zh-CN
+bacterial liver abscess,细菌性肝脓肿,zh-CN
+bacteriosis,细菌性疾病,zh-CN
+bacillary dysentery,细菌性痢疾,zh-CN
+congenital syphilitic meningitis,先天性梅毒性脑膜炎,zh-CN
+salivary gland actinomycosis,涎腺放线菌病,zh-CN
+adenovirus infection,腺病毒感染,zh-CN
+bubonic plague,腺鼠疫,zh-CN
+infantile ascariasis,小儿蛔虫病,zh-CN
+neonatal enterohemorrhagic Escherichia coli enteritis,新生儿肠出血性大肠埃希菌肠炎,zh-CN
+neonatal Escherichia coli enteritis,新生儿大肠埃希菌肠炎,zh-CN
+neonatal herpes simplex,新生儿单纯疱疹,zh-CN
+Coronavirus disease-2019,新型冠状病毒肺炎,zh-CN
+COVID-19,新型冠状病毒肺炎,zh-CN
+critical type,新型冠状病毒感染(危重型),zh-CN
+moderate type,新型冠状病毒感染(中型),zh-CN
+severe type,新型冠状病毒感染(重型),zh-CN
+mild type,新型冠状病毒感染(轻型),zh-CN
+cryptococcus neoformans septicemia,新型隐球菌败血症,zh-CN
+cryptococcus neoformans meningoencephalitis,新型隐球菌脑膜脑炎,zh-CN
+cryptococcus neoformans encephalitis,新型隐球菌脑炎,zh-CN
+pleural echinococcosis,胸膜棘球蚴病,zh-CN
+tinea,癣,zh-CN
+schistosomiasis,血吸虫病,zh-CN
+schistosomiasis cirrhosis of liver,血吸虫病性肝硬化,zh-CN
+schistosome egg granuloma,血吸虫卵肉芽肿,zh-CN
+schistosomiasis hepatic fibrosis,血吸虫性肝纤维化,zh-CN
+hematogenous disseminated pulmonary tuberculosis,血行播散型肺结核,zh-CN
+blastomycetic pyoderma,芽生菌性脓皮病,zh-CN
+blastomycetic dermatitis,芽生菌性皮炎,zh-CN
+yaws,雅司病,zh-CN
+initial lesion of yaws,雅司病初发损害,zh-CN
+hyperkeratosis of yaws,雅司病角化过度,zh-CN
+subacute inclusion body encephalitis,亚急性包涵体脑炎,zh-CN
+subacute and chronic melioidosis,亚急性和慢性类鼻疽,zh-CN
+subacute melioidosis,亚急性类鼻疽,zh-CN
+subacute hematogenous disseminated pulmonary tuberculosis,亚急性血行播散型肺结核,zh-CN
+severe acute respiratory syndrome,严重急性呼吸综合征,zh-CN
+SARS,严重急性呼吸综合征,zh-CN
+severe chronic active Epstein-Barr virus infection,严重慢性活动性EB病毒感染,zh-CN
+erysipelas palpebrae,眼睑丹毒,zh-CN
+orbital abscess,眼眶脓肿,zh-CN
+ocular sparganosis,眼裂头蚴病,zh-CN
+ocular cysticercosis,眼囊尾蚴病,zh-CN
+ocular plague,眼鼠疫,zh-CN
+oculoglandular listeriosis,眼腺李斯特菌病,zh-CN
+oculoglandular tularemia,眼腺型土拉菌病,zh-CN
+ocular histoplasmosis,眼组织胞浆菌病,zh-CN
+anaerobic septicemia,厌氧菌性败血症,zh-CN
+pharyngeal candidiasis infection,咽念珠菌感染,zh-CN
+pharyngeal chlamydial infection,咽衣原体感染,zh-CN
+tsutsugamushi disease,恙虫病,zh-CN
+psoas abscess,腰大肌脓肿,zh-CN
+chlamydiosis,衣原体病,zh-CN
+chlamydia pelvic peritoneum infection,衣原体盆腔腹膜感染,zh-CN
+chlamydial vulvovaginitis,衣原体性外阴阴道炎,zh-CN
+viral hepatitis B,乙型病毒性肝炎,zh-CN
+influenza B,乙型流行性感冒,zh-CN
+ectopic schistosomiasis,异位血吸虫病,zh-CN
+heterophyiasis,异形吸虫病,zh-CN
+vaginal actinomycosis,阴道放线菌病,zh-CN
+trichomoniasis vaginalis,阴道毛滴虫病,zh-CN
+trichomonas vaginalis infection,阴道毛滴虫感染,zh-CN
+enterobacter cloacae septicemia,阴沟肠杆菌败血症,zh-CN
+actinomycosis of penis,阴茎放线菌病,zh-CN
+chancre of penis,阴茎下疳,zh-CN
+elephantiasis of penis and scrotum,阴茎阴囊象皮肿,zh-CN
+actinomycosis of scrotum,阴囊放线菌病,zh-CN
+filariasis of scrotum,阴囊丝虫病,zh-CN
+infantile malaria,婴幼儿疟疾,zh-CN
+entomophthoromycosis,蝇蚴病,zh-CN
+Helicobacter pylori infection,幽门螺杆菌感染,zh-CN
+early congenital syphilis with symptom,有症状的早期先天性梅毒,zh-CN
+cholestatic hepatitis,淤胆型肝炎,zh-CN
+protozoiasis,原虫病,zh-CN
+protozoal uveitis,原虫性葡萄膜炎,zh-CN
+primary amoebic meningoencephalitis,原发性阿米巴脑膜脑炎,zh-CN
+primary pulmonary tuberculosis,原发性肺结核,zh-CN
+cyclosporiasis,圆孢子虫病,zh-CN
+early syphilis,早期梅毒,zh-CN
+phycomycosis,藻菌病,zh-CN
+mycosis,真菌病,zh-CN
+fungal sphenoiditis,真菌性蝶窦炎,zh-CN
+fungal frontal sinusitis,真菌性额窦炎,zh-CN
+fungal peritonitis,真菌性腹膜炎,zh-CN
+fungal conjunctivitis,真菌性结膜炎,zh-CN
+mycotic uveitis,真菌性葡萄膜炎,zh-CN
+fungal ethmoiditis,真菌性筛窦炎,zh-CN
+fungal maxillary sinusitis,真菌性上颌窦炎,zh-CN
+fungal external otitis,真菌性外耳道炎,zh-CN
+fungal pericarditis,真菌性心包炎,zh-CN
+fungal myocarditis,真菌性心肌炎,zh-CN
+mycoplasmal urethritis,支原体性尿道炎,zh-CN
+retrorectal abscess,直肠后脓肿,zh-CN
+rectal gonococcal infection,直肠淋球菌感染,zh-CN
+rectal chlamydial infection,直肠衣原体感染,zh-CN
+bacillary dysentery due to Shigella dysenteriae,志贺痢疾杆菌细菌痢疾,zh-CN
+Middle East respiratory syndrome,中东呼吸综合征,zh-CN
+toxic myocarditis,中毒性心肌炎,zh-CN
+severe subtertian malaria,重症恶性疟,zh-CN
+Junin hemorrhagic fever,朱宁出血热,zh-CN
+Argentinian hemorrhagic fever,朱宁出血热,zh-CN
+schistosomiasis dwarf,侏儒型血吸虫病,zh-CN
+Salmonella choleraesuis septicemia,猪霍乱沙门菌败血症,zh-CN
+Salmonella choleraesuis infection,猪霍乱沙门菌感染,zh-CN
+Streptococcus suis infection,猪链球菌感染,zh-CN
+Streptococcus suis meningitis,猪链球菌脑膜炎,zh-CN
+cysticercosis cellulosae,猪囊尾蚴病,zh-CN
+metastatic abscess,转移性脓肿,zh-CN
+mediastinal echinococcosis,纵隔棘球蚴病,zh-CN
+Pastia lines,巴氏线,zh-CN
+strawberry tongue,草莓舌,zh-CN
+malignant edema,恶性水肿,zh-CN
+bull neck,公牛颈,zh-CN
+cholera face,霍乱面容,zh-CN
+pseudomembrane,假膜,zh-CN
+Koplik spot,科氏斑,zh-CN
+circumoral pallor,口周苍白圈,zh-CN
+risus sardonicus,苦笑面容,zh-CN
+rose spot,玫瑰疹,zh-CN
+rice-water stool,米泔水样便,zh-CN
+barking cough,犬吠样咳嗽,zh-CN
+tripod sign,三脚架征,zh-CN
+torpid appearance,无欲貌,zh-CN
+washerwoman hand,洗衣妇手,zh-CN
+relative infrequent pulse,相对缓脉,zh-CN
+myrica tongue,杨梅舌,zh-CN
+beta-adrenergic Receptor-1 ADRB1 (1165G>C),β肾上腺素受体-1(1165G>C),zh-CN
+loss of heterozygosity(LOH) detection,1p/19q杂合性丢失检测 1p/19q,zh-CN
+detection of ABO blood group by sequence-based typing(SBT),ABO血型基因测序分型,zh-CN
+ABO blood group genotyping by DNA microarray,ABO血型基因分型,zh-CN
+AGTR1(1166A>C),AGTR1基因(1166A>C),zh-CN
+AKT gene mutation detection,AKT基因突变检测,zh-CN
+ALK-ROS1 fusion gene detection,ALK-ROS1融合基因检测,zh-CN
+ALK gene fusion detection,ALK基因融合检测,zh-CN
+ALK fusion gene detection,ALK融合基因检测,zh-CN
+APC gene mutation detection,APC基因突变检测,zh-CN
+AP12/MALT1 fusion gene detection,AP12/MALT1融合基因检测,zh-CN
+ASPSCR1/TFE3 fusion gene detection,ASPSCR1/TFE3融合基因检测,zh-CN
+ATM gene deletion detection,ATM基因缺失检测,zh-CN
+BCL2 gene rearrangement detection,BCL2基因重排检测,zh-CN
+BCL6 gene rearrangement detection,BCL6基因重排检测,zh-CN
+BCR/ABL1 fusion gene detection,BCR/ABL1融合基因,zh-CN
+BCR/ABL fusion gene and ASS1 deletion detection,BCR/ABL融合和ASS1缺失,zh-CN
+BCR-ABL gene mutation detection,BCR-ABL基因突变检测,zh-CN
+BK virus deoxyribonucleic acid,BK病毒脱氧核糖核酸,zh-CN
+BKV DNA,BK病毒脱氧核糖核酸,zh-CN
+BRCA1/2 gene mutation detection,BRCA1/2基因突变检测,zh-CN
+BRCA1 gene expression detection,BRCA1基因表达水平检测,zh-CN
+CALR gene mutation detection,CALR基因突变检测,zh-CN
+CBFβ/MYH11 fusion gene detection,CBFβ/MYH11融合基因检测,zh-CN
+CBFβ gene rearrangement detection,CBFβ基因重排检测,zh-CN
+CCND1/IGH gene fusion detection,CCND1/IGH基因融合检测,zh-CN
+CCND1 gene amplification detection,CCND1基因重排检测,zh-CN
+CDH11/USP6 fusion gene detection,CDH11/USP6融合基因检测,zh-CN
+CEBPα gene mutation detection,CEBPα基因突变检测,zh-CN
+CEP12 gene amplification detection,CEP12基因扩增检测,zh-CN
+CEP8 gene amplification detection,CEP8基因扩增检测,zh-CN
+CEPY/CEPX gender detection,CEPY/CEPX性别检测,zh-CN
+detection of Chido-Rodgers blood group by sequence-based typing (SBT),Chido-Rodgers血型的基因测序分型,zh-CN
+C-KIT gene mutation detection,C-KIT基因突变检测,zh-CN
+CKS1B gene amplification detection and CDKN2C gene deletion detection,CKS1B基因扩增与/CDKN2C缺失检测,zh-CN
+C-MET gene amplification detection,C-MET基因扩增检测,zh-CN
+CMV in situ hybridization (ISH) detection,CMV原位杂交检测,zh-CN
+C-MYC gene rearrangement detection,C-MYC基因重排检测,zh-CN
+COL1A1/PDGFB fusion gene detection,COL1A1/PDGFB融合基因检测,zh-CN
+detection of Colton blood group by sequence-based typing (SBT),Colton血型的基因测序分型,zh-CN
+Colton blood group genotyping by DNA microarray,Colton血型基因分型(基因芯片),zh-CN
+detection of Cromer blood group by sequence-based typing (SBT),Cromer血型基因测序分型,zh-CN
+CSF3R gene mutation detection,CSF3R基因突变检测,zh-CN
+CTNNB1 gene mutation detection,CTNNB1基因突变检测,zh-CN
+cytochrome P450 2C19 genotype,CYP2C19基因分型,zh-CN
+cytochrome P450 2C9*3,CYP2C9*3,zh-CN
+cytochrome P450 2C9 genotype,CYP2C9基因分型,zh-CN
+cytochrome P450 2D6*10,CYP2D6*10,zh-CN
+D13S319/LAMP1 gene deletion detection,D13S319/LAMP1基因缺失检测,zh-CN
+D20S108 gene deletion detection,D20S108基因缺失检测,zh-CN
+D7S486/CEP7 gene deletion detection,D7S486/CEP7基因缺失检测,zh-CN
+DDIT3 gene rearrangement detection,DDIT3基因重排检测,zh-CN
+detection of Diego blood group by sequence-based typing (SBT),Diego血型的基因测序分型,zh-CN
+Diego blood group genotyping by DNA microarray,Diego血型基因分型(基因芯片),zh-CN
+detection of Dombrock blood group by sequence-based typing (SBT),Dombrock血型基因测序分型,zh-CN
+Dombrock blood group genotyping by DNA microarray,Dombrock血型基因芯片分型,zh-CN
+DPD gene expression detection,DPD基因表达水平检测,zh-CN
+DPYD gene mutation detection,DPYD基因突变检测,zh-CN
+detection of Duffy blood group by sequence-based typing (SBT),Duffy血型的基因测序分型,zh-CN
+Duffy blood group genotyping by DNA microarray,Duffy血型基因分型(基因芯片),zh-CN
+E2A/PBX1 fusion gene detection,E2A/PBX1融合基因检测,zh-CN
+EBV in situ hybridization (ISH) detection,EBV原位杂交检测,zh-CN
+Epstein-Barr virus deoxyribonucleic acid,EB病毒脱氧核糖核酸,zh-CN
+EBV DNA,EB病毒脱氧核糖核酸,zh-CN
+EGFR gene mutation detection,EGFR基因突变检测,zh-CN
+EGFR gene amplification detection,EGFR基因扩增检测,zh-CN
+EGR1/D5S721 gene deletion detection,EGR1/D5S721基因缺失检测,zh-CN
+EML4-ALK fusion gene detection,EML4-ALK融合基因检测,zh-CN
+ERCC1 gene expression detection,ERCC1基因表达水平检测,zh-CN
+ERCC1 gene amplification detection,ERCC1基因扩增检测,zh-CN
+ERG gene rearrangement detection,ERG基因重排检测,zh-CN
+ESR1 gene fusion detection,ESR1基因融合检测,zh-CN
+EV11 gene expression detection,EV11基因表达检测,zh-CN
+EV11 gene rearrangement detection,EV11基因重排检测,zh-CN
+EWSR1/ATF1 fusion gene detection,EWSR1/ATF1融合基因检测,zh-CN
+EWSR1/CREB1 fusion gene detection,EWSR1/CREB1融合基因检测,zh-CN
+EWSR1/FLI1 fusion gene detection,EWSR1/FLI1融合基因检测,zh-CN
+EWSR1/NR4A3 fusion gene detection,EWSR1/NR4A3融合基因检测,zh-CN
+EWSR1/WT1 fusion gene detection,EWSR1/WT1融合基因检测,zh-CN
+EWS gene rearrangement detection,EWS基因重排检测,zh-CN
+F1P1L1/PDGFRα fusion gene detection,F1P1L1/PDGFRα融合基因检测,zh-CN
+FGFR1 gene amplification detection,FGFR1基因扩增检测,zh-CN
+FGFR2 gene amplification detection,FGFR2基因扩增检测,zh-CN
+FKHR gene rearrangement detection,FKHR基因重排检测,zh-CN
+FLT3/ITD gene mutation detection,FLT3/ITD基因突变检测,zh-CN
+FLT3/TKD gene mutation detection,FLT3/TKD基因突变检测,zh-CN
+FOXO1 gene rearrangement detection,FOXO1基因重排检测,zh-CN
+FR1 gene expression detection,FR1基因表达水平检测,zh-CN
+FUS/ATF1 fusion gene detection,FUS/ATF1融合基因检测,zh-CN
+FUS/CREB3L2 fusion gene detection,FUS/CREB3L2融合基因检测,zh-CN
+FUS gene rearrangement detection,FUS基因重排检测,zh-CN
+detection of Gerbich blood group by sequence-based typing (SBT),Gerbich血型的基因测序分型,zh-CN
+detection of Gil blood group by sequence-based typing (SBT),Gil血型的基因测序分型,zh-CN
+Her-2 gene amplification detection,Her-2基因扩增检测,zh-CN
+Her-2 gene amplification in situ hybridization (ISH) detection,Her-2基因扩增原位杂交检测,zh-CN
+HER2 gene mutation detection,HER2基因突变检测,zh-CN
+detection of Hh blood group by sequence-based typing (SBT),Hh血型的基因测序分型,zh-CN
+HLA-A、B、DRB1 genotyping by sequence-based typing (SBT),HLA-A、B、DRB1基因测序分型,zh-CN
+HLA-A、B、C、DRB1、DQB1 genotyping by DNA microarray,HLA-A、B、DRB1基因芯片分型,zh-CN
+HLA-DR15 gene detection,HLA-DR15基因检测,zh-CN
+HLA low resolution typing,HLA低分辨基因分型,zh-CN
+HLA high resolution typing,HLA高分辨基因分型,zh-CN
+HLA medium resolution typing,HLA中分辨基因分型,zh-CN
+HPV in situ hybridization (ISH) detection,HPV原位杂交检测,zh-CN
+IDH1 gene mutation detection,IDH1基因突变检测,zh-CN
+IDH2 gene mutation detection,IDH2基因突变检测,zh-CN
+IGH/BCL2 fusion gene detection,IGH/BCL2融合基因检测,zh-CN
+IGH/CCND1 gene fusion detection,IGH/CCND1融合基因检测,zh-CN
+IGH/C-MYC gene fusion detection,IGH/C-MYC融合基因检测,zh-CN
+IGH/FGFR3 gene fusion detection,IGH/FGFR3融合基因检测,zh-CN
+IGH/MAFB gene fusion detection,IGH/MAFB融合基因检测,zh-CN
+IGH/MAF fusion gene detection,IGH/MAF融合基因检测,zh-CN
+IGH gene rearrangement detection,IGH基因重排检测,zh-CN
+IgH somatic hypermutation detection,IgH体细胞高频突变检测,zh-CN
+IG gene rearrangement detection,IG基因重排检测,zh-CN
+detection of Indian blood group by sequence-based typing (SBT),Indian血型的基因测序分型,zh-CN
+JAK2/V617F gene mutation detection,JAK2/V617F基因突变检测,zh-CN
+JAK2 gene mutation detection,JAK2基因突变检测,zh-CN
+JC virus deoxyribonucleic acid,JC病毒脱氧核糖核酸,zh-CN
+JCV DNA,JC病毒脱氧核糖核酸,zh-CN
+detection of Kell blood group by sequence-based typing (SBT),Kell血型的基因测序分型,zh-CN
+Kell blood group genotyping by DNA microarray,Kell血型基因芯片分型,zh-CN
+detection of Kidd blood group by sequence-based typing (SBT),Kidd血型基因测序分型,zh-CN
+Kidd blood group genotyping by DNA microarray,Kidd血型基因芯片分型,zh-CN
+detection of Knops blood group by sequence-based typing (SBT),Knops血型的基因测序分型,zh-CN
+K-ras gene mutation detection,K-ras基因突变检测,zh-CN
+detection of Lewis blood group by sequence-based typing (SBT),Lewis血型基因测序分型,zh-CN
+detection of Lutheran blood group by sequence-based typing (SBT),Lutheran血型基因测序分型,zh-CN
+LU blood group genotyping by DNA microarray,LU血型基因芯片分型,zh-CN
+detection of LW blood group by sequence-based typing (SBT),LW血型基因测序分型,zh-CN
+LW blood group genotyping by DNA microarray,LW血型基因芯片分型,zh-CN
+MALT1 gene rearrangement detection,MALT1基因重排检测,zh-CN
+MDM2 gene amplification detection,MDM2基因扩增检测,zh-CN
+MDR-1 gene detection,MDR-1基因检测,zh-CN
+MEK1 gene mutation detection,MEK1基因突变检测,zh-CN
+MET gene rearrangement detection,MET基因重排检测,zh-CN
+MGMT gene mutation detection,MGMT基因突变检测,zh-CN
+MLH1 gene mutation detection,MLH1基因突变检测,zh-CN
+MLL gene rearrangement detection,MLL基因重排检测,zh-CN
+MLL/AF10 fusion gene detection,MLL/AF10融合基因检测,zh-CN
+MLL/AF4 fusion gene detection,MLL/AF4融合基因检测,zh-CN
+MLL/AF6 fusion gene detection,MLL/AF6融合基因检测,zh-CN
+detection of MNS blood group by sequence-based typing (SBT),MNS血型基因测序分型,zh-CN
+MNS blood group genotyping by DNA microarray,MNS血型基因芯片分型,zh-CN
+MPL gene mutation detection,MPL基因突变检测,zh-CN
+MSH2 gene mutation detection,MSH2基因突变检测,zh-CN
+MSH6 gene mutation detection,MSH6基因突变检测,zh-CN
+methylenetetrahydrofolate reductase (C677T) gene mutation detection,MTHFR基因(C677T)突变检测,zh-CN
+MYD88 gene mutation detection,MYD88基因突变检测,zh-CN
+NAB2/STAT6 fusion gene detection,NAB2/STAT6融合基因检测,zh-CN
+N-MYC gene amplification detection,N-MYC基因扩增检测,zh-CN
+NOTCH1 gene mutation detection,NOTCH1基因突变检测,zh-CN
+NPM1 gene mutation detection,NPM1基因突变检测,zh-CN
+NPM1 mutation (A type) quantitation detection,NPM1突变(A型)定量检测,zh-CN
+NRAS gene mutation detection,NRAS基因突变检测,zh-CN
+detection of OK blood group by sequence-based typing (SBT),OK血型基因测序分型,zh-CN
+P16 gene rearrangement detection,P16基因重排检测,zh-CN
+P53 gene deletion detection,P53基因缺失检测,zh-CN
+P53 gene mutation detection,P53基因突变检测,zh-CN
+PAX3/FOXO1 fusion gene detection,PAX3/FOXO1融合基因检测,zh-CN
+PAX7/FOXO1 fusion gene detection,PAX7/FOXO1融合基因检测,zh-CN

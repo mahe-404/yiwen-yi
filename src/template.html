@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>医学术语库工作台</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --line:#e4e7ec; --text:#16191f; --muted:#6b7280;
+  --accent:#0d9488; --accent-soft:#ccfbf1; --accent-line:#5eead4;
+  --hover:#f1f5f9; --sel:#ecfdf5; --warn:#b45309; --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.1);
+}
+html[data-theme="dark"]{
+  --bg:#0e1015; --panel:#161961; --panel:#161920; --line:#252a34; --text:#e7e9ee; --muted:#8b93a1;
+  --accent:#2dd4bf; --accent-soft:#0f2e2b; --accent-line:#0f766e;
+  --hover:#1c212b; --sel:#12241f; --warn:#fbbf24; --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+#app{display:grid;grid-template-rows:auto 1fr;height:100vh;overflow:hidden}
+
+/* ---------- header ---------- */
+header{
+  display:flex;align-items:center;gap:16px;padding:12px 18px;
+  background:var(--panel);border-bottom:1px solid var(--line);z-index:5;
+}
+.brand{display:flex;align-items:center;gap:9px;font-weight:650;font-size:15px;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.searchwrap{flex:1;position:relative;max-width:640px}
+#q{
+  width:100%;padding:9px 36px 9px 38px;border:1px solid var(--line);border-radius:9px;
+  background:var(--bg);color:var(--text);font-size:14px;outline:none;transition:.15s;
+}
+#q:focus{border-color:var(--accent);background:var(--panel);box-shadow:0 0 0 3px var(--accent-soft)}
+.searchwrap .ico{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--muted);
+  border:1px solid var(--line);border-radius:5px;padding:1px 5px;background:var(--panel);pointer-events:none}
+.spacer{flex:1}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:8px;cursor:pointer;
+  border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:13px;font-weight:500;
+  transition:.15s;white-space:nowrap;
+}
+.btn:hover{background:var(--hover);border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.ghost:hover{background:var(--hover)}
+.btn:disabled{opacity:.45;cursor:default}
+
+/* ---------- layout ---------- */
+main{display:grid;grid-template-columns:236px 1fr 320px;min-height:0;overflow:hidden}
+nav{border-right:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:10px 8px 40px}
+nav h4{margin:14px 10px 6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cat{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 10px;border-radius:7px;cursor:pointer;font-size:13px;color:var(--text);
+}
+.cat:hover{background:var(--hover)}
+.cat.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.cat .n{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cat.on .n{color:var(--accent)}
+
+section.list{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.listbar{
+  display:flex;align-items:center;gap:10px;padding:9px 16px;border-bottom:1px solid var(--line);
+  font-size:12.5px;color:var(--muted);background:var(--panel);
+}
+.listbar b{color:var(--text);font-variant-numeric:tabular-nums}
+.chip{
+  padding:3px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--line);
+  font-size:12px;cursor:pointer;color:var(--muted);
+}
+.chip.on{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent);font-weight:600}
+#rows{overflow-y:auto;flex:1;min-height:0}
+.listhead{
+  display:grid;grid-template-columns:20px minmax(0,36%) 16px minmax(0,1fr);
+  gap:8px;padding:6px 16px;border-bottom:1px solid var(--line);
+  font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);
+}
+.row{
+  display:grid;grid-template-columns:20px minmax(0,36%) 16px minmax(0,1fr);
+  align-items:baseline;gap:8px;padding:5px 16px;border-bottom:1px solid var(--line);
+  cursor:pointer;font-size:13px;line-height:1.5;
+}
+.row:hover{background:var(--hover)}
+.row.on{background:var(--sel)}
+.row.focus{box-shadow:inset 2px 0 0 var(--accent)}
+.row .en{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;
+  word-break:break-word;color:var(--text)}
+.row .zh{color:var(--text);word-break:break-word}
+.row .ar{color:var(--muted);text-align:left;font-size:11px;opacity:.7}
+.row .tagcell{grid-column:2/5}
+.row .cat-tag{font-size:10.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:6px}
+mark{background:var(--accent-soft);color:var(--accent);border-radius:2px;padding:0 1px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+
+aside{border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:16px}
+aside h3{margin:0 0 4px;font-size:13px;letter-spacing:.02em}
+aside .hint{font-size:12px;color:var(--muted);margin:0 0 12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:14px;background:var(--bg)}
+.stat{display:flex;justify-content:space-between;padding:5px 0;font-size:12.5px;border-bottom:1px dashed var(--line)}
+.stat:last-child{border:0}
+.stat b{font-variant-numeric:tabular-nums}
+#checkText{
+  width:100%;height:110px;resize:vertical;border:1px solid var(--line);border-radius:8px;
+  padding:8px 10px;font:12.5px/1.5 ui-monospace,Consolas,monospace;background:var(--panel);color:var(--text);outline:none;
+}
+#checkText:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+#checkOut{margin-top:10px;font-size:12.5px;max-height:190px;overflow:auto}
+.hit{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dotted var(--line)}
+.hit .e{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hit .z{white-space:nowrap;font-weight:500}
+
+/* ---------- selection bar ---------- */
+#selbar{
+  position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);
+  display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:12px;
+  background:var(--panel);border:1px solid var(--line);box-shadow:0 10px 30px rgba(16,24,40,.18);
+  transition:transform .22s cubic-bezier(.2,.9,.3,1);z-index:20;
+}
+#selbar.show{transform:translate(-50%,0)}
+#selbar .cnt{font-size:13px;font-weight:600}
+#selbar .cnt span{color:var(--accent);font-variant-numeric:tabular-nums}
+.toast{
+  position:fixed;left:50%;top:70px;transform:translate(-50%,-16px);opacity:0;
+  background:var(--text);color:var(--panel);padding:8px 16px;border-radius:8px;font-size:13px;
+  transition:.2s;pointer-events:none;z-index:50;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;border:2px solid var(--panel)}
+::-webkit-scrollbar-thumb:hover{background:var(--muted)}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><span class="dot"></span>医学术语库工作台</div>
+    <div class="searchwrap">
+      <svg class="ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" placeholder="中英文术语搜索，如 心肌梗死 / myocardial infarction" autocomplete="off" spellcheck="false">
+      <span class="kbd">/</span>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn" id="btnCheck">覆盖检查</button>
+    <button class="btn primary" id="btnExport">导出 CSV</button>
+    <button class="btn ghost" id="btnTheme" title="切换主题">◐</button>
+  </header>
+
+  <main>
+    <nav id="cats"></nav>
+
+    <section class="list">
+      <div class="listbar">
+        <span>当前分类 <b id="curCat">全部</b></span>
+        <span>·</span>
+        <span>命中 <b id="hitCount">0</b> 条</span>
+        <span id="fuzzyTip" style="display:none;color:var(--warn);font-size:12px">近似匹配</span>
+        <div class="spacer" style="flex:1"></div>
+        <button class="chip" id="chipAll">全选结果</button>
+        <button class="chip" id="chipSel">只看已选</button>
+        <button class="chip" id="chipClear">清空已选</button>
+      </div>
+      <div class="listhead"><span></span><span>English</span><span></span><span>中文</span></div>
+      <div id="rows"></div>
+    </section>
+
+    <aside>
+      <h3>库概况</h3>
+      <p class="hint">数据源：国家卫健委《常用临床医学名词（2023 版）》+ 生物学与实验技术扩展</p>
+      <div class="card" id="stats"></div>
+
+      <h3>用法</h3>
+      <p class="hint">① 左侧选学科 → ② 搜索定位 → ③ 勾选需要的条目 → ④ 导出 CSV → ⑤ 在沉浸式翻译「AI 术语库 → 导入」里用</p>
+
+      <h3 style="margin-top:16px">覆盖检查</h3>
+      <p class="hint">粘贴一段英文原文，看当前分类里有多少术语能被命中。</p>
+      <textarea id="checkText" placeholder="Paste a paragraph from your paper here…"></textarea>
+      <div id="checkOut"></div>
+    </aside>
+  </main>
+</div>
+
+<div id="selbar">
+  <span class="cnt">已选 <span id="selN">0</span> 条</span>
+  <button class="btn" id="btnCopy">复制</button>
+  <button class="btn primary" id="btnExportSel">导出已选</button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = __GLOSSARY_JSON__;
+// 每条: [en, zh, cat]
+
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const state = { q:'', cat:'全部', onlySel:false, sel:new Set(), limit:150 };
+
+/* ---------- 分类统计 ---------- */
+const catCount = new Map();
+for (const r of DATA) catCount.set(r[2], (catCount.get(r[2])||0)+1);
+const catsSorted = [...catCount.entries()].sort((a,b)=>b[1]-a[1]);
+
+/* ---------- 侧栏 ---------- */
+function buildNav(){
+  const nav = $('#cats');
+  let html = `<h4>概览</h4>
+    <div class="cat on" data-cat="全部"><span>全部术语</span><span class="n">${DATA.length}</span></div>`;
+  html += `<h4>学科（${catsSorted.length}）</h4>`;
+  for (const [c,n] of catsSorted){
+    html += `<div class="cat" data-cat="${esc(c)}"><span>${esc(c)}</span><span class="n">${n}</span></div>`;
+  }
+  nav.innerHTML = html;
+  nav.querySelectorAll('.cat').forEach(el=>{
+    el.onclick = ()=>{
+      nav.querySelectorAll('.cat').forEach(x=>x.classList.remove('on'));
+      el.classList.add('on');
+      state.cat = el.dataset.cat;
+      state.limit = 150;
+      render();
+    };
+  });
+}
+
+/* ---------- 过滤 ---------- */
+function seqHas(text, q){           // 中文子序列匹配：「心梗」可命中「心肌梗死」
+  let i = 0;
+  for (let k = 0; k < text.length && i < q.length; k++){
+    if (text[k] === q[i]) i++;
+  }
+  return i >= q.length;
+}
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  const isCJK = /[\u4e00-\u9fa5]/.test(q);
+  let out = [];
+  for (let i=0;i<DATA.length;i++){
+    const r = DATA[i];
+    if (state.cat !== '全部' && r[2] !== state.cat) continue;
+    if (state.onlySel && !state.sel.has(i)) continue;
+    if (q && !(r[0].toLowerCase().includes(q) || r[1].toLowerCase().includes(q))) continue;
+    out.push(i);
+  }
+  state.fuzzy = false;
+  // 中文精确匹配为空时，退回子序列匹配（「心梗」→「心肌梗死」）
+  if (!out.length && q && isCJK){
+    for (let i=0;i<DATA.length;i++){
+      const r = DATA[i];
+      if (state.cat !== '全部' && r[2] !== state.cat) continue;
+      if (state.onlySel && !state.sel.has(i)) continue;
+      if (seqHas(r[1].toLowerCase(), q)) out.push(i);
+    }
+    state.fuzzy = out.length > 0;
+  }
+  return out;
+}
+
+function hl(text, q){
+  if (!q) return esc(text);
+  const i = text.toLowerCase().indexOf(q);
+  if (i < 0) return esc(text);
+  return esc(text.slice(0,i)) + '<mark>' + esc(text.slice(i, i+q.length)) + '</mark>' + esc(text.slice(i+q.length));
+}
+
+/* ---------- 渲染 ---------- */
+let curList = [];
+function render(){
+  curList = filtered();
+  $('#hitCount').textContent = curList.length;
+  $('#curCat').textContent = state.cat;
+  $('#fuzzyTip').style.display = state.fuzzy ? 'inline' : 'none';
+  const q = state.q.trim().toLowerCase();
+  const slice = curList.slice(0, state.limit);
+  const rows = $('#rows');
+  if (!slice.length){
+    rows.innerHTML = `<div class="empty">没有匹配的条目<br><span style="font-size:12px">试试更短的词，或切换分类</span></div>`;
+    return;
+  }
+  let html = '';
+  for (const i of slice){
+    const [en, zh, cat] = DATA[i];
+    const on = state.sel.has(i);
+    html += `<div class="row ${on?'on':''}" data-i="${i}">
+      <span style="color:var(--muted);font-size:13px">${on?'☑':'☐'}</span>
+      <span class="en">${hl(en,q)}</span>
+      <span class="ar">→</span>
+      <span class="zh">${hl(zh,q)}</span>
+    </div>`;
+  }
+  if (curList.length > state.limit){
+    html += `<div style="padding:14px;text-align:center">
+      <button class="btn" id="more">再显示 150 条 · 还剩 ${curList.length - state.limit} 条</button></div>`;
+  }
+  rows.innerHTML = html;
+  rows.querySelectorAll('.row').forEach(el=>{
+    el.onclick = ()=>{
+      const i = +el.dataset.i;
+      if (state.sel.has(i)) state.sel.delete(i); else state.sel.add(i);
+      el.classList.toggle('on');
+      el.firstElementChild.textContent = state.sel.has(i) ? '☑' : '☐';
+      syncSel();
+    };
+  });
+  const more = $('#more');
+  if (more) more.onclick = ()=>{ state.limit += 150; render(); };
+  syncSel();
+}
+
+function syncSel(){
+  $('#selN').textContent = state.sel.size;
+  $('#selbar').classList.toggle('show', state.sel.size > 0);
+}
+
+/* ---------- 导出 ---------- */
+function csvCell(s){
+  return /[",\n]/.test(s) ? '"' + s.replace(/"/g,'""') + '"' : s;
+}
+function toCSV(idxArr){
+  const lines = ['source,target,tgt_lng'];
+  for (const i of idxArr){
+    const [en, zh] = DATA[i];
+    lines.push(csvCell(en) + ',' + csvCell(zh) + ',zh-CN');
+  }
+  return lines.join('\r\n');
+}
+function download(name, text){
+  const blob = new Blob(['\ufeff'+text], {type:'text/csv;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
+  toast('已导出 ' + name);
+}
+function toast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._t);
+  t._t = setTimeout(()=>t.classList.remove('show'), 1900);
+}
+
+$('#btnExport').onclick = ()=>{
+  const list = curList.length ? curList : DATA.map((_,i)=>i);
+  download(`术语库_${state.cat}_${list.length}条.csv`, toCSV(list));
+};
+$('#btnExportSel').onclick = ()=>{
+  if (!state.sel.size) return;
+  download(`术语库_已选_${state.sel.size}条.csv`, toCSV([...state.sel]));
+};
+$('#btnCopy').onclick = async ()=>{
+  try{
+    await navigator.clipboard.writeText(toCSV([...state.sel]));
+    toast('CSV 已复制到剪贴板');
+  }catch(e){ toast('复制失败，请用导出'); }
+};
+
+/* ---------- 交互 ---------- */
+let tmr;
+$('#q').oninput = e => {
+  clearTimeout(tmr);
+  tmr = setTimeout(()=>{ state.q = e.target.value; state.limit = 150; render(); }, 90);
+};
+$('#chipAll').onclick = ()=>{
+  for (const i of curList) state.sel.add(i);
+  render();
+  toast('已全选当前 ' + curList.length + ' 条');
+};
+$('#chipSel').onclick = e => {
+  state.onlySel = !state.onlySel;
+  e.target.classList.toggle('on', state.onlySel);
+  state.limit = 150; render();
+};
+$('#chipClear').onclick = ()=>{
+  state.sel.clear(); state.onlySel = false;
+  $('#chipSel').classList.remove('on');
+  render();
+};
+$('#btnTheme').onclick = ()=>{
+  const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', cur);
+  try{ localStorage.setItem('medgloss-theme', cur); }catch(e){}
+};
+document.addEventListener('keydown', e=>{
+  if (e.key === '/' && document.activeElement !== $('#q')){ e.preventDefault(); $('#q').focus(); return; }
+  if (e.key === 'Escape'){ $('#q').value=''; state.q=''; render(); return; }
+  const rowsEl = $('#rows');
+  const rowEls = [...rowsEl.querySelectorAll('.row')];
+  if (!rowEls.length) return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){
+    e.preventDefault();
+    let f = state.focus || 0;
+    if (document.activeElement) { /* keep */ }
+    const cur = rowEls.findIndex(el=>el.classList.contains('focus'));
+    let n = cur < 0 ? 0 : cur + (e.key === 'ArrowDown' ? 1 : -1);
+    if (n < 0) n = 0; if (n >= rowEls.length) n = rowEls.length - 1;
+    rowEls.forEach(el=>el.classList.remove('focus'));
+    rowEls[n].classList.add('focus');
+    rowEls[n].scrollIntoView({block:'nearest'});
+    state.focus = +rowEls[n].dataset.i;
+  }
+  if (e.key === 'Enter'){
+    const el = rowsEl.querySelector('.row.focus');
+    if (el){ el.click(); el.scrollIntoView({block:'nearest'}); }
+  }
+});
+
+/* ---------- 覆盖检查 ---------- */
+$('#btnCheck').onclick = ()=>{
+  const txt = $('#checkText').value;
+  if (!txt.trim()){ toast('先粘贴一段原文'); $('#checkText').focus(); return; }
+  const low = txt.toLowerCase();
+  const hits = [];
+  const pool = state.cat === '全部' ? DATA.map((_,i)=>i) : curList;
+  for (const i of pool){
+    const en = DATA[i][0].toLowerCase();
+    if (en.length < 4) continue;
+    let ok;
+    if (en.length < 6){
+      // 短词/缩写要求整词边界，否则 TENS 会命中 hyperTENSion、iron 会命中 envIRONment
+      const esc = en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      ok = new RegExp('\\b' + esc + '\\b', 'i').test(low);
+    } else {
+      ok = low.includes(en);
+    }
+    if (ok) hits.push(i);
+  }
+  hits.sort((a,b)=> DATA[b][0].length - DATA[a][0].length);
+  const out = $('#checkOut');
+  if (!hits.length){ out.innerHTML = '<div class="hint">当前分类没有命中任何术语。</div>'; return; }
+  out.innerHTML = `<div class="stat"><span>命中术语</span><b>${hits.length}</b></div>` +
+    hits.slice(0,60).map(i=>`<div class="hit"><span class="e">${esc(DATA[i][0])}</span><span class="z">${esc(DATA[i][1])}</span></div>`).join('') +
+    (hits.length>60 ? `<div class="hint" style="margin-top:6px">仅显示前 60 条</div>` : '');
+};
+
+/* ---------- 统计 ---------- */
+$('#stats').innerHTML = `
+  <div class="stat"><span>术语总数</span><b>${DATA.length}</b></div>
+  <div class="stat"><span>学科数</span><b>${catsSorted.length}</b></div>
+  <div class="stat"><span>最长条目</span><b>${Math.max(...DATA.map(r=>r[0].length))} 字符</b></div>`;
+
+/* ---------- init ---------- */
+try{
+  const t = localStorage.getItem('medgloss-theme');
+  if (t) document.documentElement.setAttribute('data-theme', t);
+}catch(e){}
+buildNav();
+render();
+</script>
+</body>
+</html>

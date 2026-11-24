@@ -1,0 +1,356 @@
+source,target,tgt_lng
+radiation induced pulmonary fibrosis,放射肺纤维化,zh-CN
+radiation induced cholecystitis,放射性胆囊炎,zh-CN
+radiation induced laryngitis,放射性喉炎,zh-CN
+radiation induced sequela,放射性后遗症,zh-CN
+radiation induced colitis,放射性结肠炎,zh-CN
+radiation induced aging,放射性老化,zh-CN
+radiation induced brain necrosis,放射性脑坏死,zh-CN
+radiation induced myeloen-cephalopathy,放射性脑脊髓病,zh-CN
+radiation induced mucositis,放射性黏膜炎,zh-CN
+radiation induced skin burn,放射性皮肤烧伤,zh-CN
+radiation induced dermatitis,放射性皮肤炎,zh-CN
+radiation induced dental caries,放射性龋齿,zh-CN
+radiation induced soft tissue fibrosis,放射性软组织纤维化,zh-CN
+radiation induced neuritis,放射性神经炎,zh-CN
+radiation induced nephropathy,放射性肾病,zh-CN
+radiation related neuropathy,放射性视网膜病变,zh-CN
+radiation induced eosinophilia,放射性嗜酸性粒细胞增多症,zh-CN
+radiation induced fibrinous pleurisy,放射性纤维素性胸膜炎,zh-CN
+radiation induced arteriolitis,放射性小动脉炎,zh-CN
+radiation induced pharyngitis,放射性咽喉炎,zh-CN
+radiation induced otitis media,放射性中耳炎,zh-CN
+acute radiation related cellulitis,急性放射性蜂窝织炎,zh-CN
+CT scanning localization,CT扫描定位法,zh-CN
+DNA single-strand breaks,DNA单链断裂,zh-CN
+SSB,DNA单链断裂,zh-CN
+DNA single-strand break repair,DNA单链断裂修复,zh-CN
+SSBR,DNA单链断裂修复,zh-CN
+DNA double-strand breaks,DNA双链断裂,zh-CN
+DSB,DNA双链断裂,zh-CN
+DNA double-strand break repair,DNA双链断裂修复,zh-CN
+DSBR,DNA双链断裂修复,zh-CN
+G₂ phase block,G₂期阻滞,zh-CN
+X-ray tube,X射线管,zh-CN
+radiographic localization,X线摄片定位法,zh-CN
+X-ray therapy machine,X线治疗机,zh-CN
+ratio,α/β比值 α/β,zh-CN
+Paris dosimetry system,巴黎剂量学系统,zh-CN
+target dose,靶[区]剂量,zh-CN
+target area,靶区范围,zh-CN
+target volume,靶体积,zh-CN
+external volume index,靶外体积指数,zh-CN
+percent depth dose,百分深度剂量,zh-CN
+PDD,百分深度剂量,zh-CN
+semiconductor dosimeter,半导体剂量仪,zh-CN
+penumbra,半影,zh-CN
+superficial radiation therapy,表浅放射治疗,zh-CN
+Bragg peak,布拉格峰,zh-CN
+implant,插植,zh-CN
+conventional radiotherapy,常规放射治疗,zh-CN
+routine fractionation radiation,常规分次照射,zh-CN
+ultra-low dose rate,超低剂量率,zh-CN
+hyperfraction radiotherapy,超分割放疗,zh-CN
+ultra-high dose rate,超高剂量率,zh-CN
+initial slope rate,初始率,zh-CN
+penetration penumbra,穿透半影,zh-CN
+simultaneously integrated boosting,大野照射及小野追加剂量照射,zh-CN
+single target multi-hit model,单靶多击模式,zh-CN
+lead retaining bracket,挡铅托架,zh-CN
+inverted Y field irradiation,倒Y照射,zh-CN
+isodose distribution,等剂量分布,zh-CN
+isoeffect,等效,zh-CN
+isoeffect dose,等效剂量,zh-CN
+isoeffect curve,等效曲线,zh-CN
+isocentral technique,等中心技术,zh-CN
+low dose rate,低剂量率,zh-CN
+low dose-rate fractionated irradiation,低剂量率分次照射,zh-CN
+low dose-rate irradiation,低剂量率照射,zh-CN
+electromagnetic radiation,电磁辐射,zh-CN
+ionizing,电离,zh-CN
+ionizing radiation,电离辐射,zh-CN
+ionizing dose measurement,电离辐射剂量测量,zh-CN
+ionization chamber,电离室,zh-CN
+electron density,电子密度,zh-CN
+X-ray contamination of electron beam,电子束X射线污染,zh-CN
+electron beam filtering,电子束滤过,zh-CN
+electronic external beam radiation therapy,电子束外照射放射治疗,zh-CN
+electron beam limiting cylinder,电子束限光筒,zh-CN
+electron linear accelerator,电子直线加速器,zh-CN
+intensity-modulated radiation therapy,调强放疗,zh-CN
+IMRT,调强放疗,zh-CN
+mantle field radiation,斗篷照射,zh-CN
+independent collimator,独立准直器,zh-CN
+multiple fractionation radiotherapy,多次分割照射,zh-CN
+multi-leaves collimator,多叶准直器,zh-CN
+hypoxic cell,乏氧细胞,zh-CN
+back scattering,反向散射,zh-CN
+back scattering factor,反向散射因子,zh-CN
+BSF,反向散射因子,zh-CN
+radiation castration,放疗去势,zh-CN
+radiation pathology,放射病理,zh-CN
+radioprotector,放射防护剂,zh-CN
+radiation protection factor,放射防护系数,zh-CN
+radiation resistance,放射抗拒性,zh-CN
+radiation sensitivity,放射敏感性,zh-CN
+radiation tolerance dose,放射耐受剂量,zh-CN
+radiation tolerance,放射耐受性,zh-CN
+radiation biological effect,放射生物效应,zh-CN
+radiation damage,放射损伤,zh-CN
+repair of radiation damage,放射损伤修复,zh-CN
+radiation activity,放射性活度,zh-CN
+implantation of radioactive seed,放射性粒子植入治疗,zh-CN
+radioactive decay,放射性衰变,zh-CN
+radiation-induced chromatid aberration,放射诱导染色体单体畸变,zh-CN
+radiation-induced chromosome aberration,放射诱导染色体畸变,zh-CN
+radioactive source,放射源,zh-CN
+radioactive source activity,放射源活度,zh-CN
+radiation source strength,放射源强度,zh-CN
+radiation source diameter,放射源直径,zh-CN
+radiotherapy reaction,放射治疗反应,zh-CN
+radiotherapy regimen,放射治疗方案,zh-CN
+radiotherapy machine,放射治疗机,zh-CN
+radiotherapy plan,放射治疗计划,zh-CN
+radiation lethal dose,放射致死剂量,zh-CN
+radiation oncology physics,放射肿瘤物理学,zh-CN
+radiation oncology,放射肿瘤学,zh-CN
+non-ionizing radiation,非电离辐射,zh-CN
+non-stochastic effect,非随机性效应,zh-CN
+fractional dose,分次剂量,zh-CN
+fractionated dose factor,分次剂量因子,zh-CN
+fractionated stereotactic radiotherapy,分次立体定向放射治疗,zh-CN
+fractionated radiation,分次照射,zh-CN
+split course radiotherapy,分段放射治疗,zh-CN
+lithium fluoride dosimeter,氟化锂剂量仪,zh-CN
+dose,辐射剂量,zh-CN
+high dose rate,高剂量率,zh-CN
+high dose rate brachytherapy,高剂量率近距离治疗,zh-CN
+Gray/Gy,戈瑞,zh-CN
+therapy unit,钴-60治疗机 ⁶⁰Co,zh-CN
+photon,光子,zh-CN
+photon beam,光子束,zh-CN
+photon external beam radiotherapy,光子外照射放射治疗,zh-CN
+oxygenated cell,含氧细胞,zh-CN
+chemoradiotherapy,化疗,zh-CN
+chemical modifier,化学修饰剂,zh-CN
+cyclotron,回旋加速器,zh-CN
+geometric penumbra,几何半影,zh-CN
+planning target volume,计划靶区,zh-CN
+dose fall-off region,剂量跌落区,zh-CN
+dose distribution,剂量分布,zh-CN
+dose weighting factor,剂量加权系数,zh-CN
+dose build-up region,剂量建成区,zh-CN
+dose cold sport,剂量冷点,zh-CN
+dose rate,剂量率,zh-CN
+dose-effect relationship,剂量-效应关系,zh-CN
+dose modifying factor,剂量修饰因子,zh-CN
+DMF,剂量修饰因子,zh-CN
+dosimetry,剂量学,zh-CN
+accelerated hyperfractionated radiation therapy,加速超分割放疗,zh-CN
+accelerated radiotherapy,加速放疗,zh-CN
+accelerated repopulation,加速再群体化,zh-CN
+indirect action,间接作用,zh-CN
+build up effect,建成效应,zh-CN
+film dosimeter,胶片剂量仪,zh-CN
+brachytherapy,近距离治疗,zh-CN
+brachytherapy machine,近距离治疗机,zh-CN
+brachytherapy dosimetry,近距离治疗剂量学,zh-CN
+precision radiotherapy,精确放疗,zh-CN
+local perfusion heating therapy,局部灌注加热疗法,zh-CN
+uniformity index,均匀性指数,zh-CN
+Compton effect,康普顿效应,zh-CN
+fast neutron,快中子,zh-CN
+rad-equivalent,拉德当量,zh-CN
+radium-226,镭-226,zh-CN
+radium applicator,镭源器,zh-CN
+accumulated dose,累积剂量,zh-CN
+stereotactic radiotherapy,立体定向放射治疗,zh-CN
+particle radiosurgery,粒子放射外科治疗,zh-CN
+clinical target volume,临床靶区,zh-CN
+clinical radiotherapy,临床放射治疗学,zh-CN
+clinical thermatology,临床热疗学,zh-CN
+phosphor dosimeter,磷光剂量仪,zh-CN
+calcium sulfate dosimeter,硫酸钙剂量仪,zh-CN
+ferrous sulfate dosimeter,硫酸亚铁剂量仪,zh-CN
+roentgen to rad conversion factor,伦琴-拉德转换因子,zh-CN
+tomography radiotherapy,螺旋断层放射治疗 (spiral),zh-CN
+filter,滤过板,zh-CN
+pulsed dose rate brachytherapy,脉冲剂量率近距离治疗,zh-CN
+Manchester (Patterson-Parker) system,曼彻斯特(P-P)剂量系统,zh-CN
+slow neutron,慢中子,zh-CN
+Monte Carlo method,蒙特卡罗法,zh-CN
+radiotherapy simulator,模拟定位机,zh-CN
+simulator positioning,模拟机定位,zh-CN
+internal irradiation,内照射,zh-CN
+New York system,纽约系统,zh-CN
+lithium borate dosimeter,硼酸锂剂量仪,zh-CN
+boron neutron capture radiotherapy,硼中子俘获放射治疗,zh-CN
+potential lethal damage,潜在致死损伤,zh-CN
+PLD,潜在致死损伤,zh-CN
+potential lethal damage repair,潜在致死损伤修复,zh-CN
+intracavitary radiotherapy,腔内放[射]疗,zh-CN
+intracavitary thermotherapy,腔内热疗,zh-CN
+tangent irradiation,切线照射,zh-CN
+total abdominal irradiation,全腹照射,zh-CN
+total liver irradiation,全肝照射,zh-CN
+total node irradiation,全淋巴结照射,zh-CN
+TNI,全淋巴结照射,zh-CN
+craniospinal irradiation,全脑全脊髓照射,zh-CN
+total brain irradiation,全脑照射,zh-CN
+total spleen irradiation,全脾照射,zh-CN
+total skin electron irradiation,全身皮肤电子束照射,zh-CN
+TSEI,全身皮肤电子束照射,zh-CN
+whole body hyperthermia,全身热疗,zh-CN
+WBH,全身热疗,zh-CN
+total-body irradiation,全身照射,zh-CN
+thermal dose,热剂量,zh-CN
+thermal dose equivalent,热剂量当量,zh-CN
+hyperthermia,热疗,zh-CN
+hyperthermia biology,热疗生物学,zh-CN
+thermal sensitization,热敏感性,zh-CN
+thermal tolerance,热耐受,zh-CN
+thermoluminescent dosimeter,热释光剂量仪,zh-CN
+heat shock protein,热休克蛋白,zh-CN
+HSP,热休克蛋白,zh-CN
+thermal enhancement ratio,热增强比,zh-CN
+TER,热增强比,zh-CN
+human phantom,人体模型,zh-CN
+volumetric modulated radiotherapy,容积调强放疗,zh-CN
+incident beam,入射束,zh-CN
+three-dimensional radiotherapy,三维放射治疗,zh-CN
+three-dimensional conformal radiotherapy,三维适形放射治疗,zh-CN
+scattering penumbra,散射半影,zh-CN
+scatter-air ratio,散射-空气比,zh-CN
+SAR,散射-空气比,zh-CN
+scatter-maximum dose,散射最大剂量,zh-CN
+cyberknife radiotherapy,射波刀(射治)疗,zh-CN
+radiation field block cutting machine,射野挡块切割机,zh-CN
+radiation field symmetry,射野对称性,zh-CN
+radiation field off-axis ratio,射野离轴比,zh-CN
+OAR,射野离轴比,zh-CN
+radiation field flatness,射野平坦度,zh-CN
+radiation field port film,射野验证片,zh-CN
+radiation field central axis,射野中轴线,zh-CN
+biological target volume,生物靶区,zh-CN
+biologically effective dose,生物等效剂量,zh-CN
+BED,生物等效剂量,zh-CN
+applicator,施源器,zh-CN
+time-dose fractionation,时间剂量分次,zh-CN
+time-dose formula,时间剂量公式,zh-CN
+time-dose relationship,时间剂量关系,zh-CN
+time-dose factor,时间剂量因子,zh-CN
+TDF,时间剂量因子,zh-CN
+time factor,时间因子,zh-CN
+time index,时间指数,zh-CN
+tumor control,实体瘤控制,zh-CN
+conformation radiotherapy,适形放射治疗,zh-CN
+output factor,输出量因子,zh-CN
+OPF,输出量因子,zh-CN
+postoperative radiotherapy,术后放疗,zh-CN
+preoperative radiotherapy,术前放疗,zh-CN
+intraoperative radiotherapy,术中放疗,zh-CN
+water phantom,水模体,zh-CN
+Stockholm system,斯德哥尔摩系统,zh-CN
+stochastic effect,随机性效应,zh-CN
+damage fixation,损伤的固定,zh-CN
+shrinking field irradiation,缩野照射,zh-CN
+carbon nucleus,碳核,zh-CN
+carbon heavy ion,碳重离子,zh-CN
+body surface application therapy,体表敷贴治疗,zh-CN
+superficial local thermotherapy,体表局部加热,zh-CN
+stereotactic body radiotherapy,体部立体定向放射治疗,zh-CN
+phantom,体模,zh-CN
+phantom-scattering factor,体模散射因子,zh-CN
+bolus,填充块,zh-CN
+image-guided radiation therapy,图像引导放疗,zh-CN
+IGRT,图像引导放疗,zh-CN
+external irradiation,外照射,zh-CN
+late response tissue,晚反应组织,zh-CN
+late effect,晚期效应,zh-CN
+absorbed dose,吸收剂量,zh-CN
+cell survival curve,细胞存活曲线,zh-CN
+cell survival curve parameter,细胞存活曲线参数,zh-CN
+cell cycle,细胞周期,zh-CN
+cell cycle phase,细胞周期时相,zh-CN
+beam limiting device,限束器,zh-CN
+beam limiting cylinder,限束筒,zh-CN
+linear-quadratic model,线性二次模式,zh-CN
+linear energy transfer,线性能量传递,zh-CN
+LET,线性能量传递,zh-CN
+relative dose gradient,相对剂量梯度,zh-CN
+relative biological effect,相对生物效应,zh-CN
+RBE,相对生物效应,zh-CN
+calibration point,校准点,zh-CN
+wedge angle,楔形角,zh-CN
+wedge factor,楔形因素,zh-CN
+recovery factor,修复因子,zh-CN
+rotation therapy,旋转治疗,zh-CN
+sublethal damage,亚致死损伤,zh-CN
+SLD,亚致死损伤,zh-CN
+sublethal damage repair,亚致死损伤修复,zh-CN
+SLDR,亚致死损伤修复,zh-CN
+oxygen fixation hypothesis,氧固定假说,zh-CN
+oxygenated status,氧合状态,zh-CN
+oxygenation,氧合作用,zh-CN
+oxygen effect,氧效应,zh-CN
+oxygen enhancement ratio,氧增强比,zh-CN
+OER,氧增强比,zh-CN
+medical accelerator,医用加速器,zh-CN
+moving strip irradiation,移动条照射,zh-CN
+source skin distance,源皮距,zh-CN
+SSD,源皮距,zh-CN
+source-axis distance,源-轴距,zh-CN
+SAD,源-轴距,zh-CN
+source-collimator distance,源准直器距离,zh-CN
+SCD,源准直器距离,zh-CN
+tele-radiotherapy,远距离放射治疗,zh-CN
+redistribution,再分布,zh-CN
+reoxygenation,再群体化,zh-CN
+early responding tissue,早反应组织,zh-CN
+early response,早期反应,zh-CN
+sensitization enhancement ratio,增敏比,zh-CN
+SER,增敏比,zh-CN
+irradiation technique,照射技术,zh-CN
+irradiation dose,照射剂量,zh-CN
+irradiated volume,照射体积,zh-CN
+radiation field,照射野,zh-CN
+in-field tumor recurrence,照射野内肿瘤复发,zh-CN
+normal tissue radiation effect,正常组织放射效应,zh-CN
+normal tissue tolerance dose,正常组织耐受量,zh-CN
+orthogonal radiography,正交摄片法,zh-CN
+direct action,直接作用,zh-CN
+linear accelerator,直线加速器,zh-CN
+quality assurance,质量保证,zh-CN
+quality control,质量控制,zh-CN
+proton,质子,zh-CN
+proton external beam radiotherapy,质子外照射放射治疗,zh-CN
+therapeutic ratio,治疗比,zh-CN
+treatment volume,治疗体积,zh-CN
+therapeutic gain factor,治疗增益因子,zh-CN
+TGF,治疗增益因子,zh-CN
+overall treatment time,治疗总时间,zh-CN
+lethal damage,致死损伤,zh-CN
+neutron,中子,zh-CN
+neutron beam,中子束,zh-CN
+tumor radiobiology,肿瘤放射生物学,zh-CN
+tumor depth,肿瘤深度,zh-CN
+tumor effect,肿瘤效应,zh-CN
+tumor tissue radiation effect,肿瘤组织放射效应,zh-CN
+heavy ion,重离子,zh-CN
+heavy ion linear accelerator,重离子直线加速器,zh-CN
+quasi-threshold dose,准阈值剂量,zh-CN
+collimator,准直器,zh-CN
+collimator leaf,准直器叶片,zh-CN
+sum index,总和指数,zh-CN
+tissue compensator,组织补偿板,zh-CN
+interstitial thermotherapy,组织间[加]热疗法,zh-CN
+interstitial implant irradiation,组织间插植[射治]疗,zh-CN
+interstitial implant brachytherapy,组织间插植近距离治疗,zh-CN
+tissue-air ratio,组织-空气比,zh-CN
+TAR,组织-空气比,zh-CN
+tissue-phantom ratio,组织体模比,zh-CN
+TPR,组织体模比,zh-CN
+tissue-maximum ratio,组织最大剂量比,zh-CN
+TMR,组织最大剂量比,zh-CN
+optimum dose,最佳剂量,zh-CN
+minimum target dose,最小靶剂量,zh-CN

@@ -1,0 +1,29 @@
+# PyInstaller 的 Windows 版本资源。
+# 没这个文件时，右键 exe →「属性」→「详细信息」里产品名、版本号全是空的。
+# 语言表 080404B0 = 简体中文 / Unicode。
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('080404B0', [
+        StringStruct('FileDescription', '医文译 · 医学文献翻译'),
+        StringStruct('FileVersion', '1.0.0.0'),
+        StringStruct('InternalName', 'yiwen-yi'),
+        StringStruct('OriginalFilename', '医文译.exe'),
+        StringStruct('ProductName', '医文译'),
+        StringStruct('ProductVersion', '1.0.0.0'),
+        StringStruct('Comments', '本地术语库 41,627 条；用你自己的 DeepSeek Key 翻译医学文献'),
+      ]),
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])]),
+  ],
+)

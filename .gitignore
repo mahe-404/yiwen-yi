@@ -1,0 +1,30 @@
+# ---- 构建产物 ----
+translator/build/
+translator/dist/
+_pkg_lite/
+_pkg_full/
+医文译-*.zip
+医文译-免安装版-*/
+医文译-语义版-*/
+
+# ---- 模型与向量表（875 MB，用 setup-models.py 重建，不进版本库）----
+translator/models/*
+!translator/models/aliases.json
+
+# ---- 运行时产物 ----
+translator/out/
+translator/.cache.sqlite
+translator/*.log
+translator/*.err
+translator/config.json
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 第三方扩展整包（非本项目产物）----
+x135/
+
+# ---- 系统 ----
+Thumbs.db
+.DS_Store
+desktop.ini

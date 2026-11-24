@@ -1,0 +1,8 @@
+{
+  "api_key": "sk-替换成你自己的",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "workers": 4,
+  "qps": 3,
+  "max_chars": 1600
+}

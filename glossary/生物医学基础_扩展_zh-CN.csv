@@ -1,0 +1,579 @@
+source,target,tgt_lng
+cardiac cycle,心动周期,zh-CN
+stroke volume,每搏输出量,zh-CN
+cardiac index,心指数,zh-CN
+preload,前负荷,zh-CN
+afterload,后负荷,zh-CN
+contractility,收缩力,zh-CN
+venous return,静脉回流,zh-CN
+mean arterial pressure,平均动脉压,zh-CN
+pulse pressure,脉压,zh-CN
+peripheral resistance,外周阻力,zh-CN
+baroreceptor reflex,压力感受性反射,zh-CN
+renin-angiotensin system,肾素-血管紧张素系统,zh-CN
+aldosterone,醛固酮,zh-CN
+antidiuretic hormone,抗利尿激素,zh-CN
+atrial natriuretic peptide,心房利钠肽,zh-CN
+tidal volume,潮气量,zh-CN
+vital capacity,肺活量,zh-CN
+functional residual capacity,功能余气量,zh-CN
+residual volume,余气量,zh-CN
+minute ventilation,每分通气量,zh-CN
+dead space,无效腔,zh-CN
+ventilation-perfusion ratio,通气血流比,zh-CN
+compliance,顺应性,zh-CN
+airway resistance,气道阻力,zh-CN
+oxygen saturation,血氧饱和度,zh-CN
+oxygen dissociation curve,氧解离曲线,zh-CN
+Bohr effect,波尔效应,zh-CN
+carbon dioxide transport,二氧化碳运输,zh-CN
+gastric acid secretion,胃酸分泌,zh-CN
+gastric emptying,胃排空,zh-CN
+intestinal absorption,肠道吸收,zh-CN
+bile secretion,胆汁分泌,zh-CN
+glomerular filtration rate,肾小球滤过率,zh-CN
+renal blood flow,肾血流量,zh-CN
+tubular reabsorption,肾小管重吸收,zh-CN
+tubular secretion,肾小管分泌,zh-CN
+concentration gradient,浓度梯度,zh-CN
+countercurrent mechanism,逆流机制,zh-CN
+micturition,排尿,zh-CN
+thermoregulation,体温调节,zh-CN
+set point,调定点,zh-CN
+sweating,出汗,zh-CN
+shivering,寒战,zh-CN
+basal metabolic rate,基础代谢率,zh-CN
+energy expenditure,能量消耗,zh-CN
+respiratory quotient,呼吸商,zh-CN
+action potential,动作电位,zh-CN
+resting potential,静息电位,zh-CN
+threshold potential,阈电位,zh-CN
+depolarization,去极化,zh-CN
+repolarization,复极化,zh-CN
+hyperpolarization,超极化,zh-CN
+refractory period,不应期,zh-CN
+excitability,兴奋性,zh-CN
+conduction velocity,传导速度,zh-CN
+synaptic transmission,突触传递,zh-CN
+neurotransmitter,神经递质,zh-CN
+acetylcholine,乙酰胆碱,zh-CN
+dopamine,多巴胺,zh-CN
+serotonin,5-羟色胺,zh-CN
+norepinephrine,去甲肾上腺素,zh-CN
+endorphin,内啡肽,zh-CN
+sensory adaptation,感觉适应,zh-CN
+motor unit,运动单位,zh-CN
+muscle contraction,肌肉收缩,zh-CN
+sliding filament theory,滑行学说,zh-CN
+tetanus,强直收缩,zh-CN
+proprioception,本体感觉,zh-CN
+reflex arc,反射弧,zh-CN
+stretch reflex,牵张反射,zh-CN
+autonomic nervous system,自主神经系统,zh-CN
+sympathetic,交感,zh-CN
+parasympathetic,副交感,zh-CN
+vagus nerve,迷走神经,zh-CN
+hormone,激素,zh-CN
+negative feedback,负反馈,zh-CN
+positive feedback,正反馈,zh-CN
+pituitary,垂体,zh-CN
+thyroid hormone,甲状腺激素,zh-CN
+parathyroid hormone,甲状旁腺激素,zh-CN
+calcitonin,降钙素,zh-CN
+cortisol,皮质醇,zh-CN
+epinephrine,肾上腺素,zh-CN
+growth hormone,生长激素,zh-CN
+prolactin,催乳素,zh-CN
+oxytocin,催产素,zh-CN
+vasopressin,血管升压素,zh-CN
+melatonin,褪黑素,zh-CN
+testosterone,睾酮,zh-CN
+estrogen,雌激素,zh-CN
+progesterone,孕激素,zh-CN
+menstrual cycle,月经周期,zh-CN
+ovulation,排卵,zh-CN
+spermatogenesis,精子发生,zh-CN
+fertilization,受精,zh-CN
+implantation,着床,zh-CN
+lactation,泌乳,zh-CN
+puberty,青春期,zh-CN
+menopause,绝经,zh-CN
+enzyme activity,酶活性,zh-CN
+Michaelis constant,米氏常数,zh-CN
+maximum velocity,最大反应速度,zh-CN
+competitive inhibition,竞争性抑制,zh-CN
+noncompetitive inhibition,非竞争性抑制,zh-CN
+allosteric regulation,别构调节,zh-CN
+coenzyme,辅酶,zh-CN
+nicotinamide adenine dinucleotide,烟酰胺腺嘌呤二核苷酸,zh-CN
+flavin adenine dinucleotide,黄素腺嘌呤二核苷酸,zh-CN
+adenosine triphosphate,三磷酸腺苷,zh-CN
+cyclic adenosine monophosphate,环磷酸腺苷,zh-CN
+second messenger,第二信使,zh-CN
+inositol triphosphate,三磷酸肌醇,zh-CN
+diacylglycerol,二酰甘油,zh-CN
+protein kinase,蛋白激酶,zh-CN
+phosphatase,磷酸酶,zh-CN
+protease,蛋白酶,zh-CN
+nuclease,核酸酶,zh-CN
+ligase,连接酶,zh-CN
+polymerase,聚合酶,zh-CN
+helicase,解旋酶,zh-CN
+topoisomerase,拓扑异构酶,zh-CN
+restriction enzyme,限制性内切酶,zh-CN
+reverse transcriptase,逆转录酶,zh-CN
+telomerase,端粒酶,zh-CN
+hydrolase,水解酶,zh-CN
+ligand binding,配体结合,zh-CN
+binding site,结合位点,zh-CN
+active site,活性中心,zh-CN
+conformational change,构象改变,zh-CN
+quaternary structure,四级结构,zh-CN
+tertiary structure,三级结构,zh-CN
+secondary structure,二级结构,zh-CN
+alpha helix,α螺旋,zh-CN
+beta sheet,β折叠,zh-CN
+disulfide bond,二硫键,zh-CN
+hydrophobic interaction,疏水作用,zh-CN
+hydrogen bond,氢键,zh-CN
+isoelectric point,等电点,zh-CN
+molecular weight,分子量,zh-CN
+vitamin,维生素,zh-CN
+thiamine,硫胺素,zh-CN
+riboflavin,核黄素,zh-CN
+niacin,烟酸,zh-CN
+pyridoxine,吡哆醇,zh-CN
+cobalamin,钴胺素,zh-CN
+ascorbic acid,抗坏血酸,zh-CN
+tocopherol,生育酚,zh-CN
+folate,叶酸,zh-CN
+biotin,生物素,zh-CN
+trace element,微量元素,zh-CN
+selenium,硒,zh-CN
+iodine,碘,zh-CN
+lipid peroxidation,脂质过氧化,zh-CN
+ketone body,酮体,zh-CN
+ketogenesis,酮体生成,zh-CN
+urea cycle,尿素循环,zh-CN
+purine,嘌呤,zh-CN
+pyrimidine,嘧啶,zh-CN
+nucleotide,核苷酸,zh-CN
+nucleoside,核苷,zh-CN
+fatty acid,脂肪酸,zh-CN
+saturated fatty acid,饱和脂肪酸,zh-CN
+unsaturated fatty acid,不饱和脂肪酸,zh-CN
+essential fatty acid,必需脂肪酸,zh-CN
+lipoprotein,脂蛋白,zh-CN
+apolipoprotein,载脂蛋白,zh-CN
+bile acid,胆汁酸,zh-CN
+steroid hormone,类固醇激素,zh-CN
+prostaglandin,前列腺素,zh-CN
+leukotriene,白三烯,zh-CN
+thromboxane,血栓素,zh-CN
+autosomal dominant,常染色体显性,zh-CN
+autosomal recessive,常染色体隐性,zh-CN
+mitochondrial inheritance,线粒体遗传,zh-CN
+imprinting,印记,zh-CN
+anticipation,遗传早现,zh-CN
+mosaicism,嵌合体,zh-CN
+trisomy,三体,zh-CN
+monosomy,单体,zh-CN
+translocation,易位,zh-CN
+inversion,倒位,zh-CN
+duplication,重复,zh-CN
+chromosomal aberration,染色体畸变,zh-CN
+linkage,连锁,zh-CN
+linkage disequilibrium,连锁不平衡,zh-CN
+haplotype,单倍型,zh-CN
+genome-wide association study,全基因组关联研究,zh-CN
+copy number variation,拷贝数变异,zh-CN
+loss of heterozygosity,杂合性丢失,zh-CN
+microsatellite,微卫星,zh-CN
+short tandem repeat,短串联重复,zh-CN
+gene locus,基因座,zh-CN
+pseudogene,假基因,zh-CN
+transposon,转座子,zh-CN
+retrotransposon,逆转录转座子,zh-CN
+splice variant,剪接变异,zh-CN
+isoform,同工型,zh-CN
+ortholog,直系同源,zh-CN
+paralog,旁系同源,zh-CN
+homolog,同源物,zh-CN
+knockin,敲入,zh-CN
+conditional knockout,条件性敲除,zh-CN
+reporter gene,报告基因,zh-CN
+promoter region,启动子区,zh-CN
+regulatory element,调控元件,zh-CN
+transcription start site,转录起始位点,zh-CN
+polyadenylation,多聚腺苷酸化,zh-CN
+RNA interference,RNA干扰,zh-CN
+antisense oligonucleotide,反义寡核苷酸,zh-CN
+aptamer,适配体,zh-CN
+ribozyme,核酶,zh-CN
+synonymous codon,同义密码子,zh-CN
+reading frame,阅读框,zh-CN
+gene fusion,基因融合,zh-CN
+amplification,扩增,zh-CN
+in-frame deletion,框内缺失,zh-CN
+truncating mutation,截短突变,zh-CN
+loss-of-function,功能丧失,zh-CN
+gain-of-function,功能获得,zh-CN
+dominant negative,显性负性,zh-CN
+haploinsufficiency,单倍剂量不足,zh-CN
+degeneration,变性,zh-CN
+hyaline degeneration,玻璃样变,zh-CN
+fatty degeneration,脂肪变性,zh-CN
+amyloidosis,淀粉样变,zh-CN
+calcification,钙化,zh-CN
+cell swelling,细胞肿胀,zh-CN
+karyolysis,核溶解,zh-CN
+karyorrhexis,核碎裂,zh-CN
+pyknosis,核固缩,zh-CN
+coagulative necrosis,凝固性坏死,zh-CN
+liquefactive necrosis,液化性坏死,zh-CN
+caseous necrosis,干酪样坏死,zh-CN
+fat necrosis,脂肪坏死,zh-CN
+fibrinoid necrosis,纤维素样坏死,zh-CN
+gangrene,坏疽,zh-CN
+infarction,梗死,zh-CN
+congestion,充血,zh-CN
+organization,机化,zh-CN
+recanalization,再通,zh-CN
+infiltrate,浸润,zh-CN
+exudate,渗出物,zh-CN
+transudate,漏出液,zh-CN
+granulation tissue,肉芽组织,zh-CN
+fibroblast,成纤维细胞,zh-CN
+collagen,胶原,zh-CN
+scar formation,瘢痕形成,zh-CN
+wound healing,创伤愈合,zh-CN
+regeneration,再生,zh-CN
+adaptation,适应,zh-CN
+reversible injury,可逆性损伤,zh-CN
+irreversible injury,不可逆性损伤,zh-CN
+free radical injury,自由基损伤,zh-CN
+acute inflammation,急性炎症,zh-CN
+chronic inflammation,慢性炎症,zh-CN
+exudative inflammation,渗出性炎症,zh-CN
+granulomatous inflammation,肉芽肿性炎症,zh-CN
+serous inflammation,浆液性炎症,zh-CN
+fibrinous inflammation,纤维素性炎症,zh-CN
+purulent inflammation,化脓性炎症,zh-CN
+phlegmon,蜂窝织炎,zh-CN
+ulceration,溃疡形成,zh-CN
+fatty change,脂肪变,zh-CN
+dysplasia,异型增生,zh-CN
+carcinoma in situ,原位癌,zh-CN
+invasive carcinoma,浸润癌,zh-CN
+lymphatic metastasis,淋巴转移,zh-CN
+hematogenous metastasis,血行转移,zh-CN
+perineural invasion,神经侵犯,zh-CN
+vascular invasion,脉管侵犯,zh-CN
+tumor grade,肿瘤分级,zh-CN
+tumor stage,肿瘤分期,zh-CN
+poorly differentiated,低分化,zh-CN
+well differentiated,高分化,zh-CN
+moderately differentiated,中分化,zh-CN
+undifferentiated,未分化,zh-CN
+primary tumor,原发灶,zh-CN
+recurrent tumor,复发肿瘤,zh-CN
+residual tumor,残留肿瘤,zh-CN
+negative margin,切缘阴性,zh-CN
+positive margin,切缘阳性,zh-CN
+mitotic count,核分裂计数,zh-CN
+first-pass effect,首过效应,zh-CN
+plasma protein binding,血浆蛋白结合率,zh-CN
+volume of distribution,表观分布容积,zh-CN
+placental barrier,胎盘屏障,zh-CN
+biotransformation,生物转化,zh-CN
+cytochrome P450,细胞色素P450,zh-CN
+enzyme induction,酶诱导,zh-CN
+enzyme inhibition,酶抑制,zh-CN
+renal clearance,肾清除率,zh-CN
+hepatic clearance,肝清除率,zh-CN
+therapeutic window,治疗窗,zh-CN
+therapeutic index,治疗指数,zh-CN
+loading dose,负荷剂量,zh-CN
+maintenance dose,维持剂量,zh-CN
+median lethal dose,半数致死量,zh-CN
+median effective dose,半数有效量,zh-CN
+partial agonist,部分激动剂,zh-CN
+inverse agonist,反向激动剂,zh-CN
+competitive antagonist,竞争性拮抗剂,zh-CN
+receptor desensitization,受体脱敏,zh-CN
+tachyphylaxis,快速耐受,zh-CN
+drug tolerance,耐药性,zh-CN
+dependence,依赖性,zh-CN
+withdrawal syndrome,戒断综合征,zh-CN
+drug allergy,药物过敏,zh-CN
+idiosyncratic reaction,特异质反应,zh-CN
+teratogenicity,致畸性,zh-CN
+mutagenicity,致突变性,zh-CN
+carcinogenicity,致癌性,zh-CN
+serious adverse event,严重不良事件,zh-CN
+black box warning,黑框警告,zh-CN
+generic drug,仿制药,zh-CN
+brand name drug,原研药,zh-CN
+bioequivalence,生物等效性,zh-CN
+formulation,制剂,zh-CN
+excipient,辅料,zh-CN
+sustained release,缓释,zh-CN
+enteric coating,肠溶,zh-CN
+intravenous infusion,静脉滴注,zh-CN
+bolus,弹丸式给药,zh-CN
+sublingual,舌下,zh-CN
+topical,局部外用,zh-CN
+inhalation,吸入,zh-CN
+Gram stain,革兰染色,zh-CN
+acid-fast stain,抗酸染色,zh-CN
+culture plate,培养皿,zh-CN
+colony forming unit,菌落形成单位,zh-CN
+colony morphology,菌落形态,zh-CN
+catalase test,过氧化氢酶试验,zh-CN
+coagulase test,凝固酶试验,zh-CN
+oxidase test,氧化酶试验,zh-CN
+minimum inhibitory concentration,最低抑菌浓度,zh-CN
+minimum bactericidal concentration,最低杀菌浓度,zh-CN
+disk diffusion test,纸片扩散法,zh-CN
+beta-lactamase,β内酰胺酶,zh-CN
+extended-spectrum beta-lactamase,超广谱β内酰胺酶,zh-CN
+carbapenemase,碳青霉烯酶,zh-CN
+efflux pump,外排泵,zh-CN
+plasmid-mediated resistance,质粒介导耐药,zh-CN
+conjugation,接合,zh-CN
+bacterial capsule,荚膜,zh-CN
+pili,菌毛,zh-CN
+endospore,内芽孢,zh-CN
+obligate anaerobe,专性厌氧菌,zh-CN
+facultative anaerobe,兼性厌氧菌,zh-CN
+fastidious organism,苛养菌,zh-CN
+viral capsid,病毒衣壳,zh-CN
+viral envelope,病毒包膜,zh-CN
+viral genome,病毒基因组,zh-CN
+viral replication,病毒复制,zh-CN
+lytic cycle,裂解周期,zh-CN
+lysogenic cycle,溶原周期,zh-CN
+provirus,前病毒,zh-CN
+antigenic drift,抗原漂移,zh-CN
+antigenic shift,抗原转换,zh-CN
+host range,宿主范围,zh-CN
+tropism,嗜性,zh-CN
+cytokine storm,细胞因子风暴,zh-CN
+immune evasion,免疫逃逸,zh-CN
+disinfection,消毒,zh-CN
+sterilization,灭菌,zh-CN
+autoclave,高压灭菌,zh-CN
+antiseptic,防腐剂,zh-CN
+nosocomial infection,医院感染,zh-CN
+opportunistic infection,机会性感染,zh-CN
+zoonosis,人畜共患病,zh-CN
+vector-borne,虫媒传播,zh-CN
+airborne transmission,空气传播,zh-CN
+droplet transmission,飞沫传播,zh-CN
+contact transmission,接触传播,zh-CN
+vertical transmission,垂直传播,zh-CN
+incubation period,潜伏期,zh-CN
+window period,窗口期,zh-CN
+carrier state,携带状态,zh-CN
+heavy chain,重链,zh-CN
+light chain,轻链,zh-CN
+Fab region,Fab段,zh-CN
+Fc region,Fc段,zh-CN
+variable region,可变区,zh-CN
+constant region,恒定区,zh-CN
+affinity maturation,亲和力成熟,zh-CN
+somatic hypermutation,体细胞高频突变,zh-CN
+class switching,类别转换,zh-CN
+clonal expansion,克隆扩增,zh-CN
+clonal deletion,克隆清除,zh-CN
+immunological memory,免疫记忆,zh-CN
+antigen presentation,抗原提呈,zh-CN
+antigen-presenting cell,抗原提呈细胞,zh-CN
+costimulation,共刺激,zh-CN
+immune checkpoint,免疫检查点,zh-CN
+adoptive cell transfer,过继细胞治疗,zh-CN
+tumor infiltrating lymphocyte,肿瘤浸润淋巴细胞,zh-CN
+tumor microenvironment,肿瘤微环境,zh-CN
+central tolerance,中枢耐受,zh-CN
+peripheral tolerance,外周耐受,zh-CN
+autoantibody,自身抗体,zh-CN
+antinuclear antibody,抗核抗体,zh-CN
+rheumatoid factor,类风湿因子,zh-CN
+complement activation,补体激活,zh-CN
+classical pathway,经典途径,zh-CN
+alternative pathway,旁路途径,zh-CN
+lectin pathway,凝集素途径,zh-CN
+membrane attack complex,膜攻击复合物,zh-CN
+opsonization,调理作用,zh-CN
+phagocytosis,吞噬作用,zh-CN
+degranulation,脱颗粒,zh-CN
+respiratory burst,呼吸爆发,zh-CN
+cytotoxicity,细胞毒性,zh-CN
+delayed-type hypersensitivity,迟发型超敏反应,zh-CN
+anaphylaxis,过敏性休克,zh-CN
+transplant rejection,移植排斥,zh-CN
+graft-versus-host disease,移植物抗宿主病,zh-CN
+live attenuated vaccine,减毒活疫苗,zh-CN
+inactivated vaccine,灭活疫苗,zh-CN
+subunit vaccine,亚单位疫苗,zh-CN
+booster,加强针,zh-CN
+herd immunity,群体免疫,zh-CN
+simple epithelium,单层上皮,zh-CN
+stratified epithelium,复层上皮,zh-CN
+squamous,鳞状,zh-CN
+cuboidal,立方,zh-CN
+columnar,柱状,zh-CN
+glandular epithelium,腺上皮,zh-CN
+exocrine gland,外分泌腺,zh-CN
+mucous gland,黏液腺,zh-CN
+loose connective tissue,疏松结缔组织,zh-CN
+dense connective tissue,致密结缔组织,zh-CN
+reticular fiber,网状纤维,zh-CN
+elastic fiber,弹性纤维,zh-CN
+ground substance,基质,zh-CN
+plasma cell,浆细胞,zh-CN
+adipocyte,脂肪细胞,zh-CN
+chondrocyte,软骨细胞,zh-CN
+osteoblast,成骨细胞,zh-CN
+osteoclast,破骨细胞,zh-CN
+osteocyte,骨细胞,zh-CN
+haversian system,哈弗斯系统,zh-CN
+striated muscle,横纹肌,zh-CN
+intercalated disc,闰盘,zh-CN
+sarcoplasmic reticulum,肌质网,zh-CN
+myofibril,肌原纤维,zh-CN
+sarcomere,肌节,zh-CN
+neuroglia,神经胶质,zh-CN
+astrocyte,星形胶质细胞,zh-CN
+oligodendrocyte,少突胶质细胞,zh-CN
+microglia,小胶质细胞,zh-CN
+ependymal cell,室管膜细胞,zh-CN
+Schwann cell,施万细胞,zh-CN
+myelin sheath,髓鞘,zh-CN
+node of Ranvier,郎飞结,zh-CN
+blood-testis barrier,血睾屏障,zh-CN
+glomerular basement membrane,肾小球基底膜,zh-CN
+alveolar macrophage,肺泡巨噬细胞,zh-CN
+cumulative incidence,累积发病率,zh-CN
+point prevalence,时点患病率,zh-CN
+period prevalence,期间患病率,zh-CN
+crude rate,粗率,zh-CN
+age-standardized rate,年龄标化率,zh-CN
+direct standardization,直接标化,zh-CN
+indirect standardization,间接标化,zh-CN
+life expectancy,期望寿命,zh-CN
+life table,寿命表,zh-CN
+infant mortality rate,婴儿死亡率,zh-CN
+case fatality rate,病死率,zh-CN
+attack rate,罹患率,zh-CN
+secondary attack rate,续发率,zh-CN
+epidemic,流行,zh-CN
+endemic,地方性流行,zh-CN
+pandemic,大流行,zh-CN
+sporadic,散发,zh-CN
+outbreak,暴发,zh-CN
+surveillance,监测,zh-CN
+screening test,筛检试验,zh-CN
+gold standard,金标准,zh-CN
+lead time bias,领先时间偏倚,zh-CN
+length bias,病程长度偏倚,zh-CN
+recall bias,回忆偏倚,zh-CN
+information bias,信息偏倚,zh-CN
+measurement error,测量误差,zh-CN
+missing data,缺失数据,zh-CN
+multiple imputation,多重插补,zh-CN
+propensity score,倾向性评分,zh-CN
+matched analysis,配对分析,zh-CN
+stratified analysis,分层分析,zh-CN
+effect modification,效应修饰,zh-CN
+mediation analysis,中介分析,zh-CN
+sensitivity analysis,敏感性分析,zh-CN
+non-inferiority trial,非劣效试验,zh-CN
+superiority trial,优效性试验,zh-CN
+equivalence trial,等效性试验,zh-CN
+interim analysis,期中分析,zh-CN
+stopping rule,终止规则,zh-CN
+allocation concealment,分配隐藏,zh-CN
+blinding,盲法,zh-CN
+run-in period,导入期,zh-CN
+washout period,洗脱期,zh-CN
+dropout,脱落,zh-CN
+protocol deviation,方案偏离,zh-CN
+per-protocol analysis,符合方案集分析,zh-CN
+full analysis set,全分析集,zh-CN
+two-sided test,双侧检验,zh-CN
+paired test,配对检验,zh-CN
+analysis of variance,方差分析,zh-CN
+nonparametric test,非参数检验,zh-CN
+chi-square test,卡方检验,zh-CN
+logistic regression,logistic回归,zh-CN
+linear regression,线性回归,zh-CN
+mixed model,混合模型,zh-CN
+generalized estimating equation,广义估计方程,zh-CN
+survival analysis,生存分析,zh-CN
+censoring,删失,zh-CN
+competing risk,竞争风险,zh-CN
+hazard function,风险函数,zh-CN
+proportional hazards assumption,比例风险假定,zh-CN
+overfitting,过拟合,zh-CN
+internal validation,内部验证,zh-CN
+external validation,外部验证,zh-CN
+calibration,校准,zh-CN
+discrimination,区分度,zh-CN
+net reclassification improvement,净重分类改善,zh-CN
+guide RNA,向导RNA,zh-CN
+off-target effect,脱靶效应,zh-CN
+quantitative PCR,定量PCR,zh-CN
+reverse transcription PCR,逆转录PCR,zh-CN
+digital PCR,数字PCR,zh-CN
+shotgun sequencing,鸟枪法测序,zh-CN
+targeted sequencing,靶向测序,zh-CN
+single-cell sequencing,单细胞测序,zh-CN
+spatial transcriptomics,空间转录组,zh-CN
+in situ hybridization,原位杂交,zh-CN
+fluorescence in situ hybridization,荧光原位杂交,zh-CN
+immunoblot,免疫印迹,zh-CN
+two-dimensional electrophoresis,双向电泳,zh-CN
+capillary electrophoresis,毛细管电泳,zh-CN
+high-performance liquid chromatography,高效液相色谱,zh-CN
+gas chromatography,气相色谱,zh-CN
+nuclear magnetic resonance,核磁共振,zh-CN
+isobaric tag,同重同位素标签,zh-CN
+surface plasmon resonance,表面等离子共振,zh-CN
+isothermal titration calorimetry,等温滴定量热,zh-CN
+circular dichroism,圆二色谱,zh-CN
+dynamic light scattering,动态光散射,zh-CN
+electron microscopy,电子显微镜,zh-CN
+transmission electron microscopy,透射电子显微镜,zh-CN
+scanning electron microscopy,扫描电子显微镜,zh-CN
+cryo-electron microscopy,冷冻电镜,zh-CN
+confocal microscopy,共聚焦显微镜,zh-CN
+two-photon microscopy,双光子显微镜,zh-CN
+light sheet microscopy,光片显微镜,zh-CN
+super-resolution microscopy,超分辨显微镜,zh-CN
+fluorescence resonance energy transfer,荧光共振能量转移,zh-CN
+proximity ligation assay,邻近连接试验,zh-CN
+co-immunoprecipitation,免疫共沉淀,zh-CN
+pull-down assay,拉下试验,zh-CN
+yeast two-hybrid,酵母双杂交,zh-CN
+phage display,噬菌体展示,zh-CN
+luciferase reporter assay,荧光素酶报告基因试验,zh-CN
+electrophoretic mobility shift assay,凝胶迁移试验,zh-CN
+chromatin accessibility,染色质可及性,zh-CN
+ribosome profiling,核糖体图谱,zh-CN
+metabolic labeling,代谢标记,zh-CN
+stable isotope labeling,稳定同位素标记,zh-CN
+click chemistry,点击化学,zh-CN
+organoid culture,类器官培养,zh-CN
+three-dimensional culture,三维培养,zh-CN
+cell migration assay,细胞迁移试验,zh-CN
+wound healing assay,划痕试验,zh-CN
+invasion assay,侵袭试验,zh-CN
+colony formation assay,克隆形成试验,zh-CN
+cell viability assay,细胞活力检测,zh-CN
+lactate dehydrogenase release assay,乳酸脱氢酶释放试验,zh-CN
+annexin V staining,膜联蛋白V染色,zh-CN
+cell cycle analysis,细胞周期分析,zh-CN
+mitochondrial membrane potential,线粒体膜电位,zh-CN
+oxygen consumption rate,耗氧率,zh-CN
+extracellular acidification rate,细胞外酸化率,zh-CN

@@ -1,0 +1,804 @@
+source,target,tgt_lng
+disease,疾病,zh-CN
+disorder,障碍,zh-CN
+illness,疾病,zh-CN
+condition,病情,zh-CN
+acute,急性,zh-CN
+chronic,慢性,zh-CN
+congenital,先天性,zh-CN
+acquired,获得性,zh-CN
+primary,原发性,zh-CN
+secondary,继发性,zh-CN
+benign,良性,zh-CN
+malignant,恶性,zh-CN
+infectious,感染性,zh-CN
+inflammatory,炎症性,zh-CN
+autoimmune disease,自身免疫性疾病,zh-CN
+genetic disease,遗传性疾病,zh-CN
+metabolic disease,代谢性疾病,zh-CN
+cardiovascular disease,心血管疾病,zh-CN
+cerebrovascular disease,脑血管疾病,zh-CN
+respiratory disease,呼吸系统疾病,zh-CN
+digestive disease,消化系统疾病,zh-CN
+renal disease,肾脏疾病,zh-CN
+hepatic disease,肝脏疾病,zh-CN
+endocrine disease,内分泌疾病,zh-CN
+hematologic disease,血液系统疾病,zh-CN
+neurological disease,神经系统疾病,zh-CN
+psychiatric disorder,精神障碍,zh-CN
+dermatosis,皮肤病,zh-CN
+tumor,肿瘤,zh-CN
+cancer,癌症,zh-CN
+carcinoma,癌,zh-CN
+sarcoma,肉瘤,zh-CN
+lymphoma,淋巴瘤,zh-CN
+leukemia,白血病,zh-CN
+melanoma,黑色素瘤,zh-CN
+glioma,胶质瘤,zh-CN
+adenoma,腺瘤,zh-CN
+polyp,息肉,zh-CN
+cyst,囊肿,zh-CN
+nodule,结节,zh-CN
+mass,肿块,zh-CN
+ulcer,溃疡,zh-CN
+erosion,糜烂,zh-CN
+abscess,脓肿,zh-CN
+granuloma,肉芽肿,zh-CN
+hyperplasia,增生,zh-CN
+dysplasia,发育异常,zh-CN
+metaplasia,化生,zh-CN
+neoplasia,肿瘤形成,zh-CN
+carcinogenesis,癌变,zh-CN
+tumorigenesis,肿瘤发生,zh-CN
+proliferation,增殖,zh-CN
+invasion,侵袭,zh-CN
+migration,迁移,zh-CN
+angiogenesis,血管生成,zh-CN
+apoptosis,细胞凋亡,zh-CN
+autophagy,自噬,zh-CN
+senescence,衰老,zh-CN
+differentiation,分化,zh-CN
+stemness,干性,zh-CN
+hypertension,高血压,zh-CN
+hypotension,低血压,zh-CN
+prehypertension,高血压前期,zh-CN
+diabetes,糖尿病,zh-CN
+diabetes mellitus,糖尿病,zh-CN
+prediabetes,糖尿病前期,zh-CN
+hyperglycemia,高血糖,zh-CN
+hypoglycemia,低血糖,zh-CN
+dyslipidemia,血脂异常,zh-CN
+hyperlipidemia,高脂血症,zh-CN
+hypercholesterolemia,高胆固醇血症,zh-CN
+hyperuricemia,高尿酸血症,zh-CN
+obesity,肥胖症,zh-CN
+overweight,超重,zh-CN
+malnutrition,营养不良,zh-CN
+cachexia,恶病质,zh-CN
+dehydration,脱水,zh-CN
+electrolyte imbalance,电解质紊乱,zh-CN
+acidosis,酸中毒,zh-CN
+alkalosis,碱中毒,zh-CN
+hypoxia,缺氧,zh-CN
+hypercapnia,高碳酸血症,zh-CN
+anemia,贫血,zh-CN
+iron deficiency anemia,缺铁性贫血,zh-CN
+thalassemia,地中海贫血,zh-CN
+hemolysis,溶血,zh-CN
+coagulopathy,凝血功能障碍,zh-CN
+thrombosis,血栓形成,zh-CN
+thrombus,血栓,zh-CN
+embolus,栓子,zh-CN
+embolism,栓塞,zh-CN
+thrombocytopenia,血小板减少症,zh-CN
+thrombocytosis,血小板增多症,zh-CN
+leukocytosis,白细胞增多,zh-CN
+leukopenia,白细胞减少,zh-CN
+neutropenia,中性粒细胞减少,zh-CN
+pancytopenia,全血细胞减少,zh-CN
+hemorrhage,出血,zh-CN
+hematoma,血肿,zh-CN
+petechia,瘀点,zh-CN
+ecchymosis,瘀斑,zh-CN
+purpura,紫癜,zh-CN
+coronary heart disease,冠心病,zh-CN
+coronary artery disease,冠状动脉疾病,zh-CN
+myocardial infarction,心肌梗死,zh-CN
+acute coronary syndrome,急性冠脉综合征,zh-CN
+angina,心绞痛,zh-CN
+angina pectoris,心绞痛,zh-CN
+unstable angina,不稳定型心绞痛,zh-CN
+arrhythmia,心律失常,zh-CN
+tachycardia,心动过速,zh-CN
+bradycardia,心动过缓,zh-CN
+atrial fibrillation,心房颤动,zh-CN
+ventricular fibrillation,心室颤动,zh-CN
+premature beat,期前收缩,zh-CN
+heart failure,心力衰竭,zh-CN
+cardiac arrest,心搏骤停,zh-CN
+cardiac hypertrophy,心肌肥厚,zh-CN
+cardiomyopathy,心肌病,zh-CN
+myocarditis,心肌炎,zh-CN
+pericarditis,心包炎,zh-CN
+endocarditis,心内膜炎,zh-CN
+valvular disease,瓣膜病,zh-CN
+rheumatic heart disease,风湿性心脏病,zh-CN
+pulmonary heart disease,肺源性心脏病,zh-CN
+aortic dissection,主动脉夹层,zh-CN
+aortic aneurysm,主动脉瘤,zh-CN
+arteriosclerosis,动脉硬化,zh-CN
+atherosclerosis,动脉粥样硬化,zh-CN
+arteritis,动脉炎,zh-CN
+phlebitis,静脉炎,zh-CN
+varicose vein,静脉曲张,zh-CN
+deep vein thrombosis,深静脉血栓形成,zh-CN
+shock,休克,zh-CN
+cardiogenic shock,心源性休克,zh-CN
+syncope,晕厥,zh-CN
+palpitation,心悸,zh-CN
+chest pain,胸痛,zh-CN
+dyspnea,呼吸困难,zh-CN
+orthopnea,端坐呼吸,zh-CN
+cyanosis,发绀,zh-CN
+edema,水肿,zh-CN
+ascites,腹水,zh-CN
+pleural effusion,胸腔积液,zh-CN
+pericardial effusion,心包积液,zh-CN
+stroke,卒中,zh-CN
+cerebral infarction,脑梗死,zh-CN
+cerebral hemorrhage,脑出血,zh-CN
+cerebral ischemia,脑缺血,zh-CN
+transient ischemic attack,短暂性脑缺血发作,zh-CN
+subarachnoid hemorrhage,蛛网膜下腔出血,zh-CN
+intracerebral hemorrhage,脑内出血,zh-CN
+cerebral edema,脑水肿,zh-CN
+hydrocephalus,脑积水,zh-CN
+epilepsy,癫痫,zh-CN
+seizure,发作,zh-CN
+convulsion,惊厥,zh-CN
+headache,头痛,zh-CN
+migraine,偏头痛,zh-CN
+dizziness,头晕,zh-CN
+vertigo,眩晕,zh-CN
+insomnia,失眠,zh-CN
+delirium,谵妄,zh-CN
+dementia,痴呆,zh-CN
+cognitive impairment,认知障碍,zh-CN
+Parkinson disease,帕金森病,zh-CN
+Alzheimer disease,阿尔茨海默病,zh-CN
+multiple sclerosis,多发性硬化,zh-CN
+myasthenia gravis,重症肌无力,zh-CN
+peripheral neuropathy,周围神经病,zh-CN
+radiculopathy,神经根病,zh-CN
+neuralgia,神经痛,zh-CN
+paralysis,瘫痪,zh-CN
+paresis,轻瘫,zh-CN
+hemiplegia,偏瘫,zh-CN
+paraplegia,截瘫,zh-CN
+ataxia,共济失调,zh-CN
+tremor,震颤,zh-CN
+spasticity,痉挛状态,zh-CN
+meningitis,脑膜炎,zh-CN
+encephalitis,脑炎,zh-CN
+brain tumor,脑肿瘤,zh-CN
+traumatic brain injury,创伤性脑损伤,zh-CN
+spinal cord injury,脊髓损伤,zh-CN
+pneumonia,肺炎,zh-CN
+bronchitis,支气管炎,zh-CN
+bronchiolitis,细支气管炎,zh-CN
+asthma,哮喘,zh-CN
+chronic obstructive pulmonary disease,慢性阻塞性肺疾病,zh-CN
+emphysema,肺气肿,zh-CN
+atelectasis,肺不张,zh-CN
+pulmonary fibrosis,肺纤维化,zh-CN
+pulmonary edema,肺水肿,zh-CN
+pulmonary embolism,肺栓塞,zh-CN
+pulmonary hypertension,肺动脉高压,zh-CN
+respiratory failure,呼吸衰竭,zh-CN
+acute respiratory distress syndrome,急性呼吸窘迫综合征,zh-CN
+pleurisy,胸膜炎,zh-CN
+pneumothorax,气胸,zh-CN
+tuberculosis,结核病,zh-CN
+influenza,流行性感冒,zh-CN
+common cold,普通感冒,zh-CN
+COVID-19,新型冠状病毒感染,zh-CN
+cough,咳嗽,zh-CN
+sputum,痰,zh-CN
+hemoptysis,咯血,zh-CN
+wheezing,喘息,zh-CN
+rales,湿啰音,zh-CN
+crackle,爆裂音,zh-CN
+snoring,打鼾,zh-CN
+sleep apnea,睡眠呼吸暂停,zh-CN
+gastritis,胃炎,zh-CN
+peptic ulcer,消化性溃疡,zh-CN
+gastroesophageal reflux,胃食管反流,zh-CN
+dyspepsia,消化不良,zh-CN
+nausea,恶心,zh-CN
+vomiting,呕吐,zh-CN
+hematemesis,呕血,zh-CN
+melena,黑便,zh-CN
+hematochezia,便血,zh-CN
+diarrhea,腹泻,zh-CN
+constipation,便秘,zh-CN
+abdominal pain,腹痛,zh-CN
+bloating,腹胀,zh-CN
+jaundice,黄疸,zh-CN
+hepatitis,肝炎,zh-CN
+fatty liver,脂肪肝,zh-CN
+cirrhosis,肝硬化,zh-CN
+liver failure,肝衰竭,zh-CN
+hepatic encephalopathy,肝性脑病,zh-CN
+cholelithiasis,胆石症,zh-CN
+cholecystitis,胆囊炎,zh-CN
+cholestasis,胆汁淤积,zh-CN
+pancreatitis,胰腺炎,zh-CN
+appendicitis,阑尾炎,zh-CN
+peritonitis,腹膜炎,zh-CN
+bowel obstruction,肠梗阻,zh-CN
+inflammatory bowel disease,炎症性肠病,zh-CN
+Crohn disease,克罗恩病,zh-CN
+ulcerative colitis,溃疡性结肠炎,zh-CN
+irritable bowel syndrome,肠易激综合征,zh-CN
+hemorrhoid,痔,zh-CN
+fistula,瘘,zh-CN
+hernia,疝,zh-CN
+acute kidney injury,急性肾损伤,zh-CN
+chronic kidney disease,慢性肾脏病,zh-CN
+renal failure,肾衰竭,zh-CN
+nephritis,肾炎,zh-CN
+nephrotic syndrome,肾病综合征,zh-CN
+nephrolithiasis,肾结石,zh-CN
+pyelonephritis,肾盂肾炎,zh-CN
+urinary tract infection,尿路感染,zh-CN
+cystitis,膀胱炎,zh-CN
+hematuria,血尿,zh-CN
+proteinuria,蛋白尿,zh-CN
+oliguria,少尿,zh-CN
+anuria,无尿,zh-CN
+polyuria,多尿,zh-CN
+dysuria,排尿困难,zh-CN
+urinary incontinence,尿失禁,zh-CN
+renal replacement therapy,肾脏替代治疗,zh-CN
+dialysis,透析,zh-CN
+hemodialysis,血液透析,zh-CN
+peritoneal dialysis,腹膜透析,zh-CN
+thyroid disease,甲状腺疾病,zh-CN
+hyperthyroidism,甲状腺功能亢进,zh-CN
+hypothyroidism,甲状腺功能减退,zh-CN
+thyroid nodule,甲状腺结节,zh-CN
+goiter,甲状腺肿,zh-CN
+adrenal insufficiency,肾上腺功能不全,zh-CN
+Cushing syndrome,库欣综合征,zh-CN
+osteoporosis,骨质疏松症,zh-CN
+osteoarthritis,骨关节炎,zh-CN
+rheumatoid arthritis,类风湿关节炎,zh-CN
+gout,痛风,zh-CN
+psoriatic arthritis,银屑病关节炎,zh-CN
+spondylitis,脊椎炎,zh-CN
+myopathy,肌病,zh-CN
+myalgia,肌痛,zh-CN
+arthralgia,关节痛,zh-CN
+arthritis,关节炎,zh-CN
+fracture,骨折,zh-CN
+dislocation,脱位,zh-CN
+subluxation,半脱位,zh-CN
+sprain,扭伤,zh-CN
+strain,劳损,zh-CN
+contusion,挫伤,zh-CN
+laceration,裂伤,zh-CN
+wound,伤口,zh-CN
+burn,烧伤,zh-CN
+scar,瘢痕,zh-CN
+keloid,瘢痕疙瘩,zh-CN
+contracture,挛缩,zh-CN
+deformity,畸形,zh-CN
+systemic lupus erythematosus,系统性红斑狼疮,zh-CN
+vasculitis,血管炎,zh-CN
+psoriasis,银屑病,zh-CN
+eczema,湿疹,zh-CN
+dermatitis,皮炎,zh-CN
+urticaria,荨麻疹,zh-CN
+acne,痤疮,zh-CN
+skin rash,皮疹,zh-CN
+pruritus,瘙痒,zh-CN
+alopecia,脱发,zh-CN
+pigmentation,色素沉着,zh-CN
+cataract,白内障,zh-CN
+glaucoma,青光眼,zh-CN
+retinopathy,视网膜病变,zh-CN
+macular degeneration,黄斑变性,zh-CN
+conjunctivitis,结膜炎,zh-CN
+keratitis,角膜炎,zh-CN
+uveitis,葡萄膜炎,zh-CN
+refractive error,屈光不正,zh-CN
+hearing loss,听力损失,zh-CN
+tinnitus,耳鸣,zh-CN
+otitis media,中耳炎,zh-CN
+sinusitis,鼻窦炎,zh-CN
+rhinitis,鼻炎,zh-CN
+pharyngitis,咽炎,zh-CN
+tonsillitis,扁桃体炎,zh-CN
+laryngitis,喉炎,zh-CN
+dental caries,龋齿,zh-CN
+periodontitis,牙周炎,zh-CN
+schizophrenia,精神分裂症,zh-CN
+depression,抑郁,zh-CN
+anxiety disorder,焦虑障碍,zh-CN
+bipolar disorder,双相障碍,zh-CN
+obsessive-compulsive disorder,强迫症,zh-CN
+post-traumatic stress disorder,创伤后应激障碍,zh-CN
+substance abuse,物质滥用,zh-CN
+addiction,成瘾,zh-CN
+suicide,自杀,zh-CN
+sepsis,脓毒症,zh-CN
+septic shock,感染性休克,zh-CN
+bacteremia,菌血症,zh-CN
+toxemia,毒血症,zh-CN
+fever,发热,zh-CN
+hypothermia,低体温,zh-CN
+fatigue,疲劳,zh-CN
+anorexia,厌食,zh-CN
+weight loss,体重下降,zh-CN
+night sweat,盗汗,zh-CN
+pain,疼痛,zh-CN
+acute pain,急性疼痛,zh-CN
+chronic pain,慢性疼痛,zh-CN
+pallor,苍白,zh-CN
+lymphadenopathy,淋巴结肿大,zh-CN
+hepatomegaly,肝大,zh-CN
+splenomegaly,脾大,zh-CN
+organomegaly,器官肿大,zh-CN
+heart,心脏,zh-CN
+atrium,心房,zh-CN
+ventricle,心室,zh-CN
+myocardium,心肌,zh-CN
+pericardium,心包,zh-CN
+endocardium,心内膜,zh-CN
+valve,瓣膜,zh-CN
+coronary artery,冠状动脉,zh-CN
+aorta,主动脉,zh-CN
+artery,动脉,zh-CN
+vein,静脉,zh-CN
+capillary,毛细血管,zh-CN
+arteriole,小动脉,zh-CN
+venule,小静脉,zh-CN
+blood vessel,血管,zh-CN
+blood pressure,血压,zh-CN
+heart rate,心率,zh-CN
+cardiac output,心输出量,zh-CN
+ejection fraction,射血分数,zh-CN
+lung,肺,zh-CN
+lobe,肺叶,zh-CN
+bronchus,支气管,zh-CN
+bronchiole,细支气管,zh-CN
+alveolus,肺泡,zh-CN
+pleura,胸膜,zh-CN
+diaphragm,膈,zh-CN
+trachea,气管,zh-CN
+larynx,喉,zh-CN
+nasal cavity,鼻腔,zh-CN
+pharynx,咽,zh-CN
+esophagus,食管,zh-CN
+stomach,胃,zh-CN
+duodenum,十二指肠,zh-CN
+jejunum,空肠,zh-CN
+ileum,回肠,zh-CN
+colon,结肠,zh-CN
+rectum,直肠,zh-CN
+anus,肛门,zh-CN
+liver,肝,zh-CN
+gallbladder,胆囊,zh-CN
+bile duct,胆管,zh-CN
+pancreas,胰腺,zh-CN
+spleen,脾,zh-CN
+peritoneum,腹膜,zh-CN
+kidney,肾,zh-CN
+ureter,输尿管,zh-CN
+bladder,膀胱,zh-CN
+urethra,尿道,zh-CN
+prostate,前列腺,zh-CN
+testis,睾丸,zh-CN
+ovary,卵巢,zh-CN
+uterus,子宫,zh-CN
+cervix,宫颈,zh-CN
+vagina,阴道,zh-CN
+fallopian tube,输卵管,zh-CN
+placenta,胎盘,zh-CN
+fetus,胎儿,zh-CN
+neonate,新生儿,zh-CN
+infant,婴儿,zh-CN
+child,儿童,zh-CN
+adolescent,青少年,zh-CN
+adult,成人,zh-CN
+elderly,老年人,zh-CN
+brain,脑,zh-CN
+cerebrum,大脑,zh-CN
+cerebellum,小脑,zh-CN
+brainstem,脑干,zh-CN
+hippocampus,海马,zh-CN
+cortex,皮质,zh-CN
+spinal cord,脊髓,zh-CN
+nerve,神经,zh-CN
+neuron,神经元,zh-CN
+axon,轴突,zh-CN
+dendrite,树突,zh-CN
+synapse,突触,zh-CN
+ganglion,神经节,zh-CN
+bone,骨,zh-CN
+cartilage,软骨,zh-CN
+joint,关节,zh-CN
+ligament,韧带,zh-CN
+tendon,肌腱,zh-CN
+skeletal muscle,骨骼肌,zh-CN
+smooth muscle,平滑肌,zh-CN
+adipose tissue,脂肪组织,zh-CN
+connective tissue,结缔组织,zh-CN
+epithelium,上皮,zh-CN
+endothelium,内皮,zh-CN
+skin,皮肤,zh-CN
+epidermis,表皮,zh-CN
+dermis,真皮,zh-CN
+subcutaneous,皮下,zh-CN
+thyroid gland,甲状腺,zh-CN
+parathyroid gland,甲状旁腺,zh-CN
+adrenal gland,肾上腺,zh-CN
+pituitary gland,垂体,zh-CN
+hypothalamus,下丘脑,zh-CN
+pineal gland,松果体,zh-CN
+bone marrow,骨髓,zh-CN
+lymph node,淋巴结,zh-CN
+thymus,胸腺,zh-CN
+symptom,症状,zh-CN
+sign,体征,zh-CN
+syndrome,综合征,zh-CN
+manifestation,表现,zh-CN
+onset,发病,zh-CN
+duration,病程,zh-CN
+severity,严重程度,zh-CN
+exacerbation,加重,zh-CN
+remission,缓解,zh-CN
+relapse,复发,zh-CN
+recurrence,再发,zh-CN
+progression,进展,zh-CN
+deterioration,恶化,zh-CN
+complication,并发症,zh-CN
+sequela,后遗症,zh-CN
+comorbidity,合并症,zh-CN
+contraindication,禁忌证,zh-CN
+indication,适应证,zh-CN
+diagnosis,诊断,zh-CN
+misdiagnosis,误诊,zh-CN
+differential diagnosis,鉴别诊断,zh-CN
+screening,筛查,zh-CN
+examination,检查,zh-CN
+physical examination,体格检查,zh-CN
+medical history,病史,zh-CN
+family history,家族史,zh-CN
+prognosis,预后,zh-CN
+mortality,死亡率,zh-CN
+morbidity,病残率,zh-CN
+incidence,发病率,zh-CN
+prevalence,患病率,zh-CN
+survival,生存,zh-CN
+survival rate,生存率,zh-CN
+five-year survival,5年生存率,zh-CN
+relapse-free survival,无复发生存,zh-CN
+overall survival,总生存,zh-CN
+quality of life,生活质量,zh-CN
+outcome,结局,zh-CN
+adverse event,不良事件,zh-CN
+side effect,副作用,zh-CN
+toxicity,毒性,zh-CN
+tolerance,耐受性,zh-CN
+efficacy,疗效,zh-CN
+effectiveness,有效性,zh-CN
+safety,安全性,zh-CN
+blood test,血液检查,zh-CN
+blood routine,血常规,zh-CN
+urine routine,尿常规,zh-CN
+biochemistry,生化检查,zh-CN
+serology,血清学检查,zh-CN
+coagulation test,凝血功能检查,zh-CN
+creatinine,肌酐,zh-CN
+urea,尿素,zh-CN
+uric acid,尿酸,zh-CN
+albumin,白蛋白,zh-CN
+globulin,球蛋白,zh-CN
+bilirubin,胆红素,zh-CN
+transaminase,转氨酶,zh-CN
+alkaline phosphatase,碱性磷酸酶,zh-CN
+gamma-glutamyl transferase,γ-谷氨酰转移酶,zh-CN
+amylase,淀粉酶,zh-CN
+lipase,脂肪酶,zh-CN
+glucose,葡萄糖,zh-CN
+fasting glucose,空腹血糖,zh-CN
+glycated hemoglobin,糖化血红蛋白,zh-CN
+insulin resistance,胰岛素抵抗,zh-CN
+cholesterol,胆固醇,zh-CN
+triglyceride,甘油三酯,zh-CN
+low-density lipoprotein,低密度脂蛋白,zh-CN
+high-density lipoprotein,高密度脂蛋白,zh-CN
+electrolyte,电解质,zh-CN
+sodium,钠,zh-CN
+potassium,钾,zh-CN
+calcium,钙,zh-CN
+chloride,氯,zh-CN
+magnesium,镁,zh-CN
+phosphorus,磷,zh-CN
+arterial blood gas,动脉血气,zh-CN
+hemoglobin,血红蛋白,zh-CN
+hematocrit,血细胞比容,zh-CN
+white blood cell count,白细胞计数,zh-CN
+platelet count,血小板计数,zh-CN
+erythrocyte sedimentation rate,红细胞沉降率,zh-CN
+C-reactive protein,C反应蛋白,zh-CN
+procalcitonin,降钙素原,zh-CN
+tumor marker,肿瘤标志物,zh-CN
+alpha-fetoprotein,甲胎蛋白,zh-CN
+carcinoembryonic antigen,癌胚抗原,zh-CN
+troponin,肌钙蛋白,zh-CN
+creatine kinase,肌酸激酶,zh-CN
+brain natriuretic peptide,脑利钠肽,zh-CN
+thyroid stimulating hormone,促甲状腺激素,zh-CN
+antibody titer,抗体滴度,zh-CN
+culture,培养,zh-CN
+drug susceptibility test,药物敏感性试验,zh-CN
+electrocardiogram,心电图,zh-CN
+echocardiography,超声心动图,zh-CN
+ultrasonography,超声检查,zh-CN
+radiography,放射摄影,zh-CN
+X-ray,X线检查,zh-CN
+computed tomography,计算机断层扫描,zh-CN
+magnetic resonance imaging,磁共振成像,zh-CN
+positron emission tomography,正电子发射断层成像,zh-CN
+angiography,血管造影,zh-CN
+endoscopy,内镜检查,zh-CN
+colonoscopy,结肠镜检查,zh-CN
+gastroscopy,胃镜检查,zh-CN
+bronchoscopy,支气管镜检查,zh-CN
+laparoscopy,腹腔镜检查,zh-CN
+biopsy,活检,zh-CN
+pathology,病理学,zh-CN
+histology,组织学,zh-CN
+cytology,细胞学,zh-CN
+frozen section,冷冻切片,zh-CN
+immunohistochemistry,免疫组织化学,zh-CN
+staging,分期,zh-CN
+grading,分级,zh-CN
+imaging,影像学检查,zh-CN
+treatment,治疗,zh-CN
+therapy,治疗,zh-CN
+management,处理,zh-CN
+intervention,干预,zh-CN
+conservative treatment,保守治疗,zh-CN
+symptomatic treatment,对症治疗,zh-CN
+supportive care,支持治疗,zh-CN
+empirical treatment,经验性治疗,zh-CN
+surgery,手术,zh-CN
+operation,手术,zh-CN
+resection,切除术,zh-CN
+excision,切除,zh-CN
+anastomosis,吻合,zh-CN
+graft,移植,zh-CN
+transplantation,移植术,zh-CN
+implantation,植入,zh-CN
+drainage,引流,zh-CN
+catheterization,置管,zh-CN
+stent,支架,zh-CN
+bypass,旁路,zh-CN
+anesthesia,麻醉,zh-CN
+general anesthesia,全身麻醉,zh-CN
+local anesthesia,局部麻醉,zh-CN
+incision,切口,zh-CN
+suture,缝合,zh-CN
+debridement,清创,zh-CN
+hemostasis,止血,zh-CN
+chemotherapy,化疗,zh-CN
+neoadjuvant chemotherapy,新辅助化疗,zh-CN
+adjuvant chemotherapy,辅助化疗,zh-CN
+radiotherapy,放射治疗,zh-CN
+immunotherapy,免疫治疗,zh-CN
+targeted therapy,靶向治疗,zh-CN
+hormone therapy,激素治疗,zh-CN
+gene therapy,基因治疗,zh-CN
+cell therapy,细胞治疗,zh-CN
+physical therapy,物理治疗,zh-CN
+rehabilitation,康复,zh-CN
+palliative care,姑息治疗,zh-CN
+dose,剂量,zh-CN
+dosage,剂量,zh-CN
+regimen,方案,zh-CN
+course,疗程,zh-CN
+administration,给药,zh-CN
+oral administration,口服给药,zh-CN
+intravenous,静脉内,zh-CN
+intramuscular,肌内,zh-CN
+subcutaneous injection,皮下注射,zh-CN
+infusion,输注,zh-CN
+injection,注射,zh-CN
+drug,药物,zh-CN
+medication,药物,zh-CN
+antibiotic,抗生素,zh-CN
+antibacterial,抗菌药,zh-CN
+antiviral,抗病毒药,zh-CN
+antifungal,抗真菌药,zh-CN
+antihypertensive,降压药,zh-CN
+diuretic,利尿剂,zh-CN
+beta blocker,β受体阻滞剂,zh-CN
+calcium channel blocker,钙通道阻滞剂,zh-CN
+ACE inhibitor,血管紧张素转换酶抑制剂,zh-CN
+angiotensin receptor blocker,血管紧张素受体阻滞剂,zh-CN
+statin,他汀类药物,zh-CN
+anticoagulant,抗凝药,zh-CN
+antiplatelet,抗血小板药,zh-CN
+thrombolytic,溶栓药,zh-CN
+corticosteroid,糖皮质激素,zh-CN
+glucocorticoid,糖皮质激素,zh-CN
+immunosuppressant,免疫抑制剂,zh-CN
+nonsteroidal anti-inflammatory drug,非甾体抗炎药,zh-CN
+analgesic,镇痛药,zh-CN
+opioid,阿片类药物,zh-CN
+antipyretic,退热药,zh-CN
+antiemetic,止吐药,zh-CN
+sedative,镇静药,zh-CN
+antidepressant,抗抑郁药,zh-CN
+antipsychotic,抗精神病药,zh-CN
+bronchodilator,支气管扩张剂,zh-CN
+proton pump inhibitor,质子泵抑制剂,zh-CN
+antacid,抗酸药,zh-CN
+laxative,泻药,zh-CN
+insulin,胰岛素,zh-CN
+metformin,二甲双胍,zh-CN
+aspirin,阿司匹林,zh-CN
+heparin,肝素,zh-CN
+warfarin,华法林,zh-CN
+clopidogrel,氯吡格雷,zh-CN
+nitroglycerin,硝酸甘油,zh-CN
+furosemide,呋塞米,zh-CN
+digoxin,地高辛,zh-CN
+amiodarone,胺碘酮,zh-CN
+morphine,吗啡,zh-CN
+penicillin,青霉素,zh-CN
+cephalosporin,头孢菌素,zh-CN
+vancomycin,万古霉素,zh-CN
+dexamethasone,地塞米松,zh-CN
+prednisone,泼尼松,zh-CN
+placebo,安慰剂,zh-CN
+vehicle,溶媒,zh-CN
+dose-dependent,剂量依赖性,zh-CN
+half-life,半衰期,zh-CN
+bioavailability,生物利用度,zh-CN
+metabolism,代谢,zh-CN
+excretion,排泄,zh-CN
+clearance,清除率,zh-CN
+drug interaction,药物相互作用,zh-CN
+overdose,过量,zh-CN
+poisoning,中毒,zh-CN
+study,研究,zh-CN
+trial,试验,zh-CN
+clinical trial,临床试验,zh-CN
+randomized controlled trial,随机对照试验,zh-CN
+cohort study,队列研究,zh-CN
+case-control study,病例对照研究,zh-CN
+cross-sectional study,横断面研究,zh-CN
+retrospective study,回顾性研究,zh-CN
+prospective study,前瞻性研究,zh-CN
+observational study,观察性研究,zh-CN
+meta-analysis,荟萃分析,zh-CN
+systematic review,系统评价,zh-CN
+case report,病例报告,zh-CN
+pilot study,预试验,zh-CN
+sample size,样本量,zh-CN
+randomization,随机化,zh-CN
+placebo-controlled,安慰剂对照,zh-CN
+double-blind,双盲,zh-CN
+open-label,开放标签,zh-CN
+crossover,交叉设计,zh-CN
+inclusion criteria,纳入标准,zh-CN
+exclusion criteria,排除标准,zh-CN
+endpoint,终点,zh-CN
+primary endpoint,主要终点,zh-CN
+secondary endpoint,次要终点,zh-CN
+follow-up,随访,zh-CN
+baseline,基线,zh-CN
+compliance,依从性,zh-CN
+adherence,依从性,zh-CN
+attrition,失访,zh-CN
+bias,偏倚,zh-CN
+selection bias,选择偏倚,zh-CN
+confounding,混杂,zh-CN
+statistical significance,统计学意义,zh-CN
+significance,显著性,zh-CN
+p value,P值,zh-CN
+confidence interval,置信区间,zh-CN
+odds ratio,比值比,zh-CN
+risk ratio,危险度比,zh-CN
+hazard ratio,风险比,zh-CN
+relative risk,相对危险度,zh-CN
+absolute risk,绝对危险度,zh-CN
+number needed to treat,需治疗人数,zh-CN
+sensitivity,灵敏度,zh-CN
+specificity,特异度,zh-CN
+positive predictive value,阳性预测值,zh-CN
+negative predictive value,阴性预测值,zh-CN
+accuracy,准确度,zh-CN
+precision,精密度,zh-CN
+validity,效度,zh-CN
+reliability,信度,zh-CN
+correlation,相关性,zh-CN
+regression,回归,zh-CN
+multivariate analysis,多因素分析,zh-CN
+subgroup analysis,亚组分析,zh-CN
+intention-to-treat,意向性治疗,zh-CN
+per-protocol,符合方案,zh-CN
+power,检验效能,zh-CN
+type I error,Ⅰ类错误,zh-CN
+type II error,Ⅱ类错误,zh-CN
+normal distribution,正态分布,zh-CN
+median,中位数,zh-CN
+mean,均值,zh-CN
+standard deviation,标准差,zh-CN
+standard error,标准误,zh-CN
+range,范围,zh-CN
+interquartile range,四分位间距,zh-CN
+proportion,比例,zh-CN
+rate,率,zh-CN
+ratio,比,zh-CN
+trend,趋势,zh-CN
+association,关联,zh-CN
+causality,因果关系,zh-CN
+risk factor,危险因素,zh-CN
+protective factor,保护因素,zh-CN
+predictor,预测因子,zh-CN
+biomarker,生物标志物,zh-CN
+mechanism,机制,zh-CN
+pathway,通路,zh-CN
+target,靶点,zh-CN
+receptor,受体,zh-CN
+ligand,配体,zh-CN
+expression,表达,zh-CN
+upregulation,上调,zh-CN
+downregulation,下调,zh-CN
+activation,激活,zh-CN
+inhibition,抑制,zh-CN
+knockdown,敲低,zh-CN
+knockout,敲除,zh-CN
+overexpression,过表达,zh-CN
+mutation,突变,zh-CN
+genotype,基因型,zh-CN
+phenotype,表型,zh-CN
+in vitro,体外,zh-CN
+in vivo,体内,zh-CN
+ex vivo,离体,zh-CN
+cell line,细胞系,zh-CN
+animal model,动物模型,zh-CN
+mouse model,小鼠模型,zh-CN
+patient,患者,zh-CN
+subject,受试者,zh-CN
+volunteer,志愿者,zh-CN
+physician,医师,zh-CN
+surgeon,外科医师,zh-CN
+nurse,护士,zh-CN
+pharmacist,药师,zh-CN
+internal medicine,内科,zh-CN
+surgery department,外科,zh-CN
+pediatrics,儿科,zh-CN
+obstetrics,产科,zh-CN
+gynecology,妇科,zh-CN
+cardiology,心脏病学,zh-CN
+neurology,神经病学,zh-CN
+oncology,肿瘤学,zh-CN
+radiology,放射学,zh-CN
+anesthesiology,麻醉学,zh-CN
+emergency medicine,急诊医学,zh-CN
+intensive care unit,重症监护病房,zh-CN
+outpatient,门诊患者,zh-CN
+inpatient,住院患者,zh-CN
+admission,入院,zh-CN
+discharge,出院,zh-CN
+referral,转诊,zh-CN
+consultation,会诊,zh-CN
+informed consent,知情同意,zh-CN
+ethics,伦理,zh-CN
+confidentiality,保密,zh-CN

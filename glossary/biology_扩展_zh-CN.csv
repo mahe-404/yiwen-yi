@@ -1,0 +1,286 @@
+source,target,tgt_lng
+messenger RNA,信使RNA,zh-CN
+transfer RNA,转运RNA,zh-CN
+ribosomal RNA,核糖体RNA,zh-CN
+long non-coding RNA,长链非编码RNA,zh-CN
+microRNA,微小RNA,zh-CN
+small interfering RNA,小干扰RNA,zh-CN
+gene expression,基因表达,zh-CN
+gene silencing,基因沉默,zh-CN
+genome,基因组,zh-CN
+genomics,基因组学,zh-CN
+transcriptome,转录组,zh-CN
+proteome,蛋白质组,zh-CN
+metabolome,代谢组,zh-CN
+transcript,转录本,zh-CN
+transcription,转录,zh-CN
+translation,翻译,zh-CN
+replication,复制,zh-CN
+reverse transcription,逆转录,zh-CN
+promoter,启动子,zh-CN
+enhancer,增强子,zh-CN
+silencer,沉默子,zh-CN
+intron,内含子,zh-CN
+exon,外显子,zh-CN
+codon,密码子,zh-CN
+anticodon,反密码子,zh-CN
+open reading frame,开放阅读框,zh-CN
+splice site,剪接位点,zh-CN
+alternative splicing,可变剪接,zh-CN
+mutation,突变,zh-CN
+variant,变异,zh-CN
+polymorphism,多态性,zh-CN
+single nucleotide polymorphism,单核苷酸多态性,zh-CN
+frameshift mutation,移码突变,zh-CN
+missense mutation,错义突变,zh-CN
+nonsense mutation,无义突变,zh-CN
+silent mutation,同义突变,zh-CN
+germline mutation,胚系突变,zh-CN
+somatic mutation,体细胞突变,zh-CN
+allele,等位基因,zh-CN
+genotype,基因型,zh-CN
+phenotype,表型,zh-CN
+heterozygous,杂合子,zh-CN
+homozygous,纯合子,zh-CN
+carrier,携带者,zh-CN
+pedigree,系谱,zh-CN
+penetrance,外显率,zh-CN
+epigenetics,表观遗传学,zh-CN
+methylation,甲基化,zh-CN
+histone,组蛋白,zh-CN
+chromatin,染色质,zh-CN
+chromosome,染色体,zh-CN
+telomere,端粒,zh-CN
+centromere,着丝粒,zh-CN
+karyotype,核型,zh-CN
+aneuploidy,非整倍体,zh-CN
+homologous recombination,同源重组,zh-CN
+non-homologous end joining,非同源末端连接,zh-CN
+gene editing,基因编辑,zh-CN
+gene knockout,基因敲除,zh-CN
+gene knockdown,基因敲低,zh-CN
+transgenic,转基因,zh-CN
+recombinant,重组,zh-CN
+plasmid,质粒,zh-CN
+vector,载体,zh-CN
+transfection,转染,zh-CN
+transduction,转导,zh-CN
+primer,引物,zh-CN
+probe,探针,zh-CN
+amplicon,扩增产物,zh-CN
+library,文库,zh-CN
+sequencing,测序,zh-CN
+next-generation sequencing,二代测序,zh-CN
+whole genome sequencing,全基因组测序,zh-CN
+exome sequencing,外显子组测序,zh-CN
+microarray,微阵列,zh-CN
+hybridization,杂交,zh-CN
+alignment,比对,zh-CN
+assembly,组装,zh-CN
+cell membrane,细胞膜,zh-CN
+plasma membrane,质膜,zh-CN
+cytoplasm,细胞质,zh-CN
+cytosol,胞质溶胶,zh-CN
+nucleus,细胞核,zh-CN
+nucleolus,核仁,zh-CN
+mitochondria,线粒体,zh-CN
+ribosome,核糖体,zh-CN
+endoplasmic reticulum,内质网,zh-CN
+Golgi apparatus,高尔基体,zh-CN
+lysosome,溶酶体,zh-CN
+peroxisome,过氧化物酶体,zh-CN
+cytoskeleton,细胞骨架,zh-CN
+microtubule,微管,zh-CN
+intermediate filament,中间丝,zh-CN
+cilium,纤毛,zh-CN
+flagellum,鞭毛,zh-CN
+vesicle,囊泡,zh-CN
+autophagy,自噬,zh-CN
+apoptosis,凋亡,zh-CN
+pyroptosis,焦亡,zh-CN
+ferroptosis,铁死亡,zh-CN
+proliferation,增殖,zh-CN
+differentiation,分化,zh-CN
+senescence,衰老,zh-CN
+cell cycle,细胞周期,zh-CN
+mitosis,有丝分裂,zh-CN
+meiosis,减数分裂,zh-CN
+cell adhesion,细胞黏附,zh-CN
+extracellular matrix,细胞外基质,zh-CN
+signal transduction,信号转导,zh-CN
+receptor,受体,zh-CN
+ligand,配体,zh-CN
+agonist,激动剂,zh-CN
+antagonist,拮抗剂,zh-CN
+inhibitor,抑制剂,zh-CN
+cytokine,细胞因子,zh-CN
+chemokine,趋化因子,zh-CN
+growth factor,生长因子,zh-CN
+transcription factor,转录因子,zh-CN
+signaling pathway,信号通路,zh-CN
+cascade,级联反应,zh-CN
+feedback loop,反馈环路,zh-CN
+homeostasis,稳态,zh-CN
+stem cell,干细胞,zh-CN
+induced pluripotent stem cell,诱导多能干细胞,zh-CN
+organoid,类器官,zh-CN
+cell line,细胞系,zh-CN
+primary culture,原代培养,zh-CN
+passage,传代,zh-CN
+confluence,汇合度,zh-CN
+antigen,抗原,zh-CN
+antibody,抗体,zh-CN
+epitope,表位,zh-CN
+monoclonal antibody,单克隆抗体,zh-CN
+polyclonal antibody,多克隆抗体,zh-CN
+immune response,免疫应答,zh-CN
+innate immunity,固有免疫,zh-CN
+adaptive immunity,适应性免疫,zh-CN
+humoral immunity,体液免疫,zh-CN
+cellular immunity,细胞免疫,zh-CN
+lymphocyte,淋巴细胞,zh-CN
+macrophage,巨噬细胞,zh-CN
+neutrophil,中性粒细胞,zh-CN
+dendritic cell,树突状细胞,zh-CN
+natural killer cell,自然杀伤细胞,zh-CN
+mast cell,肥大细胞,zh-CN
+complement,补体,zh-CN
+immunoglobulin,免疫球蛋白,zh-CN
+interleukin,白细胞介素,zh-CN
+interferon,干扰素,zh-CN
+tumor necrosis factor,肿瘤坏死因子,zh-CN
+major histocompatibility complex,主要组织相容性复合体,zh-CN
+human leukocyte antigen,人类白细胞抗原,zh-CN
+autoimmunity,自身免疫,zh-CN
+immunosuppression,免疫抑制,zh-CN
+immunodeficiency,免疫缺陷,zh-CN
+hypersensitivity,超敏反应,zh-CN
+allergy,变态反应,zh-CN
+vaccine,疫苗,zh-CN
+adjuvant,佐剂,zh-CN
+neutralization,中和作用,zh-CN
+enzyme,酶,zh-CN
+substrate,底物,zh-CN
+cofactor,辅因子,zh-CN
+catalysis,催化,zh-CN
+affinity,亲和力,zh-CN
+specific activity,比活性,zh-CN
+glycolysis,糖酵解,zh-CN
+oxidative phosphorylation,氧化磷酸化,zh-CN
+tricarboxylic acid cycle,三羧酸循环,zh-CN
+beta-oxidation,β氧化,zh-CN
+gluconeogenesis,糖异生,zh-CN
+glycogen,糖原,zh-CN
+insulin,胰岛素,zh-CN
+glucagon,胰高血糖素,zh-CN
+lipogenesis,脂肪生成,zh-CN
+lipolysis,脂肪分解,zh-CN
+cholesterol,胆固醇,zh-CN
+triglyceride,甘油三酯,zh-CN
+phospholipid,磷脂,zh-CN
+amino acid,氨基酸,zh-CN
+polypeptide,多肽,zh-CN
+denaturation,变性,zh-CN
+post-translational modification,翻译后修饰,zh-CN
+phosphorylation,磷酸化,zh-CN
+glycosylation,糖基化,zh-CN
+ubiquitination,泛素化,zh-CN
+acetylation,乙酰化,zh-CN
+proteolysis,蛋白水解,zh-CN
+oxidative stress,氧化应激,zh-CN
+reactive oxygen species,活性氧,zh-CN
+antioxidant,抗氧化剂,zh-CN
+free radical,自由基,zh-CN
+buffer,缓冲液,zh-CN
+bacteria,细菌,zh-CN
+virus,病毒,zh-CN
+fungus,真菌,zh-CN
+parasite,寄生虫,zh-CN
+strain,菌株,zh-CN
+colony,菌落,zh-CN
+culture medium,培养基,zh-CN
+inoculation,接种,zh-CN
+Gram-negative,革兰阴性,zh-CN
+Gram-positive,革兰阳性,zh-CN
+aerobic,需氧,zh-CN
+anaerobic,厌氧,zh-CN
+antibiotic,抗生素,zh-CN
+antimicrobial resistance,抗菌药物耐药,zh-CN
+virulence,毒力,zh-CN
+pathogenicity,致病性,zh-CN
+colonization,定植,zh-CN
+biofilm,生物膜,zh-CN
+spore,芽孢,zh-CN
+toxin,毒素,zh-CN
+endotoxin,内毒素,zh-CN
+exotoxin,外毒素,zh-CN
+prion,朊粒,zh-CN
+microbiome,微生物组,zh-CN
+gut microbiota,肠道菌群,zh-CN
+probiotic,益生菌,zh-CN
+species,物种,zh-CN
+genus,属,zh-CN
+western blot,蛋白质印迹,zh-CN
+northern blot,RNA印迹,zh-CN
+southern blot,DNA印迹,zh-CN
+enzyme-linked immunosorbent assay,酶联免疫吸附试验,zh-CN
+immunofluorescence,免疫荧光,zh-CN
+immunoprecipitation,免疫沉淀,zh-CN
+chromatin immunoprecipitation,染色质免疫沉淀,zh-CN
+flow cytometry,流式细胞术,zh-CN
+fluorescence-activated cell sorting,荧光激活细胞分选,zh-CN
+mass spectrometry,质谱,zh-CN
+liquid chromatography,液相色谱,zh-CN
+electrophoresis,电泳,zh-CN
+polyacrylamide gel electrophoresis,聚丙烯酰胺凝胶电泳,zh-CN
+agarose gel electrophoresis,琼脂糖凝胶电泳,zh-CN
+centrifugation,离心,zh-CN
+titration,滴定,zh-CN
+dilution,稀释,zh-CN
+biological replicate,生物学重复,zh-CN
+technical replicate,技术重复,zh-CN
+control group,对照组,zh-CN
+sham operation,假手术,zh-CN
+vehicle group,溶媒对照组,zh-CN
+knockout mouse,基因敲除小鼠,zh-CN
+transgenic mouse,转基因小鼠,zh-CN
+xenograft,异种移植,zh-CN
+allograft,同种异体移植,zh-CN
+orthotopic,原位,zh-CN
+in vitro,体外,zh-CN
+in vivo,体内,zh-CN
+ex vivo,离体,zh-CN
+dose,剂量,zh-CN
+concentration,浓度,zh-CN
+incubation,孵育,zh-CN
+lysate,裂解液,zh-CN
+supernatant,上清液,zh-CN
+pellet,沉淀,zh-CN
+false discovery rate,错误发现率,zh-CN
+fold change,倍数变化,zh-CN
+normalization,标准化,zh-CN
+batch effect,批次效应,zh-CN
+principal component analysis,主成分分析,zh-CN
+enrichment analysis,富集分析,zh-CN
+gene set enrichment analysis,基因集富集分析,zh-CN
+differential expression,差异表达,zh-CN
+false positive,假阳性,zh-CN
+false negative,假阴性,zh-CN
+receiver operating characteristic,受试者工作特征曲线,zh-CN
+area under the curve,曲线下面积,zh-CN
+correlation coefficient,相关系数,zh-CN
+regression,回归,zh-CN
+multivariate analysis,多因素分析,zh-CN
+Cox proportional hazards model,Cox比例风险模型,zh-CN
+log-rank test,对数秩检验,zh-CN
+mouse,小鼠,zh-CN
+rat,大鼠,zh-CN
+rabbit,兔,zh-CN
+zebrafish,斑马鱼,zh-CN
+fruit fly,果蝇,zh-CN
+nematode,线虫,zh-CN
+yeast,酵母,zh-CN
+Escherichia coli,大肠埃希菌,zh-CN
+Saccharomyces cerevisiae,酿酒酵母,zh-CN
+Homo sapiens,人类,zh-CN
+Mus musculus,小鼠,zh-CN

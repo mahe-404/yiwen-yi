@@ -1,0 +1,221 @@
+source,target,tgt_lng
+PI3K-Akt signaling pathway,PI3K-Akt信号通路,zh-CN
+MAPK signaling pathway,MAPK信号通路,zh-CN
+Ras signaling pathway,Ras信号通路,zh-CN
+Rap1 signaling pathway,Rap1信号通路,zh-CN
+calcium signaling pathway,钙信号通路,zh-CN
+cAMP signaling pathway,cAMP信号通路,zh-CN
+cGMP-PKG signaling pathway,cGMP-PKG信号通路,zh-CN
+Wnt signaling pathway,Wnt信号通路,zh-CN
+Notch signaling pathway,Notch信号通路,zh-CN
+Hedgehog signaling pathway,Hedgehog信号通路,zh-CN
+TGF-beta signaling pathway,TGF-β信号通路,zh-CN
+JAK-STAT signaling pathway,JAK-STAT信号通路,zh-CN
+NF-kappa B signaling pathway,NF-κB信号通路,zh-CN
+mTOR signaling pathway,mTOR信号通路,zh-CN
+Hippo signaling pathway,Hippo信号通路,zh-CN
+VEGF signaling pathway,VEGF信号通路,zh-CN
+ErbB signaling pathway,ErbB信号通路,zh-CN
+FoxO signaling pathway,FoxO信号通路,zh-CN
+AMPK signaling pathway,AMPK信号通路,zh-CN
+sphingolipid signaling pathway,鞘脂信号通路,zh-CN
+phosphatidylinositol signaling system,磷脂酰肌醇信号系统,zh-CN
+insulin signaling pathway,胰岛素信号通路,zh-CN
+glucagon signaling pathway,胰高血糖素信号通路,zh-CN
+adipocytokine signaling pathway,脂肪细胞因子信号通路,zh-CN
+PPAR signaling pathway,PPAR信号通路,zh-CN
+estrogen signaling pathway,雌激素信号通路,zh-CN
+prolactin signaling pathway,催乳素信号通路,zh-CN
+thyroid hormone signaling pathway,甲状腺激素信号通路,zh-CN
+T cell receptor signaling pathway,T细胞受体信号通路,zh-CN
+B cell receptor signaling pathway,B细胞受体信号通路,zh-CN
+chemokine signaling pathway,趋化因子信号通路,zh-CN
+Toll-like receptor signaling pathway,Toll样受体信号通路,zh-CN
+NOD-like receptor signaling pathway,NOD样受体信号通路,zh-CN
+complement and coagulation cascades,补体与凝血级联,zh-CN
+platelet activation,血小板活化,zh-CN
+necroptosis,程序性坏死,zh-CN
+p53 signaling pathway,p53信号通路,zh-CN
+cellular senescence,细胞衰老,zh-CN
+oocyte meiosis,卵母细胞减数分裂,zh-CN
+focal adhesion,黏着斑,zh-CN
+adherens junction,黏着连接,zh-CN
+tight junction,紧密连接,zh-CN
+gap junction,缝隙连接,zh-CN
+ECM-receptor interaction,细胞外基质-受体相互作用,zh-CN
+cell adhesion molecules,细胞黏附分子,zh-CN
+cytokine-cytokine receptor interaction,细胞因子-细胞因子受体相互作用,zh-CN
+neuroactive ligand-receptor interaction,神经活性配体-受体相互作用,zh-CN
+endocytosis,内吞作用,zh-CN
+exocytosis,胞吐作用,zh-CN
+phagosome,吞噬体,zh-CN
+proteasome,蛋白酶体,zh-CN
+protein processing in endoplasmic reticulum,内质网蛋白加工,zh-CN
+ubiquitin mediated proteolysis,泛素介导的蛋白水解,zh-CN
+RNA transport,RNA转运,zh-CN
+mRNA surveillance pathway,mRNA监控通路,zh-CN
+spliceosome,剪接体,zh-CN
+DNA replication,DNA复制,zh-CN
+base excision repair,碱基切除修复,zh-CN
+nucleotide excision repair,核苷酸切除修复,zh-CN
+mismatch repair,错配修复,zh-CN
+glycolysis,糖酵解,zh-CN
+citrate cycle,柠檬酸循环,zh-CN
+pentose phosphate pathway,磷酸戊糖途径,zh-CN
+fatty acid degradation,脂肪酸降解,zh-CN
+fatty acid biosynthesis,脂肪酸生物合成,zh-CN
+steroid biosynthesis,类固醇生物合成,zh-CN
+cholesterol metabolism,胆固醇代谢,zh-CN
+bile acid biosynthesis,胆汁酸生物合成,zh-CN
+amino acid metabolism,氨基酸代谢,zh-CN
+purine metabolism,嘌呤代谢,zh-CN
+pyrimidine metabolism,嘧啶代谢,zh-CN
+glutathione metabolism,谷胱甘肽代谢,zh-CN
+arachidonic acid metabolism,花生四烯酸代谢,zh-CN
+one carbon pool by folate,叶酸一碳池,zh-CN
+glycosaminoglycan biosynthesis,糖胺聚糖生物合成,zh-CN
+pathways in cancer,癌症通路,zh-CN
+central carbon metabolism in cancer,癌症中心碳代谢,zh-CN
+transcriptional misregulation in cancer,癌症转录失调,zh-CN
+microRNAs in cancer,癌症相关微小RNA,zh-CN
+proteoglycans in cancer,癌症蛋白聚糖,zh-CN
+chemical carcinogenesis,化学致癌,zh-CN
+viral carcinogenesis,病毒致癌,zh-CN
+colorectal cancer,结直肠癌,zh-CN
+breast cancer,乳腺癌,zh-CN
+gastric cancer,胃癌,zh-CN
+lung cancer,肺癌,zh-CN
+hepatocellular carcinoma,肝细胞癌,zh-CN
+prostate cancer,前列腺癌,zh-CN
+pancreatic cancer,胰腺癌,zh-CN
+bladder cancer,膀胱癌,zh-CN
+thyroid cancer,甲状腺癌,zh-CN
+renal cell carcinoma,肾细胞癌,zh-CN
+endometrial cancer,子宫内膜癌,zh-CN
+non-small cell lung cancer,非小细胞肺癌,zh-CN
+acute myeloid leukemia,急性髓系白血病,zh-CN
+chronic myeloid leukemia,慢性髓系白血病,zh-CN
+type II diabetes mellitus,2型糖尿病,zh-CN
+maturity onset diabetes of the young,青年发病型糖尿病,zh-CN
+diabetic cardiomyopathy,糖尿病心肌病,zh-CN
+Alzheimer disease,阿尔茨海默病,zh-CN
+Parkinson disease,帕金森病,zh-CN
+Huntington disease,亨廷顿病,zh-CN
+amyotrophic lateral sclerosis,肌萎缩侧索硬化,zh-CN
+prion disease,朊病毒病,zh-CN
+alcoholism,酒精中毒,zh-CN
+cocaine addiction,可卡因成瘾,zh-CN
+amphetamine addiction,苯丙胺成瘾,zh-CN
+morphine addiction,吗啡成瘾,zh-CN
+nicotine addiction,尼古丁成瘾,zh-CN
+hepatitis B,乙型肝炎,zh-CN
+hepatitis C,丙型肝炎,zh-CN
+measles,麻疹,zh-CN
+influenza A,甲型流感,zh-CN
+herpes simplex infection,单纯疱疹感染,zh-CN
+Epstein-Barr virus infection,EB病毒感染,zh-CN
+human papillomavirus infection,人乳头瘤病毒感染,zh-CN
+human immunodeficiency virus 1 infection,人类免疫缺陷病毒1型感染,zh-CN
+coronavirus disease,冠状病毒病,zh-CN
+malaria,疟疾,zh-CN
+leishmaniasis,利什曼病,zh-CN
+Chagas disease,恰加斯病,zh-CN
+toxoplasmosis,弓形虫病,zh-CN
+amoebiasis,阿米巴病,zh-CN
+Staphylococcus aureus infection,金黄色葡萄球菌感染,zh-CN
+legionellosis,军团菌病,zh-CN
+pertussis,百日咳,zh-CN
+Helicobacter pylori infection,幽门螺杆菌感染,zh-CN
+Salmonella infection,沙门菌感染,zh-CN
+shigellosis,志贺菌病,zh-CN
+yersinia infection,耶尔森菌感染,zh-CN
+Vibrio cholerae infection,霍乱弧菌感染,zh-CN
+bacterial invasion of epithelial cells,细菌侵袭上皮细胞,zh-CN
+pathogenic Escherichia coli infection,致病性大肠埃希菌感染,zh-CN
+systemic lupus erythematosus,系统性红斑狼疮,zh-CN
+rheumatoid arthritis,类风湿关节炎,zh-CN
+asthma,哮喘,zh-CN
+autoimmune thyroid disease,自身免疫性甲状腺病,zh-CN
+allograft rejection,同种异体移植排斥,zh-CN
+graft-versus-host disease,移植物抗宿主病,zh-CN
+primary immunodeficiency,原发性免疫缺陷,zh-CN
+inflammatory bowel disease,炎症性肠病,zh-CN
+antigen processing and presentation,抗原加工与提呈,zh-CN
+natural killer cell mediated cytotoxicity,NK细胞介导的细胞毒作用,zh-CN
+hematopoietic cell lineage,造血细胞谱系,zh-CN
+cardiac muscle contraction,心肌收缩通路,zh-CN
+adrenergic signaling in cardiomyocytes,心肌细胞肾上腺素能信号,zh-CN
+renin secretion,肾素分泌,zh-CN
+aldosterone synthesis and secretion,醛固酮合成与分泌,zh-CN
+arrhythmogenic right ventricular cardiomyopathy,致心律失常性右心室心肌病,zh-CN
+hypertrophic cardiomyopathy,肥厚型心肌病,zh-CN
+dilated cardiomyopathy,扩张型心肌病,zh-CN
+viral myocarditis,病毒性心肌炎,zh-CN
+fluid shear stress and atherosclerosis,流体剪切应力与动脉粥样硬化,zh-CN
+epidermal growth factor,表皮生长因子,zh-CN
+vascular endothelial growth factor,血管内皮生长因子,zh-CN
+fibroblast growth factor,成纤维细胞生长因子,zh-CN
+platelet-derived growth factor,血小板衍生生长因子,zh-CN
+transforming growth factor beta,转化生长因子β,zh-CN
+insulin-like growth factor,胰岛素样生长因子,zh-CN
+hepatocyte growth factor,肝细胞生长因子,zh-CN
+nerve growth factor,神经生长因子,zh-CN
+thrombopoietin,血小板生成素,zh-CN
+granulocyte colony-stimulating factor,粒细胞集落刺激因子,zh-CN
+granulocyte-macrophage colony-stimulating factor,粒细胞-巨噬细胞集落刺激因子,zh-CN
+tumor necrosis factor alpha,肿瘤坏死因子α,zh-CN
+interleukin-1,白细胞介素-1,zh-CN
+interleukin-6,白细胞介素-6,zh-CN
+interleukin-10,白细胞介素-10,zh-CN
+interferon gamma,干扰素γ,zh-CN
+nuclear factor kappa B,核因子κB,zh-CN
+mitogen-activated protein kinase,丝裂原活化蛋白激酶,zh-CN
+extracellular signal-regulated kinase,细胞外信号调节激酶,zh-CN
+c-Jun N-terminal kinase,c-Jun氨基末端激酶,zh-CN
+phosphatidylinositol 3-kinase,磷脂酰肌醇3-激酶,zh-CN
+protein kinase B,蛋白激酶B,zh-CN
+mechanistic target of rapamycin,雷帕霉素靶蛋白,zh-CN
+adenosine monophosphate-activated protein kinase,AMP依赖蛋白激酶,zh-CN
+signal transducer and activator of transcription,信号转导与转录激活因子,zh-CN
+suppressor of cytokine signaling,细胞因子信号抑制因子,zh-CN
+glycogen synthase kinase 3,糖原合成酶激酶3,zh-CN
+beta-catenin,β联蛋白,zh-CN
+adenomatous polyposis coli,腺瘤性息肉病蛋白,zh-CN
+hypoxia-inducible factor 1,缺氧诱导因子1,zh-CN
+vascular cell adhesion molecule,血管细胞黏附分子,zh-CN
+intercellular adhesion molecule,细胞间黏附分子,zh-CN
+matrix metalloproteinase,基质金属蛋白酶,zh-CN
+tissue inhibitor of metalloproteinase,金属蛋白酶组织抑制因子,zh-CN
+cyclooxygenase,环氧合酶,zh-CN
+lipoxygenase,脂氧合酶,zh-CN
+nitric oxide synthase,一氧化氮合酶,zh-CN
+endothelial nitric oxide synthase,内皮型一氧化氮合酶,zh-CN
+inducible nitric oxide synthase,诱导型一氧化氮合酶,zh-CN
+angiotensin converting enzyme,血管紧张素转换酶,zh-CN
+angiotensin II,血管紧张素Ⅱ,zh-CN
+endothelin,内皮素,zh-CN
+natriuretic peptide,利钠肽,zh-CN
+troponin I,肌钙蛋白I,zh-CN
+troponin T,肌钙蛋白T,zh-CN
+creatine kinase MB,肌酸激酶MB,zh-CN
+myoglobin,肌红蛋白,zh-CN
+Bcl-2,Bcl-2蛋白,zh-CN
+Bax,Bax蛋白,zh-CN
+caspase,caspase蛋白酶,zh-CN
+cytochrome c,细胞色素c,zh-CN
+poly ADP-ribose polymerase,多聚ADP核糖聚合酶,zh-CN
+tumor protein p53,p53蛋白,zh-CN
+retinoblastoma protein,视网膜母细胞瘤蛋白,zh-CN
+cyclin,周期蛋白,zh-CN
+cyclin-dependent kinase,周期蛋白依赖性激酶,zh-CN
+cyclin-dependent kinase inhibitor,周期蛋白依赖性激酶抑制因子,zh-CN
+proliferating cell nuclear antigen,增殖细胞核抗原,zh-CN
+vascular endothelial growth factor receptor,血管内皮生长因子受体,zh-CN
+epidermal growth factor receptor,表皮生长因子受体,zh-CN
+human epidermal growth factor receptor 2,人表皮生长因子受体2,zh-CN
+anaplastic lymphoma kinase,间变性淋巴瘤激酶,zh-CN
+Janus kinase,Janus激酶,zh-CN
+Bruton tyrosine kinase,布鲁顿酪氨酸激酶,zh-CN
+programmed cell death protein 1,程序性死亡蛋白1,zh-CN
+programmed death-ligand 1,程序性死亡配体1,zh-CN
+cytotoxic T-lymphocyte-associated protein 4,细胞毒性T淋巴细胞相关蛋白4,zh-CN

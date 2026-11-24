@@ -1,0 +1,974 @@
+source,target,tgt_lng
+cancerous brachial plexus neuralgia,癌性臂丛神经痛,zh-CN
+cancerous bowel pain,癌性肠痛,zh-CN
+cancerous liver pain,癌性肝痛,zh-CN
+cancerous bone pain,癌性骨痛,zh-CN
+cancerous pelvic pain,癌性盆腔痛,zh-CN
+cancer headache,癌性头痛,zh-CN
+cancerous chest pain,癌性胸痛,zh-CN
+allergic reaction,变态反应,zh-CN
+adverse reaction,不良反应,zh-CN
+addiction,成瘾性,zh-CN
+metabolizability injury,代谢性损伤,zh-CN
+transverse process syndrome of third lumbar vertebra,第3腰椎横突综合征,zh-CN
+toxic reaction,毒性反应,zh-CN
+transient neurological syndrome,短暂神经症状,zh-CN
+TNS,短暂神经症状,zh-CN
+infection phase of multiple organ dysfunction syndrome,多器官功能障碍综合征感染期,zh-CN
+acute phase of multiple organ dysfunction syndrome,多器官功能障碍综合征应急进展期,zh-CN
+hyponutrition phase of multiple organ dysfunction syndrome,多器官功能障碍综合征征营养低下期,zh-CN
+malignant hyperthermia,恶性高热,zh-CN
+carbon dioxide discharge syndrome,二氧化碳排出综合征,zh-CN
+paradoxical embolism,反常栓塞,zh-CN
+non-traumatic acute brain dysfunction,非创伤性急性脑功能障碍,zh-CN
+non-oliguric acute renal failure,非少尿型急性肾功能衰竭,zh-CN
+myocardial injury after noncardiac surgery,非心脏手术后心肌损伤,zh-CN
+MINS,非心脏手术后心肌损伤,zh-CN
+alveolar pulmonary edema,肺泡性肺水肿,zh-CN
+distributive shock,分布性休克,zh-CN
+negative pressure pulmonary edema,负压性肺水肿,zh-CN
+NPPE,负压性肺水肿,zh-CN
+infectious pulmonary edema,感染性肺水肿,zh-CN
+hyperperfusion syndrome,高灌注综合征,zh-CN
+obstructive shock,梗阻性休克,zh-CN
+femoral neuralgia,股神经痛,zh-CN
+lateral femoral cutaneous neuralgia,股外侧皮神经痛,zh-CN
+anaphylactic response,过敏反应,zh-CN
+lethargy,昏睡,zh-CN
+myofascial pain syndromes,肌筋膜痛综合征,zh-CN
+myasthenic crisis,肌无力危象,zh-CN
+acute(adult)respiratory distress syndrome,急性(成人)呼吸窘迫综合征,zh-CN
+ARDS,急性(成人)呼吸窘迫综合征,zh-CN
+acute toxicity,急性毒性反应,zh-CN
+diuresis stage of ARF,急性肾衰竭多尿期,zh-CN
+recovery stage of ARF,急性肾衰竭恢复期,zh-CN
+initial stage of ARF,急性肾衰竭起始期,zh-CN
+oliguria stage of ARF,急性肾衰竭少尿期,zh-CN
+acute kidney injury,急性肾损伤,zh-CN
+AKI,急性肾损伤,zh-CN
+acute kidney stress,急性肾应激,zh-CN
+acute disturbance of consciousness,急性意识障碍,zh-CN
+cannot ventilate cannot oxygenate,既不能通气也不能氧合,zh-CN
+silent chest,寂静肺,zh-CN
+interstitial pulmonary edema,间质性肺水肿,zh-CN
+psychic dependence,精神依赖性,zh-CN
+venous congestive syndrome,静脉淤血综合征,zh-CN
+silent aspiration,急性性误吸,zh-CN
+anaphylactoid reaction,类过敏反应,zh-CN
+cold shock,冷休克,zh-CN
+hypothermia following anesthesia,麻醉后低温,zh-CN
+shock due to anesthesia,麻醉所致的休克,zh-CN
+malignant hyperthermia due to anesthesia,麻醉引起的恶性高热,zh-CN
+chronic toxicity,慢性毒性反应,zh-CN
+brain death,脑死亡,zh-CN
+warm shock,暖休克,zh-CN
+airway emergency,气道急症,zh-CN
+gas embolism,气体栓塞,zh-CN
+stenosing tenosynovitis of flexor tendon,屈肌肌腱狭窄性腱鞘炎,zh-CN
+total spinal blockade,全脊髓麻醉,zh-CN
+ischemia-reperfusion injury,缺血再灌注损伤,zh-CN
+IRI,缺血再灌注损伤,zh-CN
+superior vena caval syndrome,上腔静脉综合征,zh-CN
+upper limb pain,上肢痛,zh-CN
+oliguric acute renal failure,少尿型急性肾功能衰竭,zh-CN
+neurogenic shock,神经源性休克,zh-CN
+wet lung,湿肺,zh-CN
+postoperative cognitive dysfunction,术后认知功能障碍,zh-CN
+POCD,术后认知功能障碍,zh-CN
+postoperative pain syndrome,术后疼痛综合征,zh-CN
+myocardial injury after surgery,术后心肌损伤,zh-CN
+MIS,术后心肌损伤,zh-CN
+postoperative delirium,术后谵妄,zh-CN
+POD,术后谵妄,zh-CN
+dead cavity ventilation,死腔样通气,zh-CN
+withdrawal reaction,停药反应,zh-CN
+permeability pulmonary edema,通透性肺水肿,zh-CN
+pain sensitization,痛觉敏化,zh-CN
+head and face pain,头面部疼痛,zh-CN
+superior clunial cutaneous neuralgia,臀上皮神经痛,zh-CN
+intractable cancer pain,顽固性癌痛,zh-CN
+microcirculation failure,微循环衰竭,zh-CN
+microcirculation disturbance,微循环障碍,zh-CN
+perioperative cognitive disorder,围术期认知功能紊乱,zh-CN
+perioperative myocardial injury,围术期心肌损伤,zh-CN
+PMI,围术期心肌损伤,zh-CN
+dilutional coagulopathy,稀释性凝血障碍,zh-CN
+mandibular dislocation,下颌关节脱位,zh-CN
+lower limb pain,下肢疼痛,zh-CN
+post-extubation laryngeal edema,拔管后喉头水肿,zh-CN
+breakthrough pain,暴发痛,zh-CN
+pathological pain,病理性疼痛,zh-CN
+intubation stress response,插管应激反应,zh-CN
+allodynia,触诱发痛,zh-CN
+gallbladder-heart reflection,胆心反射,zh-CN
+biliary-cardiac reflex,胆心反射,zh-CN
+euvolemia,等血容量,zh-CN
+HPV,低氧性肺血管收缩,zh-CN
+labor pain in second stage,第二产程痛,zh-CN
+labor pain in first stage,第一产程痛,zh-CN
+light reflex,对光反射,zh-CN
+carbon dioxide retention,二氧化碳潴留,zh-CN
+intrapulmonary shunt,肺内分流,zh-CN
+labor pain,分娩痛,zh-CN
+hypervolemia,高血容量,zh-CN
+bone cement reaction,骨水泥反应,zh-CN
+bone cement implantation syndrome,骨水泥植入综合征,zh-CN
+BCIS,骨水泥植入综合征,zh-CN
+coronary artery steal,冠状动脉窃血,zh-CN
+laryngeal reflex,喉反射,zh-CN
+muscle strength,肌力,zh-CN
+residual neuromuscular blockade,肌松残余作用,zh-CN
+acute postoperative hypertension,急性术后高血压,zh-CN
+can not intubation can not ventilation,既不能插管也不能通气,zh-CN
+CICV,既不能插管也不能通气,zh-CN
+secondary apnea,继发性呼吸暂停,zh-CN
+secondary hyperalgesia,继发性痛觉过敏,zh-CN
+carotid sinus reflex,颈动脉窦反射,zh-CN
+local anesthetic toxicity,局麻药毒性反应,zh-CN
+Kussmaul breathing,库斯莫尔呼吸,zh-CN
+post-cardiac arrest syndrome,心搏骤停后综合征,zh-CN
+psychogenic pain,心因性疼痛,zh-CN
+chest and back pain,胸背部疼痛,zh-CN
+thoracic and dorsal myofascial pain syndrome,胸背肌筋膜疼痛综合征,zh-CN
+compensatory stage of shock,休克代偿期,zh-CN
+progressive stage of shock,休克进展期,zh-CN
+refractory stage of shock,休克难治期,zh-CN
+vessel plegia syndrome,血管麻痹综合征,zh-CN
+hemodynamic pulmonary edema,血流动力性肺水肿,zh-CN
+oxygen toxic pulmonary edema,氧中毒性肺水肿,zh-CN
+waist and hip pain,腰臀部疼痛,zh-CN
+hospital acquired infection,医院获得性感染,zh-CN
+tourniquet reaction,止血带反应,zh-CN
+toxic pulmonary edema,中毒性肺水肿,zh-CN
+intraspinal hematoma,椎管内血肿,zh-CN
+difficult mask ventilation,困难面罩通气,zh-CN
+DMV,困难面罩通气,zh-CN
+difficult airway,困难气道,zh-CN
+difficult intubation,困难气管内插管,zh-CN
+difficult supraglottic airway ventilation,困难声门上气道通气,zh-CN
+sensitization,敏化,zh-CN
+visceral pain,内脏痛,zh-CN
+referred pain,牵涉痛,zh-CN
+light anesthesia,浅麻醉,zh-CN
+vena caval compression,腔静脉压迫,zh-CN
+somatic pain,躯体痛,zh-CN
+delayed emergence after general anesthesia,全身麻醉后苏醒延迟,zh-CN
+accidental awareness during general anesthesia,全身麻醉中的意外知晓,zh-CN
+superior vena caval obstruction,上腔静脉阻塞,zh-CN
+glossoptosis,舌后坠,zh-CN
+deep anesthesia,深麻醉,zh-CN
+physiological anaemia,生理性贫血,zh-CN
+physiological pain,生理性疼痛,zh-CN
+postoperative hypoxemia,术后低氧血症,zh-CN
+postoperative nausea and vomiting,术后恶心呕吐,zh-CN
+PONV,术后恶心呕吐,zh-CN
+postoperative visual loss,术后失明,zh-CN
+POLV,术后失明,zh-CN
+intraoperative awareness,术中知晓,zh-CN
+emergence agitation,苏醒期躁动,zh-CN
+emergence delirium,苏醒期谵妄,zh-CN
+delayed recovery,苏醒延迟,zh-CN
+hyperalgesia,痛觉过敏,zh-CN
+swallowing reflex,吞咽反射,zh-CN
+peripheral sensitization,外周敏化,zh-CN
+pulseless electric activity,无脉性心电活动,zh-CN
+unconsciousness,无意识,zh-CN
+dilution anemia,稀释性贫血,zh-CN
+electro-mechanical dissociation,心电 - 机械分离,zh-CN
+EMD,心电 - 机械分离,zh-CN
+baroreceptor reflex,压力感受器反射,zh-CN
+inflammation pain,炎性疼痛,zh-CN
+oculogastric reflex,眼胃反射,zh-CN
+oculocardiac reflex,眼心反射,zh-CN
+OCR,眼心反射,zh-CN
+pharyngeal reflex,咽反射,zh-CN
+consciousness,意识,zh-CN
+recovery of consciousness,意识恢复,zh-CN
+reduced consciousness,意识降低,zh-CN
+loss of consciousness,意识消失,zh-CN
+stress response,应激反应,zh-CN
+PDPH,硬膜穿破后头痛,zh-CN
+primary apnea,原发性呼吸暂停,zh-CN
+primary hyperalgesia,原发性痛觉过敏,zh-CN
+tourniquet pain,止血带痛,zh-CN
+central sensitization,中枢敏化,zh-CN
+spontaneous pain,自发性疼痛,zh-CN
+autonomic dysreflexia,自主神经反射障碍,zh-CN
+mediastinal flutter,纵隔摆动,zh-CN
+mediastinal shift,纵隔移位,zh-CN
+X-ray,CT、X线、MRI引导穿刺术,zh-CN
+MRI guided puncture,CT、X线、MRI引导穿刺术,zh-CN
+saddle anesthesia and analgesia,鞍区麻醉与镇痛技术,zh-CN
+target controlled infusion,靶控输注技术,zh-CN
+TCI,靶控输注技术,zh-CN
+lung protective ventilation,保护性肺通气技术,zh-CN
+general anesthetic induction with spontaneously breathing,保留自主呼吸的全麻诱导术,zh-CN
+nasal catheter oxygen inhalation,鼻导管给氧法,zh-CN
+nasogastric tube feeding,鼻胃管灌食,zh-CN
+closed-loop target-controlled infusion system,闭环靶控输注系统,zh-CN
+closed-loop anesthesia delivery system,闭环麻醉输注系统,zh-CN
+CLADS,闭环麻醉输注系统,zh-CN
+obturator nerve block anesthesia and analgesia,闭孔神经阻滞麻醉与镇痛术,zh-CN
+infracoracoid process approach of brachial plexus block anesthesia and analgesia,臂丛喙突下入路阻滞麻醉与镇痛术,zh-CN
+interscalene approach of brachial plexus block anesthesia and analgesia,臂丛肌间沟入路阻滞麻醉与镇痛术,zh-CN
+superior trunk approach of brachial plexus block anesthesia and analgesia,臂丛上干阻滞麻醉与镇痛术,zh-CN
+supraclavicular approach of brachial plexus block anesthesia and analgesia,臂丛锁骨上入路阻滞麻醉与镇痛术,zh-CN
+axillary approach of brachial plexus block anesthesia and analgesia,臂丛腋入路阻滞麻醉与镇痛术,zh-CN
+brachial plexus block anesthesia and analgesia,臂神经丛阻滞麻醉与镇痛术,zh-CN
+ectothermic tapetum cooling/warming anesthesia,变温毯降温 / 升温麻醉术,zh-CN
+ice bag hypothermia anesthesia,冰袋降温麻醉术,zh-CN
+ice water bath hypothermia anesthesia,冰水浴降温麻醉术,zh-CN
+pulsating method of internal jugular vein cannulation,搏动法颈内静脉穿刺置管术,zh-CN
+compensatory intravenous volume expansion,补偿性扩容,zh-CN
+CVT,补偿性扩容,zh-CN
+partial cardiopulmonary bypass,部分体外循环,zh-CN
+ultrasound-guided puncture,超声引导穿刺术,zh-CN
+ultrasound-guided arterial catheterization,超声引导动脉穿刺置管术,zh-CN
+ultrasound-guided internal jugular vein cannulation,超声引导颈内静脉穿刺置管术,zh-CN
+ultrasound-guided nerve block,超声引导神经阻滞技术,zh-CN
+ultrasound-guided central venous catheterization,超声引导中心静脉穿刺置管术,zh-CN
+ultrasound-guided neuraxial anesthesia puncture space positioning,超声引导椎管内麻醉穿刺间隙定位技术,zh-CN
+ultrasonic image localization,超声影像定位术,zh-CN
+proportional assist ventilation,成比例辅助通气,zh-CN
+PAV,成比例辅助通气,zh-CN
+component transfusion,成分输血术,zh-CN
+programmed intermittent epidural bolus technique,程控硬膜外间歇脉冲注入技术,zh-CN
+PIEB,程控硬膜外间歇脉冲注入技术,zh-CN
+continuous epidural labor analgesia,持续硬膜外分娩镇痛,zh-CN
+ulnar artery puncture,尺动脉穿刺术,zh-CN
+shockwave therapy,冲击波治疗,zh-CN
+aspiration test,抽吸试验,zh-CN
+ozone therapy,臭氧疗法,zh-CN
+trigger point injection,触发点注射,zh-CN
+servo-anesthesia,伺服麻醉,zh-CN
+unilateral bronchial intubation,单侧支气管内插管术,zh-CN
+single sacral anesthesia and analgesia,单次骶管麻醉与镇痛技术,zh-CN
+single breath technique,单次呼吸法,zh-CN
+single regional block anesthesia and analgesia,单次区域阻滞麻醉与镇痛术,zh-CN
+single nerve plexus block anesthesia and analgesia,单次神经丛阻滞麻醉与镇痛术,zh-CN
+single spinal anesthesia,单次腰麻,zh-CN
+single-point puncture technology,单点穿刺技术,zh-CN
+one-lung ventilation,单肺通气术,zh-CN
+OLV,单肺通气术,zh-CN
+single ventricular assisted circulation,单心室辅助循环,zh-CN
+plasma ablation,等离子消融术,zh-CN
+low-flow closed circuit anesthesia,低流量紧闭麻醉术,zh-CN
+hypothermia anesthesia,低温麻醉技术,zh-CN
+sacral plexus nerve block anesthesia and analgesia,骶丛阻滞麻醉与镇痛术,zh-CN
+sacral canal therapy,骶管疗法,zh-CN
+sacral anesthesia and analgesia,骶管麻醉与镇痛技术,zh-CN
+suction decompression of sacral canal cyst,骶管囊肿抽吸减压术,zh-CN
+posterior sacral foramen block anesthesia and analgesia,骶后孔阻滞麻醉与镇痛术,zh-CN
+arterial cannulation,动脉插管术,zh-CN
+ultrasound-guided arterial puncture,动脉穿刺超声引导法,zh-CN
+steel wire introduction arterial puncture,动脉穿刺钢丝导入法,zh-CN
+arterial puncture,动脉穿刺术,zh-CN
+direct arterial puncture,动脉穿刺直接穿刺法,zh-CN
+arterial-venous hypothermia anesthesia,动脉-静脉低温麻醉术,zh-CN
+arterial transfusion,动脉输血术,zh-CN
+multimodal analgesia,多模式镇痛术,zh-CN
+MMA,多模式镇痛术,zh-CN
+non-endotracheal general anesthesia,非气管插管全身麻醉术,zh-CN
+deep peroneal nerve,腓深神经、腓浅神经、腓肠神经阻滞麻醉与镇痛术,zh-CN
+superficial peroneal nerve,腓深神经、腓浅神经、腓肠神经阻滞麻醉与镇痛术,zh-CN
+sural nerve block anesthesia and analgesia,腓深神经、腓浅神经、腓肠神经阻滞麻醉与镇痛术,zh-CN
+common peroneal nerve block anesthesia and analgesia,腓总神经阻滞麻醉与镇痛术,zh-CN
+pulmonary artery catheter catheterization,肺动脉导管置管术,zh-CN
+lung isolation technique,肺隔离技术,zh-CN
+lung lavage anesthesia,肺灌洗麻醉术,zh-CN
+assisted circulation,辅助循环,zh-CN
+combined anesthesia,复合麻醉术,zh-CN
+rewarming,复温术,zh-CN
+transversus abdominal plane block anesthesia and analgesia,腹横肌平面阻滞麻醉与镇痛术,zh-CN
+transverse fascia plane block anesthesia and analgesia,腹横筋膜平面阻滞麻醉与镇痛术,zh-CN
+peritoneal rewarming,腹腔复温术,zh-CN
+peritoneal hypothermia anesthesia,腹腔降温麻醉术,zh-CN
+celiac ganglion block anesthesia and analgesia,腹腔神经节阻滞麻醉与镇痛,zh-CN
+posterior rectus sheath block anesthesia and analgesia,腹直肌鞘内阻滞麻醉与镇痛,zh-CN
+improved hypervolemic hemodilution,改良高容性血液稀释,zh-CN
+advanced cardiovascular life support,高级心血管生命支持,zh-CN
+ACLS,高级心血管生命支持,zh-CN
+phrenic nerve block anesthesia and analgesia,膈神经阻滞麻醉与镇痛术,zh-CN
+brachial artery puncture,肱动脉穿刺术,zh-CN
+paracervical block,宫颈旁阻滞,zh-CN
+femoral nerve block anesthesia and analgesia,股神经阻滞麻醉与镇痛术,zh-CN
+lateral femoral cutaneous nerve block anesthesia and analgesia,股外侧皮神经阻滞麻醉与镇痛术,zh-CN
+tracheal intubation guided by light,光索引导气管插管术,zh-CN
+popliteal fossa tibial nerve block anesthesia and analgesia,腘窝部胫神经阻滞麻醉与镇痛术,zh-CN
+recurrent laryngeal nerve block anesthesia and analgesia,喉返神经阻滞麻醉与镇痛术,zh-CN
+superior laryngeal nerve block anesthesia and analgesia,喉上神经阻滞麻醉与镇痛术,zh-CN
+laryngeal mask airway anesthesia,喉罩全身麻醉术,zh-CN
+tracheal intubation guided by laryngeal mask airway,喉罩引导气管插管术,zh-CN
+fiber bronchoscope intubation guided by laryngeal mask airway,喉罩引导纤维支气管镜插管术,zh-CN
+laryngeal mask airway intubation,喉罩置入术,zh-CN
+PEEP,呼吸末正压通气术,zh-CN
+respiration and airway management technique,呼吸和气道管理术,zh-CN
+trochlear nerve block anesthesia and analgesia,滑车神经阻滞麻醉与镇痛术,zh-CN
+ankle joint approach of tibial nerve block anesthesia and analgesia,踝关节部胫神经阻滞麻醉与镇痛术,zh-CN
+cricothyroid membrane puncture,环甲膜穿刺术,zh-CN
+cricoid pressure,环状软骨压迫,zh-CN
+Sellick's maneuver,环状软骨压迫,zh-CN
+patient-controlled intravenous analgesia,患者自控静脉镇痛,zh-CN
+patient-controlled epidural analgesia,患者自控硬膜外镇痛,zh-CN
+salvaged autotransfusion,回收式自体输血术,zh-CN
+perineal infiltration block,会阴浸润阻滞,zh-CN
+intramuscular basic anesthesia,肌内注射基础麻醉术,zh-CN
+basic life support,基本生命支持,zh-CN
+BLS,基本生命支持,zh-CN
+basic anesthesia,基础麻醉术,zh-CN
+laser intervertebral disc decompression,激光椎间盘减压术,zh-CN
+acute normovolemic hemodilution,急性等容性血液稀释,zh-CN
+ANH,急性等容性血液稀释,zh-CN
+acute hypervolemic hemodilution,急性高容性血液稀释,zh-CN
+AHH,急性高容性血液稀释,zh-CN
+acute pain service,急性疼痛服务,zh-CN
+emergency airway management,急诊气道管理,zh-CN
+spinal cord electrical stimulation,脊髓刺激术,zh-CN
+combined spinal-epidural anesthesia,脊髓-硬膜外联合麻醉与镇痛技术,zh-CN
+spinal endoscopy,脊柱内镜技术,zh-CN
+suprascapular nerve block anesthesia and analgesia,肩胛上神经阻滞麻醉与镇痛术,zh-CN
+monitored anesthesia care,监护麻醉术,zh-CN
+collagenase discolysis,胶原酶溶解术,zh-CN
+detoxification therapy,戒毒治疗,zh-CN
+blind nasotracheal intubation,经鼻盲探气管插管术,zh-CN
+transnasal humidified rapid-insufflation ventilatory exchange,经鼻湿化快速充气交换通气技术,zh-CN
+THRIVE,经鼻湿化快速充气交换通气技术,zh-CN
+percutaneous dilational tracheostomy,经皮扩张气管切开术,zh-CN
+transcutaneous electrical nerve stimulation,经皮神经电刺激疗法,zh-CN
+TENS,经皮神经电刺激疗法,zh-CN
+transcutaneous electric acupoint stimulation,经皮穴位电刺激疗法,zh-CN
+percutaneous intervertebral disc decompression,经皮椎间盘减压术,zh-CN
+percutaneous lumber discectomy,经皮椎间盘切吸术,zh-CN
+transtracheostomy intubation,经气管造口插管术,zh-CN
+supraclavicular puncture,经锁骨上穿刺术,zh-CN
+accuracy anesthesia,精确麻醉,zh-CN
+cervical,颈、胸、腰交感神经节阻滞麻醉与镇痛术,zh-CN
+thoracic and lumbar sympathetic ganglia block anesthesia and analgesia,颈、胸、腰交感神经节阻滞麻醉与镇痛术,zh-CN
+cervical epidural anesthesia and analgesia,颈部硬膜外阻滞麻醉与镇痛技术,zh-CN
+cervical plexus block anesthesia and analgesia,颈丛神经阻滞麻醉与镇痛术,zh-CN
+carotid sinus massage,颈动脉窦按摩,zh-CN
+posterior approach of internal jugular vein cannulation,颈内静脉后入路置管术,zh-CN
+anterior approach of internal jugular vein cannulation,颈内静脉前入路置管术,zh-CN
+projection approach of internal jugular vein cannulation,颈内静脉投影法置管术,zh-CN
+intermedial approach of internal jugular vein cannulation,颈内静脉中间入路置管术,zh-CN
+superficial cervical plexus block anesthesia and analgesia,颈浅丛神经阻滞麻醉与镇痛术,zh-CN
+deep cervical plexus block anesthesia and analgesia,颈深丛神经阻滞麻醉与镇痛术,zh-CN
+external jugular vein cannulation,颈外静脉置管,zh-CN
+vein-artery extracorporeal membrane oxygenation,静脉-动脉体外膜氧合,zh-CN
+vein-vein extracorporeal membrane oxygenation,静脉-静脉体外膜氧合,zh-CN
+intravenous anesthesia,静脉麻醉术,zh-CN
+intravenous transfusion,静脉输血术,zh-CN
+intravenous infusion hypothermia anesthesia,静脉输液低温麻醉术,zh-CN
+intravenous and inhalational combined anesthesia,静脉吸入复合麻醉,zh-CN
+local infiltration anesthesia,局部浸润麻醉术,zh-CN
+local intravenous regional anesthesia,局部静脉内麻醉,zh-CN
+local anesthesia,局部麻醉术,zh-CN
+regional anesthesia,局部麻醉术,zh-CN
+open blood transfusion strategy,开放性输血策略,zh-CN
+liberal fluid therapy,开放性液体治疗,zh-CN
+opened-loop controlled infusion device,开环靶控输注系统,zh-CN
+mental nerve block anesthesia and analgesia,颅神经阻滞麻醉与镇痛术,zh-CN
+video-capable laryngeal mask,可视喉罩,zh-CN
+ambulatory labor analgesia,可行走的分娩镇痛,zh-CN
+controlled low central venous pressure,控制性低中心静脉压,zh-CN
+controlled hypotension,控制性降压术,zh-CN
+oral basic anesthesia,口服基础麻醉术,zh-CN
+oropharyngeal airway intubation,口咽部通气道置入术,zh-CN
+rapid sequence induction,快速序贯诱导术,zh-CN
+supraorbital nerve block anesthesia and analgesia,眶上神经阻滞麻醉与镇痛术,zh-CN
+infraorbital nerve block anesthesia and analgesia,眶下神经阻滞麻醉与镇痛术,zh-CN
+interfascial intercostal nerves block anesthesia and analgesia,肋间神经筋膜内阻滞麻醉与镇痛术,zh-CN
+intercostal nerve block anesthesia and analgesia,肋间神经阻滞麻醉与镇痛术,zh-CN
+ideal anesthesia state,理想麻醉状态,zh-CN
+stereotactic intracranial electrode implantation for nerve pain control,立体定向颅内电极植入神经调控疼痛技术,zh-CN
+continuous sacral anesthesia and analgesia,连续骶管麻醉与镇痛术,zh-CN
+continuous femoral nerve block,连续股神经阻滞,zh-CN
+continuous regional block anesthesia and analgesia,连续区域阻滞麻醉与镇痛术,zh-CN
+continuous nerve plexus block anesthesia and analgesia,连续神经丛阻滞麻醉与镇痛术,zh-CN
+continuous infusion intravenous anesthesia,连续输注静脉麻醉术,zh-CN
+continuous epidural anesthesia and analgesia,连续硬膜外麻醉与镇痛技术,zh-CN
+combined hypothermia anesthesia,联合降温麻醉术,zh-CN
+two-point puncture technology,两点穿刺技术,zh-CN
+fluid therapy during anesthesia,麻醉期间液体疗法,zh-CN
+anesthetic maintenance,麻醉维持术,zh-CN
+anesthetic induction,麻醉诱导术,zh-CN
+anesthesia therapy,麻醉治疗,zh-CN
+slower sequence induction,慢速序贯诱导术,zh-CN
+slow induction of anesthesia,慢诱导麻醉,zh-CN
+blind intubation,盲探插管术,zh-CN
+capillary method,毛细管法,zh-CN
+galea aponeurotica block anesthesia and analgesia,帽状腱膜阻滞麻醉与镇痛术,zh-CN
+facial nerve block anesthesia and analgesia,面神经阻滞麻醉与镇痛术,zh-CN
+mask oxygenation,面罩给氧法,zh-CN
+direct vision intubation,明视插管术,zh-CN
+goal-directed fluid therapy,目标导向液体治疗技术,zh-CN
+cerebral resuscitation,脑复苏,zh-CN
+visceral nervous plexus block anesthesia and analgesia,内脏神经丛阻滞麻醉与镇痛术,zh-CN
+retrograde internal jugular vein catheterization,逆行颈内静脉置管术,zh-CN
+balanced anesthesia,平衡麻醉术,zh-CN
+tracheal intubation general anesthesia,气管插管全身麻醉,zh-CN
+tracheal extubation,气管导管拔管术,zh-CN
+endotracheal anesthesia,气管内麻醉,zh-CN
+ilioinguinal nerve block anesthesia and analgesia,髂腹股沟神经阻滞麻醉与镇痛术,zh-CN
+iliohypogastric nerve block anesthesia and analgesia,髂腹下神经阻滞麻醉与镇痛术,zh-CN
+fascia iliaca compartment block anesthesia and analgesia,髂筋膜间隙阻滞麻醉与镇痛术,zh-CN
+anterior serratus plane block anesthesia and analgesia,前锯肌平面阻滞麻醉与镇痛术,zh-CN
+potential anesthesia,强化麻醉,zh-CN
+intrathecal injection therapy,鞘内注射疗法,zh-CN
+conscious intubation,清醒插管术,zh-CN
+awake intubation,清醒插管术,zh-CN
+conscious extubation,清醒气管导管拔管术,zh-CN
+awake extubation,清醒气管导管拔管术,zh-CN
+conscious sedation,清醒镇静术,zh-CN
+retrobulbar nerve block anesthesia and analgesia,球后神经阻滞麻醉与镇痛术,zh-CN
+total intravenous anesthesia,全身静脉麻醉术,zh-CN
+TIVA,全身静脉麻醉术,zh-CN
+combined general-peripheral nerve block anesthesia,全身麻醉联合外周神经阻滞麻醉术,zh-CN
+combined general-epidural anesthesia,全身麻醉联合硬膜外麻醉术,zh-CN
+combined general-spinal anesthesia,全身麻醉联合蛛网膜下腔麻醉术,zh-CN
+general anesthesia,全身麻醉术,zh-CN
+radial artery puncture,桡动脉穿刺术,zh-CN
+artificial hypothermia,人工低温,zh-CN
+artificial hibernation,人工冬眠疗法,zh-CN
+artificial heart,人工心脏,zh-CN
+volume assured pressure support ventilation,容量保证压力支持通气,zh-CN
+VAPSV,容量保证压力支持通气,zh-CN
+VSV,容量支持通气,zh-CN
+trigeminal ganglion block anesthesia and analgesia,三叉神经节阻滞麻醉与镇痛术,zh-CN
+the "Three Stage" cancer pain analgesia medicine employment programme,"三阶梯"癌痛镇痛用药方案,zh-CN
+maxillary nerve block anesthesia and analgesia,上颌神经阻滞麻醉与镇痛术,zh-CN
+upper extremity nerve block anesthesia and analgesia,上肢神经阻滞麻醉与镇痛术,zh-CN
+opioid sparing anesthesia,少阿片麻醉,zh-CN
+OSA,少阿片麻醉,zh-CN
+lingual/inferior alveolar nerve anesthesia and analgesia,舌/下牙槽神经阻滞麻醉与镇痛术,zh-CN
+glossopharyngeal nerve block anesthesia and analgesia,舌咽神经阻滞麻醉与镇痛术,zh-CN
+radiofrequency therapy,射频治疗术,zh-CN
+deep hypothermia anesthesia,深低温麻醉技术,zh-CN
+deep vein puncture and catheter catheterization,深静脉穿刺和导管留置术,zh-CN
+deep anesthesia extubation,深麻醉下气管导管拔管术,zh-CN
+neuroleptanalgesia,神经安定镇痛术,zh-CN
+neuroleptanesthesia,神经安定镇痛术,zh-CN
+nerve stimulator localization,神经刺激器定位术,zh-CN
+nerve stimulator guided nerve block,神经刺激器引导神经阻滞技术,zh-CN
+neuraxial anesthesia,神经轴索麻醉术,zh-CN
+physical hypotension,生理性降压,zh-CN
+genitofemoral nerve block anesthesia and analgesia,生殖股神经阻滞麻醉与镇痛术,zh-CN
+supraglottic airway management,声门上气道管理术,zh-CN
+humidified high flow nasal cannula,湿化高流量经鼻导管通气,zh-CN
+HHFNC,湿化高流量经鼻导管通气,zh-CN
+moderately liberal fluid therapy,适度开放液体治疗,zh-CN
+adductor canal block anesthesia and analgesia,收肌管阻滞麻醉与镇痛术,zh-CN
+manual ventilation,手法通气,zh-CN
+finger touch endotracheal intubation,手指探触气管插管术,zh-CN
+postoperative pain management,术后疼痛治疗,zh-CN
+intraoperative wake-up technique,术中唤醒技术,zh-CN
+erector spinae plane block anesthesia and analgesia,竖脊肌平面阻滞麻醉与镇痛术,zh-CN
+double lumen catheter intubation,双腔导管插管术,zh-CN
+bi-phasic positive airway pressure,双相气道正压通气术,zh-CN
+double ventricular assisted circulation,双心室辅助循环,zh-CN
+sleep therapy,睡眠疗法,zh-CN
+subclavian vein puncture,锁骨下静脉穿刺,zh-CN
+body surface rewarming,体表复温术,zh-CN
+body surface hypothermia anesthesia,体表降温麻醉术,zh-CN
+body cavity hypothermia anesthesia,体腔降温麻醉术,zh-CN
+blood rewarming with cardiopulmonary bypass,体外循环下血液复温术,zh-CN
+pain point block,痛点阻滞技术,zh-CN
+peripheral neurochemical lesion,外周神经化学性毁损术,zh-CN
+peripheral nerve block technique,外周神经阻滞技术,zh-CN
+complete extracorporeal circulation,完全性体外循环,zh-CN
+wrist approach of ulnar nerve block anesthesia and analgesia,腕部尺神经阻滞麻醉与镇痛术,zh-CN
+wrist approach of radial nerve block anesthesia and analgesia,腕部桡神经阻滞麻醉与镇痛术,zh-CN
+wrist approach of median nerve block anesthesia and analgesia,腕部正中神经阻滞麻醉与镇痛术,zh-CN
+minimally invasive tracheostomy,微创气管切开术,zh-CN
+intragastric hypothermia anesthesia,胃内降温麻醉术,zh-CN
+opioid free anesthesia,无阿片麻醉,zh-CN
+OFA,无阿片麻醉,zh-CN
+non-invasive oxygen therapy,无创给氧法,zh-CN
+physical therapy,物理治疗,zh-CN
+atomizing inhalation therapy,雾化吸入疗法,zh-CN
+inhalation anesthesia,吸入麻醉术,zh-CN
+inhalational anesthetic induction,吸入麻醉诱导术,zh-CN
+hemodiluted autotransfusion,稀释性自体输血术,zh-CN
+iPACK,膝关节囊后间隙阻滞麻醉与镇痛术,zh-CN
+mandibular nerve block anesthesia and analgesia,下颌神经阻滞麻醉与镇痛术,zh-CN
+fiberoptic guided endotracheal intubation,纤维镜引导下气管内插管术,zh-CN
+restrictive blood transfusion strategy,限制性输血策略,zh-CN
+restrictive fluid therapy,限制性液体治疗,zh-CN
+electrocardiogram P wave-guided internal jugular vein cannulation,心电图P波定位法颈内静脉置管,zh-CN
+cardio-pulmonary-cerebral resuscitation,心肺脑复苏,zh-CN
+CPCR,心肺脑复苏,zh-CN
+psychological dynamics therapy,心理动力学疗法,zh-CN
+psychological supporting treatment,心理支持疗法,zh-CN
+stellate ganglion block anesthesia and analgesia,星状神经节阻滞麻醉与镇痛术,zh-CN
+SGB,星状神经节阻滞麻醉与镇痛术,zh-CN
+thoracic epidural anesthesia and analgesia,胸部硬膜外阻滞麻醉与镇痛技术,zh-CN
+transversus thoracic muscle plane block anesthesia and analgesia,胸横肌平面阻滞麻醉与镇痛术,zh-CN
+pleural rewarming,胸腔复温术,zh-CN
+pleural hypothermia anesthesia,胸腔降温麻醉术,zh-CN
+thoracic nerve block anesthesia and analgesia,胸神经阻滞麻醉与镇痛术,zh-CN
+external chest compression,胸外心脏按压,zh-CN
+thoracic endovascular aortic repair,胸主动脉腔内修复术,zh-CN
+hanging drop method,悬滴法,zh-CN
+bloody tap therapy,血补丁疗法,zh-CN
+blood flow hypothermia anesthesia,血流降温麻醉术,zh-CN
+hemocytes separation technology,血细胞分离技术,zh-CN
+blood rewarming,血液加温术,zh-CN
+hemodilution,血液稀释,zh-CN
+pressure regulated volume control,压力调节容量控制,zh-CN
+PRVC,压力调节容量控制,zh-CN
+N2O induced labor analgesia,氧化亚氮吸入分娩镇痛,zh-CN
+oxygen tent,氧帐,zh-CN
+lumbar epidural block anesthesia and analgesia,腰部硬膜外阻滞麻醉与镇痛技术,zh-CN
+lumbar plexus block anesthesia and analgesia,腰丛神经阻滞麻醉与镇痛术,zh-CN
+lumbosacral plexus block anesthesia and analgesia,腰骶神经丛阻滞麻醉与镇痛术,zh-CN
+quadratus lumborum block anesthesia and analgesia,腰方肌阻滞麻醉与镇痛术,zh-CN
+lumbar sympathetic nerve block anesthesia and analgesia,腰交感神经阻滞麻醉与镇痛术,zh-CN
+drug controlled hypotension,药物控制性降压,zh-CN
+removal of internal drug infusion system,药物输注系统体内取出术,zh-CN
+drug infusion system implantation,药物输注系统植入术,zh-CN
+fluid management and treatment,液体管理与治疗技术,zh-CN
+axillary artery puncture,腋动脉穿刺术,zh-CN
+axillary vein cannulation,腋静脉穿刺置管术,zh-CN
+axillary nerve block anesthesia and analgesia,腋神经阻滞麻醉与镇痛术,zh-CN
+pudendal nerve block,阴部神经阻滞,zh-CN
+silver needle therapy,银质针治疗,zh-CN
+saphenous nerve block anesthesia and analgesia,隐神经阻滞麻醉与镇痛术,zh-CN
+epidural therapy,硬膜外疗法,zh-CN
+epidural anesthesia and analgesia,硬膜外麻醉与镇痛技术,zh-CN
+epiduroscopy,硬膜外腔镜术,zh-CN
+epidural analgesia,硬膜外镇痛术,zh-CN
+invasive oxygen therapy,有创给氧法,zh-CN
+right ventricular assisted circulation,右心室辅助循环,zh-CN
+predeposited autotransfusion,预存式自体输血术,zh-CN
+preoxygenation,预吸氧,zh-CN
+preemptive analgesia,预先镇痛,zh-CN
+EGDT,早期目标导向治疗,zh-CN
+acupuncture analgesia,针刺镇痛,zh-CN
+acupuncture anesthesia,针刺镇痛,zh-CN
+acupotomy therapy,针刀疗法,zh-CN
+positive pressure balloon test,正压气囊试验,zh-CN
+bronchial intubation,支气管插管术,zh-CN
+endobronchial anesthesia,支气管内麻醉术,zh-CN
+instilled rectum basic anesthesia,直肠灌注基础麻醉术,zh-CN
+IDDS,植入性药物输注系统,zh-CN
+fingertip nerve block anesthesia and analgesia,指尖神经阻滞麻醉与镇痛,zh-CN
+digital nerve block anesthesia and analgesia,指神经阻滞麻醉与镇痛,zh-CN
+toe nerve block anesthesia and analgesia,趾神经阻滞麻醉与镇痛,zh-CN
+apnoeic oxygenation,窒息氧合术,zh-CN
+tube indwelling test,置管试验,zh-CN
+oxygen therapy of moderate concentration,中等浓度氧疗,zh-CN
+central veins cannulation,中心静脉置管术,zh-CN
+elbow approach of ulnar nerve block anesthesia and analgesia,肘部尺神经阻滞麻醉与镇痛术,zh-CN
+elbow approach of radial nerve block anesthesia and analgesia,肘部桡神经阻滞麻醉与镇痛术,zh-CN
+elbow approach of median nerve block anesthesia and analgesia,肘部正中神经阻滞麻醉与镇痛术,zh-CN
+spinal anesthesia or subarachnoid anesthesia,蛛网膜下腔阻滞麻醉技术,zh-CN
+aortic balloon occlusion,主动脉球囊阻断,zh-CN
+spinal epidural block for labor analgesia,椎管内分娩镇痛技术,zh-CN
+spinal and epidural anesthesia,椎管内麻醉,zh-CN
+neurochemical lesion of spinal canal,椎管内神经化学性毁损术,zh-CN
+chemolysis of intervertebral disc,椎间盘化学溶解术,zh-CN
+paravertebral nerve block anesthesia and analgesia,椎旁神经阻滞麻醉与镇痛术,zh-CN
+vertebroplasty/osteoplasty,椎体/骨成形术,zh-CN
+autologous transfusion,自身输血术,zh-CN
+dorsalis pedis artery puncture,足背动脉穿刺术,zh-CN
+left ventricular assisted circulation,左心室辅助循环,zh-CN
+left heart bypass,左心转流,zh-CN
+greater sciatic nerve block anesthesia and analgesia fromae,坐骨大孔处坐骨神经阻滞麻醉与镇痛术,zh-CN
+sciatic nerve block anesthesia and analgesia,坐骨神经阻滞麻醉与镇痛术,zh-CN
+NRS11,11点数字评分法 11-point,zh-CN
+effective dose 50,50%有效剂量,zh-CN
+ED50,50%有效剂量,zh-CN
+modified frailty index,5项改良衰弱量表 5-item,zh-CN
+mFI-5,5项改良衰弱量表 5-item,zh-CN
+effective dose 95,95%有效剂量,zh-CN
+ED95,95%有效剂量,zh-CN
+Aptel score,Aptel评分表,zh-CN
+Apgar scoring system,Apgar评分系统,zh-CN
+Arozullah respiratory failure index,Arozullah术后呼吸衰竭预测评分,zh-CN
+ASA classification,ASA分级,zh-CN
+a wave,a波,zh-CN
+A line,A线,zh-CN
+BODE score,BODE评分,zh-CN
+Bromage classification,Bromage分级,zh-CN
+B line,B线,zh-CN
+Caprini score,Caprini评分,zh-CN
+Child-Pugh score,Child-Pugh分级,zh-CN
+c wave,c波,zh-CN
+D-dimer,D-二聚体,zh-CN
+Goldman's index of cardiac risk,Goldman心脏危险指数,zh-CN
+Kerley line,Kerley线,zh-CN
+LEMON criteria,LEMON法,zh-CN
+Mallampati score,Mallampati分级,zh-CN
+McCoys laryngoscope,McCoys喉镜,zh-CN
+McGill pain questionnaire,McGill疼痛问卷表,zh-CN
+NYHA functional classification,NYHA心功能分级,zh-CN
+pH steady-state method,pH稳态法,zh-CN
+Ramsay sedation scale,Ramsay镇静评分,zh-CN
+Richmond agitation and sedation scale,Richmond躁动镇静量表,zh-CN
+RASS,Richmond躁动镇静量表,zh-CN
+Roizen's dyspnea score,Roizen呼吸困难分级,zh-CN
+Sonoclot coagulation analysis,Sonoclot凝血功能监测,zh-CN
+STOP-BANG questionnaire,STOP-BANG量表,zh-CN
+Upsher fiberoptic laryngoscope,Upsher纤维光导喉镜,zh-CN
+v wave,V波,zh-CN
+Well score,Well评分,zh-CN
+x wave,X波,zh-CN
+y wave,y波,zh-CN
+alpha wave,α波,zh-CN
+alpha steady-state method,α稳态法,zh-CN
+beta wave,β波,zh-CN
+gamma wave,γ波,zh-CN
+delta wave,δ波,zh-CN
+theta wave,θ波,zh-CN
+Allen's test,艾伦试验,zh-CN
+burst electromyogram activity,暴发性肌电活动,zh-CN
+passive leg raising test,被动抬腿试验,zh-CN
+brachial plexus traction test,臂丛神经牵拉试验,zh-CN
+variability,变异性,zh-CN
+standard bicarbonate,标准碳酸氢盐,zh-CN
+color Doppler,彩色多普勒,zh-CN
+long latency brainstem auditory evoked potential,长潜伏期脑干听觉诱发电位,zh-CN
+ultrasonic non-invasive blood pressure measurement,超声波法无创血压测量,zh-CN
+intracranial pressure monitoring by ultrasound,超声监测颅内压技术,zh-CN
+continue positive airway pressure,持续气道正压,zh-CN
+continue electromyogram activity,持续性肌电活动,zh-CN
+bleeding time,出血时间,zh-CN
+point of care ultrasound,床旁即时超声,zh-CN
+POCUS,床旁即时超声,zh-CN
+bedside test,床旁试验,zh-CN
+precipitation withdrawal test,催促戒断试验,zh-CN
+metabolic equivalent of task assessment,代谢当量评估,zh-CN
+single-twitch stimulation,单刺激,zh-CN
+isopressure point,等压点,zh-CN
+Patrick test,骶髂关节分离试验,zh-CN
+sacroiliac joint compression test,骶髂关节压迫试验,zh-CN
+FEV3%,第三秒最大呼气率,zh-CN
+electric stimulating test,电刺激法,zh-CN
+arterial blood pressure,动脉血压,zh-CN
+short latency brainstem auditory evoked potentials,短潜伏期听觉诱发电位,zh-CN
+Doppler multicolor imaging,多普勒彩色显像,zh-CN
+Doppler echocardiography,多普勒超声心动图,zh-CN
+multiple organ dysfunction score,多器官功能不全评分,zh-CN
+frontalis electromyography,额肌电图,zh-CN
+FEMG,额肌电图,zh-CN
+clinical grading scale for malignant hyperthermia,恶性高热临床评分,zh-CN
+mitral A peak,二尖瓣A峰,zh-CN
+mitral E peak,二尖瓣E峰,zh-CN
+two-dimensional echocardiogram,二维超声心动图,zh-CN
+carbon dioxide combining power,二氧化碳结合力,zh-CN
+CO2CP,二氧化碳结合力,zh-CN
+pulse capnography,二氧化碳图,zh-CN
+pulse,肺搏动,zh-CN
+lung ultrasonography,肺超声技术,zh-CN
+lung point,肺点,zh-CN
+pulmonary electrical impedance tomography,肺电阻抗断层成像技术,zh-CN
+pulmonary artery catheter,肺动脉导管,zh-CN
+Swan-Ganz catheter,肺动脉导管,zh-CN
+pulmonary artery catheter dye dilution method,肺动脉导管染料稀释法,zh-CN
+pulmonary artery catheter thermodilution method,肺动脉导管热稀释法,zh-CN
+sliding lung,肺滑动征,zh-CN
+pulmonary capillary wedge pressure,肺毛细血管楔压,zh-CN
+PCWP,肺毛细血管楔压,zh-CN
+alveolar concentration,肺泡气浓度,zh-CN
+alveolar consolidation,肺实变征,zh-CN
+floating patella test,浮髌试验,zh-CN
+modified Aldrete score,改良Aldrete评分,zh-CN
+modified Allen's test,改良艾伦试验,zh-CN
+modified observer's assessment of alertness and sedation,改良警觉-镇静评分,zh-CN
+MOAAS,改良警觉-镇静评分,zh-CN
+revised cardiac risk index,改良心脏风险指数,zh-CN
+RCRI,改良心脏风险指数,zh-CN
+modified early warning score,改良早期预警评分系统,zh-CN
+MEWS,改良早期预警评分系统,zh-CN
+GCS,格拉斯哥昏迷评分,zh-CN
+isolated forearm technique,隔离前臂法,zh-CN
+IFT,隔离前臂法,zh-CN
+instrumental activities of daily living scale,工具性日常生活活动量表,zh-CN
+functional near-infrared spectroscopy,功能性近红外光谱技术,zh-CN
+fNIRS,功能性近红外光谱技术,zh-CN
+perfusion index variability,灌注指数变异性,zh-CN
+international normalized ratio,国际标准化比值,zh-CN
+INR,国际标准化比值,zh-CN
+seashore sign,海岸征,zh-CN
+core temperature,核心温度,zh-CN
+afterload,后负荷,zh-CN
+partial pressure of end-tidal carbon dioxide,呼气末二氧化碳分压,zh-CN
+respiratory disturbance index,呼吸紊乱指数,zh-CN
+RDI,呼吸紊乱指数,zh-CN
+recovery index,恢复指数,zh-CN
+mixed venous oxygen saturation,混合静脉血氧饱和度,zh-CN
+SvO2,混合静脉血氧饱和度,zh-CN
+activated partial thromboplastin time,活化部分凝血活酶时间,zh-CN
+APTT,活化部分凝血活酶时间,zh-CN
+mechanical stimulation test,机械刺激法,zh-CN
+acceleromyography,肌加速图,zh-CN
+AMG,肌加速图,zh-CN
+degree of muscle relaxation,肌肉松弛程度,zh-CN
+mechanomyography,肌机械图,zh-CN
+piezoelectric-electromyography,肌压电阻,zh-CN
+PZEMG,肌压电阻,zh-CN
+phonomyography,肌音描记,zh-CN
+evoked electromyogram activity,激发性肌电活动,zh-CN
+activated clotting time of whole blood,激活全血凝固时间,zh-CN
+acute physiology and chronic health evaluation,急性生理及慢性健康评估系统,zh-CN
+APACHE,急性生理及慢性健康评估系统,zh-CN
+spinal cord somatosensory evoked potential,脊髓体感诱发电位,zh-CN
+SSEP,脊髓体感诱发电位,zh-CN
+thymomental distance,甲颏距离,zh-CN
+simplified acute physiology score,简明急性生理学评分方法,zh-CN
+SAPS,简明急性生理学评分方法,zh-CN
+brief pain inventory,简明疼痛问卷,zh-CN
+BPI,简明疼痛问卷,zh-CN
+Mini-Cog cognitive screening test,简易认知量表,zh-CN
+Mini-Cog,简易认知量表,zh-CN
+MMSE,简易智力状态检查量表,zh-CN
+dicrotic notch,降中峡,zh-CN
+dicrotic incisure,降中峡,zh-CN
+loss of eyelash reflex,睫毛反射消失,zh-CN
+near-infrared spectroscopy,近红外光谱术,zh-CN
+NIRS,近红外光谱术,zh-CN
+percutaneous carbon dioxide monitoring,经皮二氧化碳监测,zh-CN
+percutaneous oxygen tension,经皮氧张力,zh-CN
+transesophageal real-time three-dimensional echocardiography,经食管实时三维超声心动图,zh-CN
+transthoracic echocardiography,经胸超声心动图,zh-CN
+TTE,经胸超声心动图,zh-CN
+neck upward degree,颈部后仰程度,zh-CN
+jugular venous bulb oxygen saturation monitoring,颈静脉球部氧饱和度监测,zh-CN
+SjvO2,颈静脉球部氧饱和度监测,zh-CN
+observer's assessment of alertness/sedation,警觉-镇静评分,zh-CN
+OAA/S,警觉-镇静评分,zh-CN
+regional brain oxygen saturation,局部脑氧饱和度,zh-CN
+rSO2,局部脑氧饱和度,zh-CN
+caffeine-halothane contracture test,咖啡因-氟烷体外挛缩实验,zh-CN
+CHCT,咖啡因-氟烷体外挛缩实验,zh-CN
+Korotkoff sound,科罗特科夫音,zh-CN
+flexible fiberoptic endoscope,可曲型光导纤维内镜,zh-CN
+flexible laryngoscope,可弯曲喉镜,zh-CN
+transvalvular regurgitation,跨瓣反流,zh-CN
+transvalvular gradients,跨瓣压差,zh-CN
+transmural pressure,跨壁压,zh-CN
+transdiaphragmatic pressure,跨膈肌压,zh-CN
+ryanodine receptors 1,雷诺丁受体,zh-CN
+RyR,雷诺丁受体,zh-CN
+cold or hot stimulation test,冷或热刺激试验,zh-CN
+continuous wave Doppler,连续波多普勒,zh-CN
+continuous noninvasive arterial pressure monitoring,连续无创动脉压监测,zh-CN
+CNAP,连续无创动脉压监测,zh-CN
+continuous cardiac output thermodilution measurement,连续心输出量热稀释法测定,zh-CN
+critical closing pressure,临界闭合压,zh-CN
+flow-volume loop,流量-容积环,zh-CN
+behavioral rating scale,六点行为评分法 6-point,zh-CN
+anesthesia laryngoscope,麻醉喉镜,zh-CN
+anesthesia clinic,麻醉门诊,zh-CN
+pulse oximetry,脉搏氧饱和度监测,zh-CN
+pulse indicator continuous cardiac output monitoring,脉搏指示连续心输出量监测,zh-CN
+pulsed wave Doppler,脉冲波多普勒,zh-CN
+pulse pressure variation,脉压变异率,zh-CN
+PPV,脉压变异率,zh-CN
+stroke volume,每搏量,zh-CN
+stroke volume variation,每搏输出量变异度,zh-CN
+SVV,每搏输出量变异度,zh-CN
+stroke volume index,每搏指数,zh-CN
+Montreal Cognitive assessment,蒙特利尔认知评估表,zh-CN
+MoCA,蒙特利尔认知评估表,zh-CN
+density spectral array,密度谱阵列,zh-CN
+tip perfusion index,末梢灌注指数,zh-CN
+TPI,末梢灌注指数,zh-CN
+pain tolerance,耐痛阈,zh-CN
+electroencephalogram burst suppression,脑电图爆发抑制,zh-CN
+electroencephalogram power spectrum,脑电图功率谱,zh-CN
+cerebral state index,脑状态指数,zh-CN
+CSI,脑状态指数,zh-CN
+brain tissue oxygen tension monitoring,脑组织氧分压监测,zh-CN
+PtiO2,脑组织氧分压监测,zh-CN
+endogenous creatinine clearance rate,内生肌酐清除率,zh-CN
+Ccr,内生肌酐清除率,zh-CN
+visceral autonomic response,内脏自主反应,zh-CN
+thrombin time,凝血酶时间,zh-CN
+prothrombin time,凝血酶原时间,zh-CN
+clotting time,凝血时间,zh-CN
+coagulation factor,凝血因子,zh-CN
+bypass monitor,旁流监测,zh-CN
+cortical sensation,皮层感觉,zh-CN
+cortical somatosensory evoked potential,皮层体感诱发电位,zh-CN
+CSEP,皮层体感诱发电位,zh-CN
+dermatomal somatosensory evoked potential,皮节体感诱发电位,zh-CN
+DSEP,皮节体感诱发电位,zh-CN
+mean arterial pressure,平均动脉压,zh-CN
+MPAP,平均肺动脉压,zh-CN
+spectral edge frequency,谱缘频率,zh-CN
+SEF,谱缘频率,zh-CN
+onset time,起效时间,zh-CN
+preload,前负荷,zh-CN
+superficial sensation,浅感觉,zh-CN
+tetanic stimulation,强直刺激,zh-CN
+post-tetanic count,强直刺激后计数,zh-CN
+PTC,强直刺激后计数,zh-CN
+mild hypothermia,轻度低温,zh-CN
+area under the curve,曲线下面积,zh-CN
+AUC,曲线下面积,zh-CN
+Linder test,屈颈试验,zh-CN
+Soto-Hall sign,屈颈试验,zh-CN
+systemic vascular resistance,全身血管阻力,zh-CN
+SVR,全身血管阻力,zh-CN
+ADLs,日常生活活动量表,zh-CN
+volumetric capnography,容积二氧化碳描记,zh-CN
+plethysmographic variability index,容积描记变异指数,zh-CN
+triple index,三重指数,zh-CN
+tricuspid regurgitation velocity,三尖瓣反流速度,zh-CN
+three-dimensional echocardiography,三维超声心动图,zh-CN
+entropy index,熵指数,zh-CN
+sublingual microcirculation,舌下微循环,zh-CN
+ejection fraction,射血分数,zh-CN
+deep sensation,深感觉,zh-CN
+neuromuscular function monitoring,神经肌肉功能监测,zh-CN
+glomerular filtration rate,肾小球滤过率,zh-CN
+GFR,肾小球滤过率,zh-CN
+biochemical index measurement,生化指标测定法,zh-CN
+physiological index measurement,生理指标测定法,zh-CN
+time vital capacity,时间肺活量,zh-CN
+TVC,时间肺活量,zh-CN
+context-sensitive half-life,时量相关半衰期,zh-CN
+t1/2cs,时量相关半衰期,zh-CN
+time-effect relationship,时效关系,zh-CN
+visual analogue scale,视觉模拟表,zh-CN
+video laryngoscope,视频喉镜,zh-CN
+optic nerve sheath diameter measurement,视神经鞘直径测定,zh-CN
+systolic pressure,收缩压,zh-CN
+systolic pressure variation,收缩压变异度,zh-CN
+SPV,收缩压变异度,zh-CN
+surgical safety checklist,手术安全核查表,zh-CN
+nociceptive reaction for surgery,手术伤害性刺激反应,zh-CN
+surgical nociception index,手术伤害性刺激指数,zh-CN
+surgical peth index,手术积极指数,zh-CN
+diastolic pressure,舒张压,zh-CN
+diastolic pressure time index,舒张压时间指数,zh-CN
+DPTI,舒张压时间指数,zh-CN
+multifactorial risk index for predicting postoperative respiratory failure,术后呼吸衰竭预测评分,zh-CN
+Arozullah score,术后呼吸衰竭预测评分,zh-CN
+preoperative anesthesia assessment,术前麻醉评估,zh-CN
+preoperative endoscopic airway examination,术前镜下气道评估,zh-CN
+numerical rating scale,数字疼痛评价量表,zh-CN
+frailty phenotype,衰弱表型量表,zh-CN
+FRAIL scale,衰弱评分,zh-CN
+frailty index,衰弱指数,zh-CN
+double-burst stimulation,双短强直刺激,zh-CN
+DBS,双短强直刺激,zh-CN
+bispectral index,双频谱指数,zh-CN
+BIS,双频谱指数,zh-CN
+train of four stimulation,四个成串刺激,zh-CN
+TOF,四个成串刺激,zh-CN
+acid-base balance,酸碱平衡,zh-CN
+pain diary scale,疼痛日记评分法,zh-CN
+shell temperature,体表温度,zh-CN
+body reactive movement,体动反应,zh-CN
+body temperature,体温,zh-CN
+temperature monitoring,体温监测,zh-CN
+body mass index,体重指数,zh-CN
+BMI,体重指数,zh-CN
+bar code sign,条码征,zh-CN
+ketoacidosis,酮症酸中毒,zh-CN
+pain threshold,痛阈,zh-CN
+mini-nutritional assessment,微型营养评估量表,zh-CN
+MNA,微型营养评估量表,zh-CN
+perioperative hypothermia,围手术期低温,zh-CN
+gastric ultrasound,胃部超声,zh-CN
+steady state concentration,稳态浓度,zh-CN
+noninvasive cardiac output measurement,无创心输出量测定,zh-CN
+dead space,无效腔,zh-CN
+cytochrome P450,细胞色素P450,zh-CN
+CYP450,细胞色素P450,zh-CN
+fibrinogen degradation product,纤维蛋白原降解产物,zh-CN
+relative bioavailability,相对生物利用度,zh-CN
+elimination half-life,消除半衰期,zh-CN
+atrial pressure,心房压,zh-CN
+CPET,心肺运动试验,zh-CN
+cardiac reserve,心功能储备,zh-CN
+heart rate variability,心率变异性,zh-CN
+HRV,心率变异性,zh-CN
+subendocardial viability ratio,心内膜下心肌存活率,zh-CN
+SEVR,心内膜下心肌存活率,zh-CN
+ventricular function curve,心室功能曲线,zh-CN
+ventricular end-diastolic pressure,心室舒张末压,zh-CN
+cardiovascular reaction,心血管反应,zh-CN
+cardiac index,心指数,zh-CN
+negative pressure in pleural cavity,胸膜腔负压,zh-CN
+sequential organ failure assessment,序贯器官衰竭评分,zh-CN
+SOFA,序贯器官衰竭评分,zh-CN
+plasma fibrinogen quantification,血浆纤维蛋白原定量,zh-CN
+hemodynamic monitoring,血流动力学监测,zh-CN
+blood flow spectrum,血流频谱,zh-CN
+thromboelastography,血栓弹力图,zh-CN
+TEG,血栓弹力图,zh-CN
+blood platelet count,血小板计数,zh-CN
+pressure-volume loop,压力-容积环,zh-CN
+saline-resistant alkalosis,盐水抵抗性碱中毒,zh-CN
+saline-responsive alkalosis,盐水反应性碱中毒,zh-CN
+pharmacokinetics/pharmacodynamics model,药动学/药效学模型,zh-CN
+PK/PD,药动学/药效学模型,zh-CN
+pharmacokinetics,药物代谢动力学,zh-CN
+pharmacodynamics,药物效应动力学,zh-CN
+fluid responsiveness,液体反应,zh-CN
+rigid laryngoscope,硬质喉镜,zh-CN
+forced expiratory volume,用力呼气量,zh-CN
+FEV,用力呼气量,zh-CN
+invasive arterial blood pressure,有创动脉血压,zh-CN
+right atrial pressure,右房压,zh-CN
+RAP,右房压,zh-CN
+right ventricular end-diastolic volume,右室舒张末容积,zh-CN
+RVEDV,右室舒张末容积,zh-CN
+right ventricular end-diastolic pressure,右室舒张末压,zh-CN
+RVEDP,右室舒张末压,zh-CN
+right ventricular stroke work index,右室做功指数,zh-CN
+RVSWI,右室做功指数,zh-CN
+up and down of right atrial diameter,右心房上下径,zh-CN
+left and right of right atrial diameter,右心房左右径,zh-CN
+right ventricular ejection fraction,右心射血分数,zh-CN
+RVEF,右心射血分数,zh-CN
+right ventricular basal diameter,右心室基底内径,zh-CN
+verbal rating scale,语言评价量表,zh-CN
+supraliminal stimulus,阈上刺激,zh-CN
+contrast echocardiogram,造影超声心动图,zh-CN
+contrast echocardiograph,造影超声心动图,zh-CN
+mouth opening,张口度,zh-CN
+tension time index,张力时间指数,zh-CN
+TTI,张力时间指数,zh-CN
+analgesia/nociception index,镇痛/伤害平衡指数,zh-CN
+ANI,镇痛/伤害平衡指数,zh-CN
+Cormack-Lehane classification,直接喉镜显露下声门分级,zh-CN
+straight leg raising test,直腿抬高试验,zh-CN
+disappearance of instructive reaction,指令反应消失,zh-CN
+therapeutic intervention scoring system,治疗干预评分系统,zh-CN
+middle latency brainstem auditory evoked potential,中潜伏期脑干听觉诱发电位,zh-CN
+critical care ultrasound,重症超声技术,zh-CN
+peripheral nerve stimulator,周围神经刺激器,zh-CN
+main pulmonary artery diameter,主肺动脉内径,zh-CN
+MPAD,主肺动脉内径,zh-CN
+mainstream monitor,主流监测,zh-CN
+spurling test,椎间孔挤压试验,zh-CN
+automated noninvasive blood pressure,自动化无创测压法,zh-CN
+NIBP,自动化无创测压法,zh-CN
+spontaneous electromyogram,自发肌电图,zh-CN
+maximum expiratory flow rate,最大呼气流速,zh-CN
+MEFR,最大呼气流速,zh-CN
+maximum expiratory flow-volume curve,最大呼气流速-容积曲线,zh-CN
+MEFVC,最大呼气流速-容积曲线,zh-CN
+maximum mid-expiratory flow rate,最大呼气中期流速,zh-CN
+MMFR,最大呼气中期流速,zh-CN
+maximal ventilation volume,最大通气量,zh-CN
+MVV,最大通气量,zh-CN
+minimum alveolar concentration,最低肺泡有效浓度,zh-CN
+left atrial pressure,左房压,zh-CN
+LAP,左房压,zh-CN
+left ventricular end-diastolic volume,左室舒张末容积,zh-CN
+LVEDV,左室舒张末容积,zh-CN
+left ventricular end-diastolic pressure,左室舒张末压,zh-CN
+LVEDP,左室舒张末压,zh-CN
+left atrial anteroposterior diameter,左心房前后径,zh-CN
+LAD,左心房前后径,zh-CN
+up and down of left atrial diameter,左心房上下径,zh-CN
+left and right of left atrial diameter,左心房左右径,zh-CN
+left ventricular end-systolic diameter,左心室收缩末内径,zh-CN
+LVESD,左心室收缩末内径,zh-CN
+left ventricular end-diastolic diameter,左心室舒张末内径,zh-CN
+LVEDD,左心室舒张末内径,zh-CN

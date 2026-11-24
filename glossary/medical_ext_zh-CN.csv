@@ -1,0 +1,194 @@
+source,target,tgt_lng
+hypertension,高血压,zh-CN
+hypotension,低血压,zh-CN
+myocardial infarction,心肌梗死,zh-CN
+angina pectoris,心绞痛,zh-CN
+atherosclerosis,动脉粥样硬化,zh-CN
+arrhythmia,心律失常,zh-CN
+atrial fibrillation,心房颤动,zh-CN
+heart failure,心力衰竭,zh-CN
+cardiomyopathy,心肌病,zh-CN
+valvular heart disease,心脏瓣膜病,zh-CN
+pulmonary hypertension,肺动脉高压,zh-CN
+deep vein thrombosis,深静脉血栓形成,zh-CN
+stroke,卒中,zh-CN
+cerebral infarction,脑梗死,zh-CN
+cerebral hemorrhage,脑出血,zh-CN
+subarachnoid hemorrhage,蛛网膜下腔出血,zh-CN
+transient ischemic attack,短暂性脑缺血发作,zh-CN
+epilepsy,癫痫,zh-CN
+Parkinson's disease,帕金森病,zh-CN
+Alzheimer's disease,阿尔茨海默病,zh-CN
+dementia,痴呆,zh-CN
+multiple sclerosis,多发性硬化,zh-CN
+meningitis,脑膜炎,zh-CN
+encephalitis,脑炎,zh-CN
+peripheral neuropathy,周围神经病,zh-CN
+myasthenia gravis,重症肌无力,zh-CN
+diabetes mellitus,糖尿病,zh-CN
+diabetic retinopathy,糖尿病视网膜病变,zh-CN
+diabetic nephropathy,糖尿病肾病,zh-CN
+hyperthyroidism,甲状腺功能亢进症,zh-CN
+hypothyroidism,甲状腺功能减退症,zh-CN
+Cushing's syndrome,库欣综合征,zh-CN
+obesity,肥胖症,zh-CN
+metabolic syndrome,代谢综合征,zh-CN
+hyperlipidemia,高脂血症,zh-CN
+osteoporosis,骨质疏松症,zh-CN
+osteoarthritis,骨关节炎,zh-CN
+rheumatoid arthritis,类风湿关节炎,zh-CN
+gout,痛风,zh-CN
+systemic lupus erythematosus,系统性红斑狼疮,zh-CN
+chronic kidney disease,慢性肾脏病,zh-CN
+acute kidney injury,急性肾损伤,zh-CN
+nephrotic syndrome,肾病综合征,zh-CN
+glomerulonephritis,肾小球肾炎,zh-CN
+hepatitis,肝炎,zh-CN
+cirrhosis,肝硬化,zh-CN
+hepatic fibrosis,肝纤维化,zh-CN
+pancreatitis,胰腺炎,zh-CN
+cholecystitis,胆囊炎,zh-CN
+gastroesophageal reflux disease,胃食管反流病,zh-CN
+peptic ulcer,消化性溃疡,zh-CN
+inflammatory bowel disease,炎症性肠病,zh-CN
+Crohn's disease,克罗恩病,zh-CN
+ulcerative colitis,溃疡性结肠炎,zh-CN
+chronic obstructive pulmonary disease,慢性阻塞性肺疾病,zh-CN
+asthma,哮喘,zh-CN
+pneumonia,肺炎,zh-CN
+pulmonary embolism,肺栓塞,zh-CN
+tuberculosis,结核病,zh-CN
+acute respiratory distress syndrome,急性呼吸窘迫综合征,zh-CN
+anemia,贫血,zh-CN
+leukemia,白血病,zh-CN
+lymphoma,淋巴瘤,zh-CN
+multiple myeloma,多发性骨髓瘤,zh-CN
+thrombocytopenia,血小板减少症,zh-CN
+neutropenia,中性粒细胞减少症,zh-CN
+sepsis,脓毒症,zh-CN
+septic shock,感染性休克,zh-CN
+urinary tract infection,尿路感染,zh-CN
+benign prostatic hyperplasia,良性前列腺增生,zh-CN
+carcinoma,癌,zh-CN
+adenocarcinoma,腺癌,zh-CN
+sarcoma,肉瘤,zh-CN
+metastasis,转移,zh-CN
+neoplasm,肿瘤,zh-CN
+malignancy,恶性肿瘤,zh-CN
+biopsy,活检,zh-CN
+chemotherapy,化疗,zh-CN
+radiotherapy,放射治疗,zh-CN
+immunotherapy,免疫治疗,zh-CN
+targeted therapy,靶向治疗,zh-CN
+diagnosis,诊断,zh-CN
+differential diagnosis,鉴别诊断,zh-CN
+prognosis,预后,zh-CN
+etiology,病因,zh-CN
+pathogenesis,发病机制,zh-CN
+pathophysiology,病理生理学,zh-CN
+comorbidity,合并症,zh-CN
+complication,并发症,zh-CN
+symptom,症状,zh-CN
+sign,体征,zh-CN
+syndrome,综合征,zh-CN
+lesion,病变,zh-CN
+inflammation,炎症,zh-CN
+edema,水肿,zh-CN
+hemorrhage,出血,zh-CN
+ischemia,缺血,zh-CN
+necrosis,坏死,zh-CN
+fibrosis,纤维化,zh-CN
+hypertrophy,肥大,zh-CN
+atrophy,萎缩,zh-CN
+hyperplasia,增生,zh-CN
+stenosis,狭窄,zh-CN
+effusion,积液,zh-CN
+computed tomography,计算机断层扫描,zh-CN
+magnetic resonance imaging,磁共振成像,zh-CN
+ultrasonography,超声检查,zh-CN
+electrocardiogram,心电图,zh-CN
+echocardiography,超声心动图,zh-CN
+endoscopy,内镜检查,zh-CN
+angiography,血管造影,zh-CN
+histopathology,组织病理学,zh-CN
+immunohistochemistry,免疫组织化学,zh-CN
+polymerase chain reaction,聚合酶链反应,zh-CN
+sensitivity,灵敏度,zh-CN
+specificity,特异度,zh-CN
+positive predictive value,阳性预测值,zh-CN
+negative predictive value,阴性预测值,zh-CN
+likelihood ratio,似然比,zh-CN
+odds ratio,比值比,zh-CN
+hazard ratio,风险比,zh-CN
+relative risk,相对危险度,zh-CN
+confidence interval,置信区间,zh-CN
+randomized controlled trial,随机对照试验,zh-CN
+meta-analysis,荟萃分析,zh-CN
+systematic review,系统评价,zh-CN
+placebo,安慰剂,zh-CN
+double-blind,双盲,zh-CN
+inclusion criteria,纳入标准,zh-CN
+exclusion criteria,排除标准,zh-CN
+adverse event,不良事件,zh-CN
+adverse drug reaction,药物不良反应,zh-CN
+efficacy,疗效,zh-CN
+tolerability,耐受性,zh-CN
+dose-response relationship,剂量-效应关系,zh-CN
+pharmacokinetics,药代动力学,zh-CN
+pharmacodynamics,药效学,zh-CN
+bioavailability,生物利用度,zh-CN
+half-life,半衰期,zh-CN
+contraindication,禁忌证,zh-CN
+indication,适应证,zh-CN
+off-label use,超说明书用药,zh-CN
+first-line treatment,一线治疗,zh-CN
+adjuvant therapy,辅助治疗,zh-CN
+neoadjuvant therapy,新辅助治疗,zh-CN
+palliative care,姑息治疗,zh-CN
+informed consent,知情同意,zh-CN
+clinical trial,临床试验,zh-CN
+cohort study,队列研究,zh-CN
+case-control study,病例对照研究,zh-CN
+cross-sectional study,横断面研究,zh-CN
+incidence,发病率,zh-CN
+prevalence,患病率,zh-CN
+mortality,死亡率,zh-CN
+morbidity,病残率,zh-CN
+artery,动脉,zh-CN
+vein,静脉,zh-CN
+capillary,毛细血管,zh-CN
+myocardium,心肌,zh-CN
+ventricle,心室,zh-CN
+atrium,心房,zh-CN
+alveolus,肺泡,zh-CN
+bronchus,支气管,zh-CN
+pleura,胸膜,zh-CN
+peritoneum,腹膜,zh-CN
+thyroid gland,甲状腺,zh-CN
+adrenal gland,肾上腺,zh-CN
+bone marrow,骨髓,zh-CN
+lymph node,淋巴结,zh-CN
+platelet,血小板,zh-CN
+leukocyte,白细胞,zh-CN
+erythrocyte,红细胞,zh-CN
+hemoglobin,血红蛋白,zh-CN
+creatinine,肌酐,zh-CN
+blood urea nitrogen,血尿素氮,zh-CN
+albumin,白蛋白,zh-CN
+bilirubin,胆红素,zh-CN
+alanine aminotransferase,丙氨酸氨基转移酶,zh-CN
+aspartate aminotransferase,天冬氨酸氨基转移酶,zh-CN
+alkaline phosphatase,碱性磷酸酶,zh-CN
+C-reactive protein,C反应蛋白,zh-CN
+erythrocyte sedimentation rate,红细胞沉降率,zh-CN
+troponin,肌钙蛋白,zh-CN
+B-type natriuretic peptide,B型利钠肽,zh-CN
+glycated hemoglobin,糖化血红蛋白,zh-CN
+fasting plasma glucose,空腹血糖,zh-CN
+lipid profile,血脂谱,zh-CN
+low-density lipoprotein,低密度脂蛋白,zh-CN
+high-density lipoprotein,高密度脂蛋白,zh-CN
+serum,血清,zh-CN
+plasma,血浆,zh-CN
+urinalysis,尿液分析,zh-CN
+specimen,标本,zh-CN

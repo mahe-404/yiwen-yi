@@ -1,0 +1,813 @@
+source,target,tgt_lng
+abdominal ultrasonography,腹部超声检查,zh-CN
+abdominal vascular ultrasonography,腹部血管超声检查,zh-CN
+Killip class I,Killip心功能I级,zh-CN
+Killip class II,Killip心功能II级,zh-CN
+Killip class III,Killip心功能III级,zh-CN
+Killip class IV,Killip心功能IV级,zh-CN
+X syndrome,X综合征,zh-CN
+Adams-Stokes syndrome,阿-斯综合征,zh-CN
+cancerous pericardial effusion,癌性心包积液,zh-CN
+Andersen-Tawil syndrome,安德森-泰维综合征,zh-CN
+white coat hypertension,白大衣性高血压,zh-CN
+valvular cardiomyopathy,瓣膜性心肌病,zh-CN
+encapsulated pericardial effusion,包裹性心包积液,zh-CN
+viral pericarditis,病毒性心包炎,zh-CN
+viral myocardial pericarditis,病毒性心肌心包炎,zh-CN
+viral myocarditis,病毒性心肌炎,zh-CN
+sequelae of viral myocarditis,病毒性心肌炎后遗症,zh-CN
+sick sinus syndrome,病窦综合征,zh-CN
+SSS,病窦综合征,zh-CN
+atypical atrial flutter,不典型心房扑动,zh-CN
+unclassified cardiomyopathy,不定型心肌病,zh-CN
+inappropriate sinus tachycardia,不适当窦性心动过速,zh-CN
+incomplete right bundle-branch block,不完全性右束支传导阻滞,zh-CN
+incomplete left bundle-branch block,不完全性左束支传导阻滞,zh-CN
+long-standing persistent atrial fibrillation,长程持续性房颤,zh-CN
+old lateral and posterior myocardial infarction,陈旧性侧壁和后壁心肌梗死,zh-CN
+old lateral myocardial infarction,陈旧性侧壁心肌梗死,zh-CN
+old non-ST segment elevation myocardial infarction,陈旧性非ST段抬高心肌梗死,zh-CN
+old high lateral myocardial infarction,陈旧性高侧壁心肌梗死,zh-CN
+old extensive anterior,陈旧性广泛前壁、下壁和高侧壁心肌梗死,zh-CN
+old extensive anterior and high lateral myocardial infarction,陈旧性广泛前壁和高侧壁心肌梗死,zh-CN
+old extensive anterior and inferior myocardial infarction,陈旧性广泛前壁和下壁心肌梗死,zh-CN
+old extensive anterior myocardial infarction,陈旧性广泛前壁心肌梗死,zh-CN
+old anterior,陈旧性前壁、下壁和高侧壁心肌梗死,zh-CN
+old anterior and high lateral myocardial infarction,陈旧性前壁和高侧壁心肌梗死,zh-CN
+old anterior and inferior myocardial infarction,陈旧性前壁和下壁心肌梗死,zh-CN
+old anterior myocardial infarction,陈旧性前壁心肌梗死,zh-CN
+old anterior lateral myocardial infarction,陈旧性前侧壁心肌梗死,zh-CN
+old anteroseptal and high lateral myocardial infarction,陈旧性前间壁和高侧壁心肌梗死,zh-CN
+old anteroseptal and inferior myocardial infarction,陈旧性前间壁和下壁心肌梗死,zh-CN
+posterior and right ventricular myocardial infarction,陈旧性下壁、后壁和右心室心肌梗死,zh-CN
+old inferior and high lateral myocardial infarction,陈旧性下壁和高侧壁心肌梗死,zh-CN
+old inferior and posterior myocardial infarction,陈旧性下壁和后壁心肌梗死,zh-CN
+old inferior and right ventricular myocardial infarction,陈旧性下壁和右心室心肌梗死,zh-CN
+old inferior myocardial infarction,陈旧性下壁心肌梗死,zh-CN
+old subendocardial myocardial infarction,陈旧性心内膜下心肌梗死,zh-CN
+old right ventricular myocardial infarction,陈旧性右心室心肌梗死,zh-CN
+sustained ventricular tachycardia,持续性室性心动过速,zh-CN
+persistent atrial flutter,持续性心房扑动,zh-CN
+congestive heart failure,充血性心力衰竭,zh-CN
+non-valvular atrial fibrillation with high risk of bleeding,出血高危的非瓣膜性心房颤动,zh-CN
+initial onset exertional angina pectoris,初发劳力性心绞痛,zh-CN
+Kawasaki disease,川崎病,zh-CN
+mucocutaneous lymph node syndrome,川崎病,zh-CN
+massive pulmonary embolism,大面积肺栓塞,zh-CN
+metabolic cardiomyopathy,代谢性心肌病,zh-CN
+isolated dextrocardia,单发右位心,zh-CN
+single atrium,单心房,zh-CN
+low risk,低危,zh-CN
+hypovolemic shock,低血容量性休克,zh-CN
+hypotension,低血压,zh-CN
+post-electric defibrillation,电除颤术后,zh-CN
+post-closure therapy of patent ductus arteriosus,动脉导管封堵术后,zh-CN
+patent ductus arteriosus,动脉导管未闭,zh-CN
+arteritis,动脉炎,zh-CN
+atherosclerosis,动脉粥样硬化,zh-CN
+atherosclerotic cardiovascular disease,动脉粥样硬化性心血管病,zh-CN
+SAB,窦房传导阻滞,zh-CN
+sinoatrial node chronotropic incompetence,窦房结变时功能不全,zh-CN
+sinoatrial-atrioventricular node wandering rhythm,窦房结-房室结游走性心律,zh-CN
+sinoatrial intra-atrial wandering rhythm,窦房结-心房内游走性心律,zh-CN
+sinoatrial node wandering rhythm,窦房结游走性心律,zh-CN
+sinoatrial reentry tachycardia,窦房折返性心动过速,zh-CN
+SART,窦房折返性心动过速,zh-CN
+sinus standstill,窦性静止,zh-CN
+sinus arrest,窦性停搏,zh-CN
+sinus bradycardia,窦性心动过缓,zh-CN
+sinus tachycardia,窦性心动过速,zh-CN
+sinus irregularity,窦性心律不齐,zh-CN
+short Q-T syndrome,短Q-T间期综合征,zh-CN
+short run of atrial tachycardia,短阵房性心动过速,zh-CN
+short run of ventricular tachycardia,短阵室性心动过速,zh-CN
+polyarteritis,多发性大动脉炎,zh-CN
+multifocal premature atrial beat,多源性房性期前收缩,zh-CN
+multifocal atrial tachycardia,多源性房性心动过速,zh-CN
+multifocal premature ventricular beat,多源性室性期前收缩,zh-CN
+exacerbated exertional angina pectoris,恶化劳力性心绞痛,zh-CN
+malignant hypertension,恶性高血压,zh-CN
+malignant ventricular tachyarrhythmia,恶性室性快速型心律失常,zh-CN
+malignant ventricular arrhythmia,恶性室性心律失常,zh-CN
+catecholaminergic polymorphic ventricular tachycardia,儿茶酚胺敏感性多形性室性心动过速,zh-CN
+catecholamine cardiomyopathy,儿茶酚胺心肌病,zh-CN
+hypertension in children,儿童高血压,zh-CN
+bicuspid aortic valve,二叶主动脉瓣,zh-CN
+tetralogy of Fallot,法洛四联症,zh-CN
+atrial septal perforation,房间隔穿孔,zh-CN
+post-occlusion of atrial septal defect,房间隔缺损封堵术后,zh-CN
+atrioventricular junctional premature beat,房室交界性期前收缩,zh-CN
+atrioventricular junctional rhythm,房室交界性心律,zh-CN
+atrioventricular junctional escape beat,房室交界性逸搏,zh-CN
+atrioventricular(A-V)nodal reentry tachycardia,房室结内折返性心动过速,zh-CN
+AVNRT,房室结内折返性心动过速,zh-CN
+triple atrioventricular nodal pathway,房室结三径路,zh-CN
+dual atrioventricular nodal pathway,房室结双径路,zh-CN
+atrioventricular reentry tachycardia,房室折返性心动过速,zh-CN
+AVRT,房室折返性心动过速,zh-CN
+atrial tachycardia,房性心动过速,zh-CN
+atrial arrhythmia,房性心律失常,zh-CN
+atrial escape rhythm,房性逸搏心律,zh-CN
+radiation pericarditis,放射性心包炎,zh-CN
+non-valvular atrial fibrillation,非瓣膜性心房颤动,zh-CN
+non sustained ventricular tachycardia,非持续性室性心动过速,zh-CN
+nonobstructive hypertrophic cardiomyopathy,非梗阻性肥厚型心肌病,zh-CN
+myocardial infarction with nonobstructive coronary arteries,非梗阻性冠状动脉心肌梗死,zh-CN
+nonspecific intraventricular block,非特异性室内传导阻滞,zh-CN
+nonspecific pericarditis,非特异性心包炎,zh-CN
+non-cardiogenic chest pain,非心源性胸痛,zh-CN
+nonparoxysmal atrioventricular junctional tachycardia,非阵发性房室交界性心动过速,zh-CN
+nonobstructive coronary artery disease,非阻塞性冠状动脉疾病,zh-CN
+hypertrophic cardiomyopathy,肥厚型心肌病,zh-CN
+pulmonary artery sling,肺动脉吊带,zh-CN
+pulmonary hypertension,肺动脉高压,zh-CN
+pulmonary hypertensive crisis,肺动脉高压危象,zh-CN
+pulmonary artery dissection,肺动脉夹层,zh-CN
+post-pulmonary artery intervention,肺动脉介入治疗术后,zh-CN
+pulmonary artery dilatation,肺动脉扩张,zh-CN
+pulmonary artery stenosis,肺动脉狭窄,zh-CN
+pulmonary infarction,肺梗死,zh-CN
+pulmonary vein stenosis,肺静脉狭窄,zh-CN
+pulmonary capillary hemangiomatosis,肺毛细血管瘤,zh-CN
+pulmonary embolism,肺栓塞,zh-CN
+pulmonary vascular disease,肺血管病,zh-CN
+cor pulmonale,肺源性心脏病,zh-CN
+rheumatic myocarditis,风湿性心肌炎,zh-CN
+rheumatic heart disease,风湿性心脏病,zh-CN
+infective pericarditis,感染性心包炎,zh-CN
+infective endocarditis,感染性心内膜炎,zh-CN
+infective endocarditis vegetation,感染性心内膜炎赘生物,zh-CN
+recurrent high lateral myocardial infarction,高侧壁再发心肌梗死,zh-CN
+high degree atrioventricular block,高度房室传导阻滞,zh-CN
+high risk,高危,zh-CN
+grade 1(low risk),高血压1级(低危),zh-CN
+grade 1(high risk),高血压1级(高危),zh-CN
+grade 1(very high risk),高血压1级(极高危),zh-CN
+grade 1(moderate risk),高血压1级(中危),zh-CN
+grade 2(high risk),高血压2级(高危),zh-CN
+grade 2(very high risk),高血压2级(极高危),zh-CN
+grade 2(moderate risk),高血压2级(中危),zh-CN
+grade 3(high risk),高血压3级(高危),zh-CN
+grade 3(very high risk),高血压3级(极高危),zh-CN
+hypertensive emergencies,高血压急症,zh-CN
+hypertensive crisis,高血压危象,zh-CN
+hypertensive heart disease,高血压性心脏病,zh-CN
+hypertensive urgencies,高血压亚急症,zh-CN
+high altitude pulmonary hypertension,高原性肺动脉高压,zh-CN
+hyperlipidemia,高脂血症,zh-CN
+preinfarction syndrome,梗死前综合征,zh-CN
+obstructive hypertrophic cardiomyopathy,梗阻性肥厚型心肌病,zh-CN
+truncus arteriosus communis,共同动脉干,zh-CN
+coronary occlusion,冠状动脉闭塞,zh-CN
+restenosis after coronary angioplasty,冠状动脉成形后再狭窄,zh-CN
+coronary artery perforation,冠状动脉穿孔,zh-CN
+post-coronary artery bypass graft,冠状动脉搭桥术后,zh-CN
+coronary sinus aneurysm,冠状动脉窦动脉瘤,zh-CN
+coronary insufficiency,冠状动脉供血不足,zh-CN
+coronary artery dissection,冠状动脉夹层,zh-CN
+coronary artery spasm,冠状动脉痉挛,zh-CN
+angina pectoris with coronary artery spasm,冠状动脉痉挛性心绞痛,zh-CN
+coronary ectasia,冠状动脉扩张,zh-CN
+coronary aneurysm,冠状动脉瘤,zh-CN
+coronary slow flow,冠状动脉慢血流,zh-CN
+post-coronary artery bypass grafting myocardial infarction,冠状动脉旁路移植术后心肌梗死,zh-CN
+coronary artery bypass grafting related myocardial infarction,冠状动脉旁路移植术后相关心肌梗死,zh-CN
+rupture of coronary artery,冠状动脉破裂,zh-CN
+coronary artery origin anomaly,冠状动脉起源异常,zh-CN
+CAOA,冠状动脉起源异常,zh-CN
+coronary ischemia,冠状动脉缺血,zh-CN
+coronary embolism,冠状动脉栓塞,zh-CN
+coronary microvascular disease,冠状动脉微血管病变,zh-CN
+coronary artery stenosis,冠状动脉狭窄,zh-CN
+coronary artery heart disease,冠状动脉性心脏病,zh-CN
+coronary artery thromboembolism,冠状动脉血栓栓塞,zh-CN
+coronary thrombosis,冠状动脉血栓形成,zh-CN
+coronary arteritis,冠状动脉炎,zh-CN
+coronary stent thrombosis,冠状动脉支架内血栓形成,zh-CN
+coronary in-stent restenosis,冠状动脉支架内再狭窄,zh-CN
+coronary slow flow after stent implantation,冠状动脉支架植入术后并发慢血流,zh-CN
+coronary no reflow after stent implantation,冠状动脉支架植入术后并发无复流,zh-CN
+coronary atherosclerosis,冠状动脉粥样硬化,zh-CN
+coronary atherosclerotic heart disease,冠状动脉粥样硬化性心脏病,zh-CN
+recurrent posterior myocardial infarction,后壁再发心肌梗死,zh-CN
+recurrent posteroseptal myocardial infarction,后间隔再发心肌梗死,zh-CN
+acquired coronary arteriovenous fistula,后天性冠状动脉动静脉瘘,zh-CN
+cardiopulmonary arrest,呼吸心跳骤停,zh-CN
+respiratory circulatory failure,呼吸循环衰竭,zh-CN
+purulent pericarditis,化脓性心包炎,zh-CN
+mixed angina pectoris,混合型心绞痛,zh-CN
+acquired long Q-T syndrome,获得性长Q-T间期综合征,zh-CN
+very high risk,极高危,zh-CN
+acute ST segment elevation myocardial infarction,急性ST段抬高心肌梗死,zh-CN
+STEMI,急性ST段抬高心肌梗死,zh-CN
+acute fulminant myocarditis,急性暴发性心肌炎,zh-CN
+recurrent acute lateral and posterior myocardial infarction,急性侧壁和正后壁再发心肌梗死,zh-CN
+acute lateral myocardial infarction,急性侧壁心肌梗死,zh-CN
+acute recurrent lateral myocardial infarction,急性侧壁再发心肌梗死,zh-CN
+acute massive pulmonary embolism,急性大面积肺栓塞,zh-CN
+acute non-Q-wave myocardial infarction,急性非Q波型心肌梗死,zh-CN
+NSTEMI,急性非ST段抬高型心肌梗死,zh-CN
+acute pulmonary edema,急性肺水肿,zh-CN
+acute pulmonary thromboembolism,急性肺血栓栓塞症,zh-CN
+acute cor pulmonale,急性肺源性心脏病,zh-CN
+acute rheumatic heart disease,急性风湿性心脏病,zh-CN
+acute infective endocarditis,急性感染性心内膜炎,zh-CN
+acute high lateral and posterior myocardial infarction,急性高侧壁和正后壁心肌梗死,zh-CN
+acute high lateral myocardial infarction,急性高侧壁心肌梗死,zh-CN
+acute coronary syndrome,急性冠脉综合征,zh-CN
+acute coronary insufficiency,急性冠状动脉供血不足,zh-CN
+acute coronary stent thrombosis,急性冠状动脉支架内血栓形成,zh-CN
+acute extensive anterior,急性广泛前壁、高侧壁和下壁心肌梗死,zh-CN
+recurrent acute extensive anterior,急性广泛前壁、下壁和高侧壁再发心肌梗死,zh-CN
+acute extensive anterior and inferior myocardial infarction,急性广泛前壁和下壁心肌梗死,zh-CN
+recurrent acute extensive anterior myocardial infarction,急性广泛前壁再发心肌梗死,zh-CN
+acute anterior,急性前壁、高侧壁和下壁心肌梗死,zh-CN
+acute anterior and high lateral myocardial infarction,急性前壁和高侧壁心肌梗死,zh-CN
+recurrent acute anterior and high lateral myocardial infarction,急性前壁和侧壁再发心肌梗死,zh-CN
+recurrent acute anterior and inferior myocardial infarction,急性前壁和下壁再发心肌梗死,zh-CN
+acute anterior myocardial infarction,急性前壁心肌梗死,zh-CN
+recurrent acute anterior myocardial infarction,急性前壁再发心肌梗死,zh-CN
+acute anterolateral and inferior myocardial infarction,急性前侧壁和下壁心肌梗死,zh-CN
+acute anteroseptal myocardial infarction,急性前间壁心肌梗死,zh-CN
+acute anteroseptal and high lateral myocardial infarction,急性前间壁和高侧壁心肌梗死,zh-CN
+recurrent acute anteroseptal and high lateral myocardial infarction,急性前间壁和高侧壁再发心肌梗死,zh-CN
+acute anteroseptal and inferior myocardial infarction,急性前间壁和下壁心肌梗死,zh-CN
+recurrent acute anteroseptal and inferior myocardial infarction,急性前间壁和下壁再发心肌梗死,zh-CN
+recurrent acute anteroseptal myocardial infarction,急性前间壁再发心肌梗死,zh-CN
+acute bacterial myocarditis,急性细菌性心肌炎,zh-CN
+acute inferior and lateral myocardial infarction,急性下壁和侧壁心肌梗死,zh-CN
+recurrent acute inferior and high lateral myocardial infarction,急性下壁和高侧壁再发心肌梗死,zh-CN
+recurrent acute inferior and right ventricular myocardial infarction,急性下壁和右心室再发心肌梗死,zh-CN
+recurrent acute inferior and posterior myocardial infarction,急性下壁和正后壁再发心肌梗死,zh-CN
+acute inferoposterior and right ventricular myocardial infarction,急性下后壁和右心室心肌梗死,zh-CN
+acute pericardial effusion,急性心包积液,zh-CN
+acute pericarditis,急性心包炎,zh-CN
+acute atrium myocardial infarction,急性心房心肌梗死,zh-CN
+type 1,急性心肌梗死1型,zh-CN
+type 3,急性心肌梗死3型,zh-CN
+type 4a,急性心肌梗死4a型,zh-CN
+type 4b,急性心肌梗死4b型,zh-CN
+type 4c,急性心肌梗死4c型,zh-CN
+type 5,急性心肌梗死5型,zh-CN
+rupture of chordae tendineae post-acute myocardial infarction,急性心肌梗死后腱索断裂,zh-CN
+rupture of papillary muscle post-acute myocardial infarction,急性心肌梗死后乳头肌断裂,zh-CN
+dysfunction of papillary muscle post-acute myocardial infarction,急性心肌梗死后乳头肌功能失调,zh-CN
+perforation of ventricular septum post-acute myocardial infarction,急性心肌梗死后室间隔穿孔,zh-CN
+ventricular mural thrombus post-acute myocardial infarction,急性心肌梗死后心室壁血栓形成,zh-CN
+cardiac rupture post-acute myocardial infarction,急性心肌梗死后心脏破裂,zh-CN
+cardiac rupture with hemopericardium post-acute myocardial infarction,急性心肌梗死后心脏破裂伴心包积血,zh-CN
+acute myocardial ischemia,急性心肌缺血,zh-CN
+acute myocardial pericarditis,急性心包炎伴心包积液,zh-CN
+acute myocarditis,急性心肌炎,zh-CN
+acute cardiac apex myocardial infarction,急性心尖部心肌梗死,zh-CN
+acute heart failure,急性心力衰竭,zh-CN
+acute subendocardial infarction,急性心内膜下心肌梗死,zh-CN
+acute right ventricular myocardial infarction,急性右心室心肌梗死,zh-CN
+recurrent acute right ventricular myocardial infarction,急性右心室再发心肌梗死,zh-CN
+acute right heart failure,急性右心衰竭,zh-CN
+recurrent acute myocardial infarction,急性再发心肌梗死,zh-CN
+recurrent acute posterior myocardial infarction,急性正后壁再发心肌梗死,zh-CN
+acute left heart failure,急性左心衰竭,zh-CN
+secondary Q-T interval prolongation,继发性Q-T间期延长,zh-CN
+secondary pulmonary hypertension,继发性肺动脉高压,zh-CN
+secondary hypertension,继发性高血压,zh-CN
+secondary cardiomyopathy,继发性心肌病,zh-CN
+accelerated idioventricular rhythm,加速性室性自主心律,zh-CN
+familial amyloid heart disease,家族性淀粉样变性心脏病,zh-CN
+thyrotoxic cardiomyopathy,甲状腺毒性心肌病,zh-CN
+hypothyroid heart disease,甲状腺功能减退性心脏病,zh-CN
+pseudo hypertension,假性高血压,zh-CN
+torsade de pointes,尖端扭转型室性心动过速,zh-CN
+recurrent septal myocardial infarction,间壁再发心肌梗死,zh-CN
+interpolated premature ventricular beat,间位性室性期前收缩,zh-CN
+intermittent preexcitation syndrome,间歇性预激综合征,zh-CN
+rupture of chordae tendineae,腱索断裂,zh-CN
+junctional escape rhythm,交界性逸搏心律,zh-CN
+sarcoidosis with myocarditis,结节病伴心肌炎,zh-CN
+nodal tachycardia,结节性心动过速,zh-CN
+nodal rhythm,结节性心律,zh-CN
+nodal escape,结节性逸搏,zh-CN
+progressive cardiac conduction defect,进行性心脏传导缺陷,zh-CN
+infiltrative cardiomyopathy,浸润性心肌病,zh-CN
+percutaneous coronary intervention related myocardial infarction,经皮冠状动脉介入相关性心肌梗死,zh-CN
+post-percutaneous coronary intervention,经皮冠状动脉介入术后,zh-CN
+post-percutaneous coronary intervention myocardial infarction,经皮冠状动脉介入治疗后心肌梗死,zh-CN
+post-percutaneous transluminal coronary angioplasty,经皮冠状动脉腔内成形术后,zh-CN
+post-percutaneous transluminal coronary rotational atherectomy,经皮冠状动脉腔内斑块旋磨术后,zh-CN
+post-percutaneous aspiration of coronary thrombus,经皮冠状动脉腔内抽吸术后,zh-CN
+post-percutaneous transluminal balloon pulmonary valvuloplasty,经皮腔内球囊肺动脉瓣成形术后,zh-CN
+post-percutaneous transluminal balloon aortic valvuloplasty,经皮腔内球囊主动脉瓣成形术后,zh-CN
+postoperative complication after percutaneous radiofrequency ablation,经皮射频消融术后并发症,zh-CN
+cervical cardiac syndrome,颈心综合征,zh-CN
+endocarditis in intravenous drug abuser,静脉药成瘾者心内膜炎,zh-CN
+rest angina pectoris,静息型心绞痛,zh-CN
+alcoholic cardiomyopathy,酒精性心肌病,zh-CN
+Cushing syndrome,库欣综合征,zh-CN
+wide QRS tachycardia,宽QRS心动过速,zh-CN
+dilated cardiomyopathy,扩张型心肌病,zh-CN
+DCM,扩张型心肌病,zh-CN
+lupus pericarditis,狼疮性心包炎,zh-CN
+lupus cardiomyopathy,狼疮性心肌病,zh-CN
+Lown-Ganong-Levine syndrome,劳-加-莱文综合征,zh-CN
+exertional angina pectoris,劳力性心绞痛,zh-CN
+rheumatoid pericarditis,类风湿心包炎,zh-CN
+rheumatoid cardiomyopathy,类风湿性心肌病,zh-CN
+rheumatoid endocarditis,类风湿性心内膜炎,zh-CN
+benign hypertension,良性高血压,zh-CN
+outflow tract ventricular tachycardia,流出道室性心动过速,zh-CN
+influenza myocarditis,流感性心肌炎,zh-CN
+Marfan syndrome,马方综合征,zh-CN
+chronic hypotension,慢性低血压,zh-CN
+acute recurrence of chronic pulmonary thromboembolism,慢性肺血栓栓塞性再发,zh-CN
+chronic pulmonary heart disease,慢性肺源性心脏病,zh-CN
+chronic rheumatic heart disease,慢性风湿性心脏病,zh-CN
+chronic coronary insufficiency,慢性冠状动脉供血不足,zh-CN
+chronic suppurative constrictive pericarditis,慢性化脓性缩窄性心包炎,zh-CN
+chronic pericarditis,慢性心包炎,zh-CN
+chronic myocardial ischemia,慢性心肌缺血,zh-CN
+chronic heart failure,慢性心力衰竭,zh-CN
+chronic thromboembolic pulmonary hypertension,慢性血栓栓塞性肺动脉高压,zh-CN
+chronic adhesive exudative pericarditis,慢性粘连性渗出性心包炎,zh-CN
+ankyrin-B syndrome,锚蛋白B综合征,zh-CN
+syphilitic myocarditis,梅毒性心肌炎,zh-CN
+reverse white-coat hypertension,逆白大衣性高血压,zh-CN
+uremic cardiomyopathy,尿毒症性心肌病,zh-CN
+uremic myocarditis,尿毒症性心肌炎,zh-CN
+occasional premature atrial beat,偶发房性期前收缩,zh-CN
+occasional premature ventricular beat,偶发室性期前收缩,zh-CN
+post-implantation of subcutaneous implantable cardioverter defibrillator,皮下植入型心律转复除颤器置入术后,zh-CN
+frequent premature atrial beat,频发性房性期前收缩,zh-CN
+frequent premature ventricular beat,频发性室性期前收缩,zh-CN
+breath holding spell,屏气发作,zh-CN
+extrasystole,期前收缩,zh-CN
+pacemaker wire dislocation,起搏器导线移位,zh-CN
+pacemaker undersensing,起搏器感知功能不良,zh-CN
+pacemaker pocket infection,起搏器囊袋感染,zh-CN
+pacemaker failure to capture,起搏器起搏功能不良,zh-CN
+device-related endocarditis,器械相关心内膜炎,zh-CN
+vena cava atrial septal defect,腔静脉型房间隔缺损,zh-CN
+adolescent hypertension,青少年高血压,zh-CN
+mild pulmonary hypertension,轻度肺动脉高压,zh-CN
+pancarditis,全心炎,zh-CN
+ischemic cardiomyopathy,缺血性心肌病,zh-CN
+ischemic heart disease,缺血性心脏病,zh-CN
+granulomatous myocarditis,肉芽肿性心肌炎,zh-CN
+papillary muscle dysfunction,乳头肌功能不全,zh-CN
+cor triatriatum,三房心,zh-CN
+trifascicular block,三分支阻滞,zh-CN
+downward displacement of tricuspid,三尖瓣下移,zh-CN
+post-radiofrequency ablation,射频消融术后,zh-CN
+neurogenic orthostatic hypotension,神经源性直立性低血压,zh-CN
+adrenal hypercortisolism hypertension,肾上腺皮质醇增多症性高血压,zh-CN
+adrenal medulla hyperplasia hypertension,肾上腺髓质增生性高血压,zh-CN
+renal parenchyma hypertension,肾实质高血压,zh-CN
+renal hypertension,肾性高血压,zh-CN
+renal vascular hypertension,肾血管性高血压,zh-CN
+criss-cross heart,十字交叉心脏,zh-CN
+perforation of ventricular septum,室间隔穿孔,zh-CN
+ventricular septal hypertrophy,室间隔肥厚,zh-CN
+membranous part of interventricular septum aneurysm,室间隔膜部瘤,zh-CN
+ventricular septal defect,室间隔缺损,zh-CN
+post-occlusion of ventricular septal defect,室间隔缺损封堵术后,zh-CN
+intraventricular aberration,室内差异传导,zh-CN
+intraventricular block,室内传导阻滞,zh-CN
+supraventricular tachycardia,室上性心动过速,zh-CN
+ventricular parasystole,室性并行心律,zh-CN
+parasystolic ventricular tachycardia,室性并行心律性心动过速,zh-CN
+premature ventricular beat,室性期前收缩,zh-CN
+ventricular tachycardia,室性心动过速,zh-CN
+ventricular arrhythmia,室性心律失常,zh-CN
+ventricular escape beat,室性逸搏,zh-CN
+idioventricular tachycardia,室性自搏性心动过速,zh-CN
+pheochromocytoma,嗜铬细胞瘤,zh-CN
+postoperative myocardial infarction,手术后心肌梗死,zh-CN
+first diagnosed atrial fibrillation(AF),首诊房颤,zh-CN
+diastolic heart failure,舒张性心力衰竭,zh-CN
+bundle branch block,束支传导阻滞,zh-CN
+bundle branch reentrant ventricular tachycardia,束支折返性室性心动过速,zh-CN
+bifascicular block,双分支传导阻滞,zh-CN
+double chamber of right ventricle,双腔右心室,zh-CN
+bidirectional ventricular tachycardia,双向性室性心动过速,zh-CN
+sleep apnea syndrome secondary hypertension,睡眠呼吸暂停综合征继发性高血压,zh-CN
+hypertension following sleep apnea syndrome,睡眠呼吸暂停综合征继发性高血压,zh-CN
+constrictive pericarditis,缩窄性心包炎,zh-CN
+diabetes mellitus hypertension,糖尿病性高血压,zh-CN
+diabetes mellitus cardiomyopathy,糖尿病性心肌病,zh-CN
+idiopathic hypotension,特发性低血压,zh-CN
+idiopathic pulmonary hypertension,特发性肺动脉高压,zh-CN
+idiopathic hypertension,特发性高血压,zh-CN
+idiopathic ventricular tachycardia,特发性室性心动过速,zh-CN
+idiopathic pericarditis,特发性心包炎,zh-CN
+idiopathic cardiomyopathy,特发性心肌病,zh-CN
+idiopathic ventricular fibrillation,特发性室颤动,zh-CN
+postural tachycardia syndrome,体位性心动过速综合征,zh-CN
+orthostatic tachycardia syndrome,体位性心动过速综合征,zh-CN
+complete atrioventricular block,完全性房室传导阻滞,zh-CN
+cardiac type,完全性肺静脉异位引流(心内型),zh-CN
+supracardiac type,完全性肺静脉异位引流(心上型),zh-CN
+infracardiac type,完全性肺静脉异位引流(心下型),zh-CN
+complete right bundle branch block,完全右束支传导阻滞,zh-CN
+complete left bundle branch block,完全左束支传导阻滞,zh-CN
+late coronary stent thrombosis,晚期冠状动脉支架内血栓形成,zh-CN
+peripartum cardiomyopathy,围产期心肌病,zh-CN
+perioperative hypertension,围手术期高血压,zh-CN
+perioperative myocardial infarction,围手术期心肌梗死,zh-CN
+Wenckebach atrioventricular block,文氏型房室传导阻滞,zh-CN
+chaotic atrial tachycardia,紊乱性房性心动过速,zh-CN
+chaotic atrial rhythm,紊乱性房性心律,zh-CN
+stable angina pectoris,稳定型心绞痛,zh-CN
+angina decubitus,卧位型心绞痛,zh-CN
+unroofed coronary sinus syndrome,无顶冠状静脉窦综合征,zh-CN
+asymptomatic myocardial ischemia,无症状性心肌缺血,zh-CN
+bacterial pericarditis,细菌性心包炎,zh-CN
+bacterial endocarditis,细菌性心内膜炎,zh-CN
+recurrent inferior and lateral myocardial infarction,下壁和侧壁再发心肌梗死,zh-CN
+recurrent inferior and posterior myocardial infarction,下壁和后壁再发心肌梗死,zh-CN
+recurrent inferior myocardial infarction,下壁再发心肌梗死,zh-CN
+congenital partial anomalous pulmonary venous drainage(PAPVD),先天性部分型肺静脉畸形引流,zh-CN
+scimitar syndrome,先天性部分型肺静脉畸形引流,zh-CN
+congenital partial endocardial cushion defect,先天性部分型心内膜垫缺损,zh-CN
+congenital long Q-T syndrome,先天性长Q-T间期综合征,zh-CN
+congenital single ventricle,先天性单心室,zh-CN
+congenital supravalvular mitral stenosing ring,先天性二尖瓣瓣上狭窄,zh-CN
+supravalvular ring mitral stenosis,先天性二尖瓣瓣上狭窄,zh-CN
+congenital mitral atresia,先天性二尖瓣闭锁,zh-CN
+congenital mitral valve perforation,先天性二尖瓣穿孔,zh-CN
+congenital mitral insufficiency,先天性二尖瓣关闭不全,zh-CN
+congenital mitral valve prolapse,先天性二尖瓣脱垂,zh-CN
+congenital mitral stenosis,先天性二尖瓣狭窄,zh-CN
+congenital atrial septal aneurysm,先天性房间隔瘤,zh-CN
+congenital atrial septal defect,先天性房间隔缺损,zh-CN
+congenital pulmonary arteriovenous fistula,先天性肺动静脉瘘,zh-CN
+congenital pulmonary insufficiency,先天性肺动脉瓣关闭不全,zh-CN
+congenital absence of pulmonary valve,先天性肺动脉瓣缺如,zh-CN
+congenital pulmonary stenosis,先天性肺动脉瓣狭窄,zh-CN
+congenital pulmonary artery hypoplasia,先天性肺动脉发育不全,zh-CN
+congenital pulmonary artery branch stenosis,先天性肺动脉分支狭窄,zh-CN
+congenital pulmonary hypertension,先天性肺动脉高压,zh-CN
+congenital pulmonary arterial dilation,先天性肺动脉扩张,zh-CN
+congenital anomalous origin of pulmonary artery from ascending aorta,先天性肺动脉起源于升主动脉,zh-CN
+congenital pulmonary artery stenosis,先天性肺动脉狭窄,zh-CN
+congenital coronary artery-right atrial fistula,先天性冠状动脉右房瘘,zh-CN
+congenital coronary artery-right ventricle fistula,先天性冠状动脉右室瘘,zh-CN
+congenital intermediate endocardial cushion defect,先天性过渡型心内膜垫缺损,zh-CN
+congenital patent foramen ovale,先天性卵圆孔未闭,zh-CN
+congenital tricuspid atresia,先天性三尖瓣闭锁,zh-CN
+congenital tricuspid insufficiency,先天性三尖瓣关闭不全,zh-CN
+congenital tricuspid straddling,先天性三尖瓣骑跨,zh-CN
+congenital tricuspid stenosis,先天性三尖瓣狭窄,zh-CN
+congenital double superior vena cava,先天性双上腔静脉,zh-CN
+congenital double aortic arch,先天性双主动脉弓,zh-CN
+congenital major aortopulmonary collateral artery,先天性体肺侧支形成,zh-CN
+congenital complete transposition of great arteries,先天性完全型大动脉转位,zh-CN
+congenital complete anomalous pulmonary venous drainage,先天性完全型肺静脉畸形引流,zh-CN
+congenital complete endocardial cushion defect,先天性完全型心内膜垫缺损,zh-CN
+congenital absence of hepatic department of inferior vein cava,先天性下腔静脉肝段缺如,zh-CN
+congenital atrial isomerism,先天性心房异构,zh-CN
+congenital cardiomyopathy,先天性心肌病,zh-CN
+congenital inverted transposition,先天性心室反位,zh-CN
+congenital heart disease,先天性心脏病,zh-CN
+congenital cardial diverticulum,先天性心脏憩室,zh-CN
+congenital dextroposition of aortic arch,先天性右位主动脉弓,zh-CN
+congenital double outlet of right ventricle,先天性右心室双出口,zh-CN
+congenital aortic atresia,先天性主动脉瓣闭锁,zh-CN
+congenital aortic insufficiency,先天性主动脉瓣关闭不全,zh-CN
+congenital supravalvular aortic stenosis,先天性主动脉瓣上狭窄,zh-CN
+congenital aortic valve stenosis,先天性主动脉瓣狭窄,zh-CN
+congenital aortic valve prolapse,先天性主动脉瓣脱垂,zh-CN
+congenital subvalvular aortic membrane,先天性主动脉瓣下隔膜,zh-CN
+congenital subvalvular aortic stenosis,先天性主动脉瓣下狭窄,zh-CN
+congenital hypoplastic aortic arch,先天性主动脉弓发育不良,zh-CN
+congenital aortic ride across,先天性主动脉骑跨,zh-CN
+congenital aortic diverticulum,先天性主动脉憩室,zh-CN
+congenital coarctation of aorta,先天性主动脉缩窄,zh-CN
+congenital aorto-left ventricular tunnel,先天性主动脉左室通道,zh-CN
+congenital double outlet of left ventricle,先天性左心室双出口,zh-CN
+restrictive cardiomyopathy,限制型心肌病,zh-CN
+pericardial calcification,心包钙化,zh-CN
+hemopericardium,心包积血,zh-CN
+pericardial effusion,心包积液,zh-CN
+rupture of pericardium,心包破裂,zh-CN
+pericarditis,心包炎,zh-CN
+pericardial adhesion,心包粘连,zh-CN
+bradycardia-tachycardia syndrome,心动过缓-心动过速综合征,zh-CN
+BTS,心动过缓-心动过速综合征,zh-CN
+bradycardia-induced cardiomyopathy,心动过缓性心肌病,zh-CN
+tachycardia-induced cardiomyopathy,心动过速性心肌病,zh-CN
+isomerism of atrial appendage,心耳异构,zh-CN
+atrial hypertrophy,心房肥大,zh-CN
+atrial standstill,心房静止,zh-CN
+intraatrial reentrant tachycardia,心房内折返性心动过速,zh-CN
+IART,心房内折返性心动过速,zh-CN
+atrial myxoma,心房黏液瘤,zh-CN
+atrial flutter,心房扑动,zh-CN
+atrial cardiomyopathy,心房心肌病,zh-CN
+cardiac insufficiency,心功能不全,zh-CN
+cardiac amyloidosis,心肌淀粉样变,zh-CN
+myocardial hypertrophy,心肌肥大,zh-CN
+post-infarction angina pectoris,心肌梗死后心绞痛,zh-CN
+postmyocardial infarction syndrome,心肌梗死后综合征,zh-CN
+Dressler syndrome,心肌梗死后综合征,zh-CN
+recovery period of myocardial infarction,心肌梗死恢复期,zh-CN
+myocardial dysfunction,心肌功能不全,zh-CN
+myocardial blood supply insufficiency,心肌供血不足,zh-CN
+myocardial strain,心肌劳损,zh-CN
+myocardial cyst,心肌囊肿,zh-CN
+myocardial damage,心肌损害,zh-CN
+myocarditis,心肌炎,zh-CN
+post-myocarditis cardiomyopathy,心肌炎后心肌病,zh-CN
+sequela of myocarditis,心肌炎后遗症,zh-CN
+myocardial steatosis,心肌脂肪变性,zh-CN
+cardiac apical thrombus,心尖部血栓,zh-CN
+apical hypertrophic cardiomyopathy,心尖肥厚型心肌病,zh-CN
+angina pectoris,心绞痛,zh-CN
+heart failure,心力衰竭,zh-CN
+arrhythmia,心律失常,zh-CN
+arrhythmia electronic storm,心律失常电风暴,zh-CN
+endocardial fibroelastosis,心内膜弹力纤维增生症,zh-CN
+endocardial cushion defect,心内膜垫缺损,zh-CN
+endomyocardial fibrosis,心内膜心肌纤维化,zh-CN
+ventricular fibrillation,心室颤动,zh-CN
+ventricular dilatation,心室扩大,zh-CN
+ventricular flutter,心室扑动,zh-CN
+ventricular thrombus,心室血栓,zh-CN
+ventricular preexcitation,心室预激,zh-CN
+cardiovascular occluder displacement,心血管封堵器移位,zh-CN
+cardiovascular sclerosis,心血管硬化,zh-CN
+cardiogenic embolism,心源性栓塞,zh-CN
+cardiac asthma,心源性哮喘,zh-CN
+cardiogenic shock,心源性休克,zh-CN
+cardiac conduction system degeneration,心脏传导系统退行性变,zh-CN
+cardiac dilatation,心脏扩大,zh-CN
+cardiac pacemaker battery depletion,心脏起搏器电池电量耗竭,zh-CN
+low cardiac pacemaker battery,心脏起搏器电池电量下降,zh-CN
+cardiac pacemaker lead dysfunction,心脏起搏器电极功能异常,zh-CN
+cardiac pacemaker lead dislocation,心脏起搏器电极移位,zh-CN
+rupture of papillary muscle of heart,心脏乳头肌断裂,zh-CN
+cardiac neurosis,心脏神经症,zh-CN
+cardiac arrest with successful resuscitation,心脏停搏复苏成功,zh-CN
+cardiac tamponade,心脏压塞,zh-CN
+post-implantation of cardiac resynchronization therapy with defibrillator,心脏再同步化治疗除颤器置入术后,zh-CN
+device battery depletion,心脏再同步治疗除颤器电池电量耗竭,zh-CN
+device battery down,心脏再同步治疗除颤器电池电量下降,zh-CN
+post-implantation of cardiac resynchronization therapy with pacemaker,心脏再同步治疗起搏器置入术后,zh-CN
+shock,休克,zh-CN
+vasovagal syncope,血管迷走性晕厥,zh-CN
+blood pressure morning surge,血压晨峰现象,zh-CN
+subacute infective endocarditis,亚急性感染性心内膜炎,zh-CN
+subacute coronary in-stent thrombosis,亚急性冠状动脉支架内血栓形成,zh-CN
+subacute bacterial endocarditis,亚急性细菌性心内膜炎,zh-CN
+drug-induced torsade de pointes,药物所致尖端扭转型室速,zh-CN
+drug-induced hypotension,药物性低血压,zh-CN
+drug-induced hypertension,药物性高血压,zh-CN
+drug-induced cardiomyopathy,药物性心肌病,zh-CN
+drug-induced myocarditis,药物性心肌炎,zh-CN
+iatrogenic hypertension,医源性高血压,zh-CN
+inherited cardiomyopathy,遗传性心肌病,zh-CN
+inherited cardiac arrhythmia,遗传性心律失常疾病,zh-CN
+inherited cardiac channelopathy,遗传性心脏离子通道疾病,zh-CN
+masked hypertension,隐匿性高血压,zh-CN
+concealed coronary atherosclerotic heart disease,隐匿性冠状动脉粥样硬化性心脏病,zh-CN
+stress induced cardiomyopathy,应激性心肌病,zh-CN
+nutritional cardiomyopathy,营养性心肌病,zh-CN
+persistent left superior vena cava,永存左上腔静脉,zh-CN
+post-implantation of permanent pacemaker,永久起搏器置入术后,zh-CN
+permanent atrial fibrillation,永久性房颤,zh-CN
+right ventricular dilatation,右室扩大,zh-CN
+right ventricular outflow tract stenosis,右室流出道狭窄,zh-CN
+right bundle branch block,右束支传导阻滞,zh-CN
+dextrocardia,右位心,zh-CN
+right heart hypoplastic syndrome,右心发育不良综合征,zh-CN
+Wolff-Parkinson-White syndrome,预激综合征,zh-CN
+type A,预激综合征A型,zh-CN
+type B,预激综合征B型,zh-CN
+primary pulmonary hypertension,原发性肺动脉高压,zh-CN
+essential hypertension,原发性高血压,zh-CN
+primary aldosteronism,原发性醛固酮增多症,zh-CN
+athlete's heart syndrome,运动员心脏综合征,zh-CN
+early repolarization syndrome,早期复极综合征,zh-CN
+narrow QRS tachycardia,窄QRS心动过速,zh-CN
+paroxysmal atrioventricular nodal reentry tachycardia,阵发性房室结内折返性心动过速,zh-CN
+paroxysmal atrioventricular reentry tachycardia,阵发性房室折返性心动过速,zh-CN
+paroxysmal junctional tachycardia,阵发性交界性心动过速,zh-CN
+paroxysmal supraventricular tachycardia,阵发性室上性心动过速,zh-CN
+paroxysmal atrial flutter,阵发性心房扑动,zh-CN
+high normal value blood pressure,正常高值血压,zh-CN
+in-stent thrombosis related myocardial infarction,支架内血栓相关性心肌梗死,zh-CN
+ICD battery depletion,植入型心律转复除颤器电池电量耗竭,zh-CN
+Osler node,奥斯勒结,zh-CN
+gallop rhythm,奔马律,zh-CN
+differential cyanosis,差异性发绀,zh-CN
+diaphoresis,出汗,zh-CN
+perspiration,出汗,zh-CN
+sweating,出汗,zh-CN
+acropachy,杵状指,zh-CN
+clubbed finger,杵状指,zh-CN
+gasping,喘息,zh-CN
+sudden death,猝死,zh-CN
+cannon sound,大炮音,zh-CN
+second heart sound,第二心音,zh-CN
+third heart sound,第三心音,zh-CN
+fourth heart sound,第四心音,zh-CN
+first heart sound,第一心音,zh-CN
+orthopnea,端坐呼吸,zh-CN
+extra heart sound,额外心音,zh-CN
+nausea,恶心,zh-CN
+mitral face,二尖瓣面容,zh-CN
+bigeminy,二联律,zh-CN
+fatigue,乏力,zh-CN
+nonspecific low blood-pressure value,非特异性低血压值,zh-CN
+inward impulse,负性心尖搏动,zh-CN
+dry rale,干啰音,zh-CN
+hepatojugular reflux sign,肝-颈静脉回流征,zh-CN
+hemoptysis,咯血,zh-CN
+functional heart murmur,功能性心脏杂音,zh-CN
+cough,咳嗽,zh-CN
+painful respiration,呼吸时胸痛,zh-CN
+xanthoma,黄色瘤,zh-CN
+reduced exercise tolerance,活动耐量下降,zh-CN
+abnormal pulsation of carotid artery,颈动脉异常搏动,zh-CN
+jugular venous engorgement,颈静脉充盈,zh-CN
+jugular venous distention,颈静脉怒张,zh-CN
+opening snap,开瓣音,zh-CN
+exertional dyspnea,劳力性呼吸困难,zh-CN
+continuous murmur,连续性杂音,zh-CN
+pectus excavatum,漏斗胸,zh-CN
+funnel chest,漏斗胸,zh-CN
+pulse deficit,脉搏短绌,zh-CN
+telangiectasis,毛细血管扩张,zh-CN
+poor appetite,纳差,zh-CN
+vomit,呕吐,zh-CN
+anterior chest-wall pain,前胸壁痛,zh-CN
+anoxic spell,缺氧发作,zh-CN
+trigeminy,三联律,zh-CN
+triple rhythm,三音律,zh-CN
+oliguria,少尿,zh-CN
+moist rale,湿啰音,zh-CN
+systolic murmur,收缩期杂音,zh-CN
+early systolic ejection sound,收缩早期喷射音,zh-CN
+mid and late systolic click,收缩中、晚期喀喇音,zh-CN
+diastolic murmur,舒张期杂音,zh-CN
+late diastolic gallop,舒张晚期奔马律,zh-CN
+protodiastolic gallop,舒张早期奔马律,zh-CN
+double phase murmur,双期杂音,zh-CN
+edema of both lower extremities,双下肢水肿,zh-CN
+biventricular enlargement,双心室增大,zh-CN
+quadruple rhythm,四音律,zh-CN
+headache,头痛,zh-CN
+dropped pulse,脱落脉,zh-CN
+Valsalva maneuver,瓦尔萨尔瓦动作,zh-CN
+anuria,无尿,zh-CN
+edema of lower limbs,下肢水肿,zh-CN
+bradycardia,心动过缓,zh-CN
+tachycardia,心动过速,zh-CN
+palpitation,心悸,zh-CN
+precordial prominence,心前区隆起,zh-CN
+precordial pain,心前区疼痛,zh-CN
+precordial thrill,心前区震颤,zh-CN
+rapid heart beat,心跳过快,zh-CN
+slow heart beat,心跳过慢,zh-CN
+splitting of heart sound,心音分裂,zh-CN
+cardiac edema,心源性水肿,zh-CN
+abnormality of heart beat,心脏搏动异常,zh-CN
+heart murmur,心脏杂音,zh-CN
+chest distress,胸闷,zh-CN
+chest pain,胸痛,zh-CN
+collapse,虚脱,zh-CN
+elevated blood-pressure value,血压值上升,zh-CN
+paroxysmal nocturnal dyspnea,夜间阵发性呼吸困难,zh-CN
+disturbance of consciousness,意识障碍,zh-CN
+right atrial enlargement,右心房增大,zh-CN
+right ventricular enlargement,右心室增大,zh-CN
+ecchymosis,瘀斑,zh-CN
+petechiae,瘀点,zh-CN
+syncope,晕厥,zh-CN
+Janeway lesion,詹韦损害,zh-CN
+straight back syndrome,直背综合征,zh-CN
+peripheral cyanosis,周围性发绀,zh-CN
+purpura,紫癜,zh-CN
+ankle swelling,足踝部水肿,zh-CN
+left atrial enlargement,左心房增大,zh-CN
+left ventricular enlargement,左心室增大,zh-CN
+implantation of permanent single chamber pacemaker,单腔永久起搏器置入术,zh-CN
+electrical defibrillation,电除颤,zh-CN
+electrical cardioversion,电复律,zh-CN
+device closure of patent ductus arteriosus,动脉导管封堵术,zh-CN
+closure of atrial septal defect,房间隔缺损封堵术,zh-CN
+unsynchronized cardioversion,非同步电复律,zh-CN
+non-selective coronary angiography,非选择性冠状动脉造影,zh-CN
+balloon dilatation of pulmonary artery branch,肺动脉分支球囊扩张术,zh-CN
+pulmonary arteriography,肺动脉造影,zh-CN
+cardiac pacemaker generator replacement,更换心脏起搏器脉冲发生器,zh-CN
+optical coherence tomography(OCT) of coronary artery,冠状动脉光学相干断层成像,zh-CN
+coronary artery bypass grafting,冠状动脉旁路移植术,zh-CN
+coronary rotational atherectomy,冠状动脉腔内旋磨术,zh-CN
+CRA,冠状动脉腔内旋磨术,zh-CN
+coronary intravascular ultrasound,冠状动脉血管内超声,zh-CN
+intracoronary thrombus aspiration,冠状动脉血栓抽吸术,zh-CN
+coronary angiography,冠状动脉造影,zh-CN
+descending aortography,降主动脉造影,zh-CN
+transcatheter closure of patent foramen ovale,经导管卵圆孔未闭封堵术,zh-CN
+percutaneous radiofrequency perforation of pulmonary valve,经皮肺动脉瓣球囊打孔术,zh-CN
+percutaneous pulmonary valve replacement,经皮肺动脉瓣置换术,zh-CN
+percutaneous pulmonary stent implantation,经皮肺动脉支架置入术,zh-CN
+percutaneous coronary intervention,经皮冠状动脉介入治疗术,zh-CN
+percutaneous coronary drug-eluting stent implantation,经皮冠状动脉药物洗脱支架置入术,zh-CN
+percutaneous transluminal coronary angioplasty,经皮腔内冠状动脉成形术,zh-CN
+percutaneous transluminal coronary bare-metal stent implantation,经皮腔内冠状动脉金属裸支架置入术,zh-CN
+percutaneous transluminal intracoronary thrombolysis,经皮腔内冠状动脉内溶栓,zh-CN
+percutaneous transluminal coronary bioabsorbable stent implantation,经皮内冠状动脉生物可吸收支架置入术,zh-CN
+percutaneous transluminal septal myocardial ablation,经皮腔内间隔心肌消融术,zh-CN
+percutaneous transluminal balloon pulmonary valvuloplasty,经皮腔内球囊肺动脉瓣成形术,zh-CN
+percutaneous transluminal balloon aortic valvuloplasty,经皮腔内球囊主动脉瓣成形术,zh-CN
+PBAV,经皮腔内球囊主动脉瓣成形术,zh-CN
+temporary pacemaker insertion,临时起搏器置入术,zh-CN
+pacemaker programming control,起搏器程控,zh-CN
+pacemaker pouch debridement,起搏器囊袋清创,zh-CN
+pacemaker removal,起搏器去除术,zh-CN
+three chamber permanent pacemaker implantation,三腔永久起搏器置入术,zh-CN
+superior vena cava angiography,上腔静脉造影,zh-CN
+ascending aorta angiography,升主动脉造影,zh-CN
+occlusion of ventricular septal defect,室间隔缺损封堵术,zh-CN
+implantation of permanent dual chamber pacemaker,双腔永久起搏器置入术,zh-CN
+aortopulmonary collateral artery occlusion,体肺侧支封堵术,zh-CN
+aortopulmonary collateral artery angiography,体肺侧支造影,zh-CN
+synchronized cardioversion,同步电复律,zh-CN
+wireless pacemaker implantation,无导线心脏起搏器置入术,zh-CN
+inferior vena cava angiography,下腔静脉造影,zh-CN
+atrial cardioversion,心房复律,zh-CN
+cardio-pulmonary resuscitation,心肺复苏,zh-CN
+CPR,心肺复苏,zh-CN
+ventricular assist device implantation,心室辅助装置植入术,zh-CN
+cardiac pacemaker lead extraction,心脏起搏器电极导线拔出术,zh-CN
+cardiac pacemaker pouch repair,心脏起搏器囊袋修补术,zh-CN
+replacement of cardiac resynchronization pacemaker,心脏再同步化起搏器置换术,zh-CN
+cardiac resynchronization therapy,心脏再同步化治疗,zh-CN
+replacement of cardiac resynchronization therapy with defibrillator,心脏再同步化治疗复律除颤器置换术,zh-CN
+implantation of cardiac resynchronization therapy with defibrillator,心脏再同步化治疗复律除颤器置入术,zh-CN
+thoracic aortography,胸主动脉造影,zh-CN
+fractional flow reserve(FFR)examination,血流储备分数检查,zh-CN
+permanent pacemaker replacement,永久起搏器置换术,zh-CN
+permanent pacemaker implantation,永久起搏器置入术,zh-CN
+right heart catheterization,右心导管检查,zh-CN
+right atrial angiography,右心房造影,zh-CN
+right ventricular angiography,右心室造影,zh-CN
+direct current electrical cardioversion,直流电复律,zh-CN
+replacement of implantable cardioverter defibrillator,植入型心脏复律除颤器置换术,zh-CN
+implantation of implantable cardioverter defibrillator,植入型心脏复律除颤器置入术,zh-CN
+aortic arch angiography,主动脉弓造影,zh-CN
+intra-aortic balloon pump counterpulsation,主动脉内球囊反搏,zh-CN
+aortic stent implantation,主动脉支架植入术,zh-CN
+left heart catheterization,左心导管检查,zh-CN
+left atrial angiography,左心房造影,zh-CN
+left ventricular angiography,左心室造影,zh-CN
+angiography of right and left heart,左右心联合造影,zh-CN
+hours ambulatory electrocardiogram,24小时动态心电图 24,zh-CN
+hours blood pressure monitoring,24小时血压监测 24,zh-CN
+minutes walk test,6分钟步行试验 6,zh-CN
+echocardiography,超声心动图,zh-CN
+right axis deviation,电轴右偏,zh-CN
+left axis deviation,电轴左偏,zh-CN
+arterial blood gas analysis,动脉血气分析,zh-CN
+ambulatory electrocardiogram,动态心电图,zh-CN
+ambulatory blood pressure monitoring,动态血压监测,zh-CN
+sinus rhythm,窦性心律,zh-CN
+atrial septal aneurysm,房间隔膨出瘤,zh-CN
+pulmonary arterial wedge pressure monitoring,肺动脉楔压监测,zh-CN
+pulmonary artery pressure monitoring,肺动脉压监测,zh-CN
+coronary artery calcification,冠状动脉钙化,zh-CN
+ankle brachial index,踝肱指数,zh-CN
+ABI,踝肱指数,zh-CN
+home blood pressure,家庭自测血压,zh-CN
+transcutaneous blood oxygen saturation monitoring,经皮血氧饱和度监测,zh-CN
+transesophageal echocardiography,经食管超声心动图,zh-CN
+TEE,经食管超声心动图,zh-CN
+transesophageal electrocardiogram,经食管心电图,zh-CN
+transesophageal atrial pacing,经食管心房调搏,zh-CN
+TEAP,经食管心房调搏,zh-CN
+transesophageal electrophysiological examination,经食管心脏电生理检查,zh-CN
+continuous blood oxygen saturation monitoring,连续血氧饱和度监测,zh-CN
+treadmill exercise test,平板运动试验,zh-CN
+TET,平板运动试验,zh-CN
+pacing rhythm,起搏心律,zh-CN
+His bundle electrogram,希氏束电图,zh-CN
+electrocardiographic monitoring,心电监测,zh-CN
+electrocardiogram,心电图,zh-CN
+vectorcardiogram,心电向量图,zh-CN
+myocardial fibrosis,心肌纤维化,zh-CN
+cardiovascular magnetic resonance imaging,心血管磁共振成像,zh-CN
+cardiac computed tomography,心脏CT检查,zh-CN
+cardiac X-ray,心脏X线检查,zh-CN
+cardiac magnetic resonance,心脏磁共振,zh-CN
+cardiac output monitoring(by thermodilution),心脏排出量监测(用热稀释法),zh-CN
+functional test of cardiac pacemaker,心脏起搏器功能检查,zh-CN
+chest computed tomography,胸部CT检查,zh-CN
+chest computed tomographic angiography,胸部血管CT显像,zh-CN
+drug stress test,药物负荷试验,zh-CN
+ectopic rhythm,异位心律,zh-CN
+exercise stress test,运动负荷试验,zh-CN
+clinical blood pressure,诊室血压,zh-CN
+HUTT,直立倾斜试验,zh-CN
+implantable loop record,植入式循环心电记录,zh-CN
+ILR,植入式循环心电记录,zh-CN
+central venous pressure monitoring,中心静脉压监测,zh-CN

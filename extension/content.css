@@ -1,0 +1,96 @@
+/* 医文译 · 页面样式 */
+
+.mtr-block {
+  display: block;
+  margin: 6px 0 2px;
+  padding: 6px 10px 6px 11px;
+  border-left: 3px solid #0d9488;
+  border-radius: 0 6px 6px 0;
+  background: rgba(13, 148, 136, 0.055);
+  color: inherit;
+  font-size: 0.965em;
+  line-height: 1.72;
+  font-weight: 400;
+  font-style: normal;
+  text-indent: 0;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.mtr-block.mtr-error {
+  border-left-color: #b91c1c;
+  background: rgba(185, 28, 28, 0.06);
+  color: #b91c1c;
+  font-size: 0.9em;
+}
+
+/* 深色页面自动适配 */
+@media (prefers-color-scheme: dark) {
+  .mtr-block {
+    background: rgba(45, 212, 191, 0.09);
+    border-left-color: #2dd4bf;
+  }
+}
+
+body.mtr-hide .mtr-block {
+  display: none;
+}
+
+/* 标题里的译文不额外缩进 */
+h1 > .mtr-block,
+h2 > .mtr-block,
+h3 > .mtr-block,
+h4 > .mtr-block {
+  margin-top: 4px;
+  font-size: 0.72em;
+  font-weight: 400;
+  opacity: 0.92;
+}
+
+td > .mtr-block,
+th > .mtr-block,
+li > .mtr-block {
+  margin: 4px 0 0;
+  font-size: 0.94em;
+}
+
+/* ---------------- 进度浮层 ---------------- */
+#mtr-hud {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147483647;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 15px 9px 11px;
+  border-radius: 11px;
+  background: #14171d;
+  color: #e7e9ee;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+#mtr-hud .mtr-hud-text {
+  white-space: nowrap;
+}
+
+#mtr-hud .mtr-ring {
+  --pct: 0%;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: conic-gradient(#2dd4bf var(--pct), rgba(255, 255, 255, 0.14) 0);
+  flex: none;
+  position: relative;
+}
+
+#mtr-hud .mtr-ring::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: #14171d;
+}

@@ -1,0 +1,773 @@
+source,target,tgt_lng
+first degree frostbite,I度冻伤,zh-CN
+first degree radiation burn,I度放射性烧伤,zh-CN
+first degree burn of cornea,I度角膜烧伤,zh-CN
+first degree burn,I度烧伤,zh-CN
+second degree frostbite,II度冻伤,zh-CN
+second degree radiation burn,II度放射性烧伤,zh-CN
+second degree burn of cornea,II度角膜烧伤,zh-CN
+second degree burn,II度烧伤,zh-CN
+third degree frostbite,III度冻伤,zh-CN
+third degree radiation burn,III度放射性烧伤,zh-CN
+third degree burn of cornea,III度角膜烧伤,zh-CN
+third degree burn,III度烧伤,zh-CN
+fourth degree frostbite,IV度冻伤,zh-CN
+fourth degree radiation burn,IV度放射性烧伤,zh-CN
+fourth degree burn,IV度烧伤,zh-CN
+aqueous ammonia burn,氨水烧伤,zh-CN
+depressed scar,凹陷瘢痕,zh-CN
+carcinoma of scar,瘢痕癌,zh-CN
+scar infection,瘢痕感染,zh-CN
+scar ulcer,瘢痕溃疡,zh-CN
+scar contracture foot drop,瘢痕挛缩足下垂,zh-CN
+scar pruritus,瘢痕瘙痒[症],zh-CN
+cicatricial alopecia,瘢痕性脱发,zh-CN
+back scar,背部瘢痕,zh-CN
+back keloid,背部瘢痕疙瘩,zh-CN
+back frostbite,背部冻伤,zh-CN
+back frostbite with tissue necrosis,背部冻伤伴组织坏死,zh-CN
+superficial back frostbite,背部浅表冻伤,zh-CN
+nasal scar,鼻部瘢痕,zh-CN
+nasal tip defect,鼻尖缺损,zh-CN
+arm scar,臂部瘢痕,zh-CN
+superficial arm frostbite,臂浅表冻伤,zh-CN
+partial syndactyly,不全性并指（趾）,zh-CN
+unstable scar,不稳定性瘢痕,zh-CN
+cauliflower ear,菜花状耳,zh-CN
+congestion of intestine,肠充血,zh-CN
+intestinal perforation,肠穿孔,zh-CN
+radiation disease with intestinal manifestation,肠型放射病,zh-CN
+obsolete scar,陈旧性瘢痕,zh-CN
+obsolete ear chemical burn,陈旧性耳化学烧伤,zh-CN
+obsolete trunk chemical burn,陈旧性躯干化学烧伤,zh-CN
+obsolete trunk burn,陈旧性躯干烧伤,zh-CN
+obsolete upper limb burn,陈旧性上肢烧伤,zh-CN
+obsolete esophagus burn,陈旧性食管烧伤,zh-CN
+obsolete limbs burn,陈旧性四肢烧伤,zh-CN
+obsolete external auditory canal chemical burn,陈旧性外耳道化学烧伤,zh-CN
+obsolete lower limb burn,陈旧性下肢烧伤,zh-CN
+blast injury syndrome,冲击波损伤综合征,zh-CN
+zone of hyperemia,充血区,zh-CN
+congestive laryngeal burn,充血型喉烧伤,zh-CN
+virus wound infection,创面病毒感染,zh-CN
+wound infection,创面感染,zh-CN
+staphylococcal wound infection,创面葡萄球菌感染,zh-CN
+pseudomonas aeruginosa wound infection,创面铜绿假单胞菌感染,zh-CN
+wound bacterial colonization,创面细菌定植,zh-CN
+anaerobic wound infection,创面厌氧菌感染,zh-CN
+fungal wound infection,创面真菌感染,zh-CN
+traumatic infection,创伤感染,zh-CN
+vermilion defect,唇红缺损,zh-CN
+cheilectropion,唇外翻,zh-CN
+scar of thigh,大腿瘢痕,zh-CN
+necrotizing fasciitis of thigh,大腿坏死性筋膜炎,zh-CN
+ulcer of thigh (malignant),大腿溃疡（恶性）,zh-CN
+ulcer of thigh (benign),大腿溃疡（良性）,zh-CN
+skin and soft tissue defect of thigh complicated infection,大腿皮肤软组织缺损并感染,zh-CN
+azotemia,氮质血症,zh-CN
+hypodynamic shock,低动力型休克,zh-CN
+low-grade hot burn,低热烧伤,zh-CN
+low voltage electrical burn,低电压电烧伤,zh-CN
+electric arc burn,电弧烧伤,zh-CN
+electric shock injury,电击伤,zh-CN
+electric contact burn,电接触烧伤,zh-CN
+electric burn,电烧伤,zh-CN
+electric shock,电休克,zh-CN
+chilblain,冻疮,zh-CN
+frozen stiff,冻僵,zh-CN
+freezing injury,冻结性损伤,zh-CN
+frostbite,冻伤,zh-CN
+toxemia,毒血症,zh-CN
+multiple frostbite with tissue necrosis,多处冻伤伴组织坏死,zh-CN
+multiple superficial frostbite,多处浅表冻伤,zh-CN
+avulsion injury of multiple regions,多发性撕脱伤,zh-CN
+chemical burn of multiple regions,多个部位化学烧伤,zh-CN
+multiple organs failure,多器官功能衰竭,zh-CN
+keloid of ear,耳部瘢痕疙瘩,zh-CN
+defect of ear lobe,耳垂缺损,zh-CN
+chemical burn of ear,耳化学性烧伤,zh-CN
+auricular defect,耳廓缺损,zh-CN
+ear defect,耳缺损,zh-CN
+auricular burn,耳烧伤,zh-CN
+superinfection,二重感染,zh-CN
+regurgitating aspiration,反流性误吸,zh-CN
+radionuclide contamination,放射性核素沾染,zh-CN
+radiation ulcer,放射性溃疡,zh-CN
+radiation induced skin cancer,放射性皮肤癌,zh-CN
+radiation burn,放射性烧伤,zh-CN
+fly-rock injury,飞石伤,zh-CN
+non-freezing injury,非冻结性损伤,zh-CN
+non-invasive wound infection,非侵入性创面感染,zh-CN
+osteomyelitis of fibula,腓骨骨髓炎,zh-CN
+blast injury of lung,肺爆震伤,zh-CN
+pulmonary hyperbaric injury,肺部气压伤,zh-CN
+alveolar-arterial oxygen difference,肺泡-动脉氧分压差,zh-CN
+osteomyelitis of tarsal bone,跗骨骨髓炎,zh-CN
+combined injury,复合伤,zh-CN
+complicated infection,复杂性感染,zh-CN
+abdominal wall frostbite with tissue necrosis,腹壁冻伤伴组织坏死,zh-CN
+superficial abdominal wall frostbite,腹壁浅表冻伤,zh-CN
+abdominal wall frostbite,腹部冻伤,zh-CN
+inguinal radiation ulcer,腹股沟放射性溃疡,zh-CN
+dry gangrene,干性坏疽,zh-CN
+hepatic dysfunction,肝功能障碍,zh-CN
+infectious shock,感染性休克,zh-CN
+perianal scar contracture,肛周瘢痕挛缩,zh-CN
+hyperdynamic shock,高动力型休克,zh-CN
+febrile seizure,高热惊厥,zh-CN
+high voltage electrical burn,高压电烧伤,zh-CN
+chromic acid burn,铬酸烧伤,zh-CN
+osteomyelitis of humerus,肱骨骨髓炎,zh-CN
+frostbite in pelvis,骨盆冻伤,zh-CN
+frostbite in pelvis with tissue necrosis,骨盆冻伤伴组织坏死,zh-CN
+frostbite in superficial pelvis,骨盆浅表冻伤,zh-CN
+necrotizing fasciitis of pelvic region,骨盆区坏死性筋膜炎,zh-CN
+burn of bone,骨烧伤,zh-CN
+radiation disease with bone marrow manifestation,骨髓型放射病,zh-CN
+ankylosis,关节强直,zh-CN
+burn of joint,关节烧伤,zh-CN
+scar of popliteal fossa,腘窝瘢痕,zh-CN
+ulcer of popliteal fossa (malignant),腘窝溃疡（恶性）,zh-CN
+ulcer of popliteal fossa (benign),腘窝溃疡（良性）,zh-CN
+skin and soft tissue defect of popliteal fossa complicated infection,腘窝皮肤软组织缺损并感染,zh-CN
+trench foot,壕沟足,zh-CN
+combined injuries from nuclear explosion,核爆炸复合伤,zh-CN
+chemical burn of larynx and trachea,喉和气管化学性烧伤,zh-CN
+laryngeal burn,喉烧伤,zh-CN
+chemical burn of respiratory tract,呼吸道化学性烧伤,zh-CN
+first web contracture,虎口挛缩,zh-CN
+purulent auricular chondritis,化脓性耳软骨炎,zh-CN
+chemical burn,化学烧伤,zh-CN
+scar of ankle,踝部瘢痕,zh-CN
+ulcer of ankle (malignant),踝部溃疡（恶性）,zh-CN
+ulcer of ankle (benign),踝部溃疡（良性）,zh-CN
+skin and soft tissue defect of ankle complicated infection,踝部皮肤软组织缺损并感染,zh-CN
+electric burn of fourth degree of ankle and foot with necrosis of foot or toes,踝和足IV度电烧伤合并足或足趾坏死,zh-CN
+chemical burn of fourth degree of ankle and foot with necrosis of foot or toes,踝和足IV度化学性烧伤合并足或足趾坏死,zh-CN
+burn of fourth degree of ankle and foot with necrosis of foot or toes,踝和足IV度烧伤合并足或足趾坏死,zh-CN
+electric burn of ankle and foot,踝和足电烧伤,zh-CN
+frostbite with tissue necrosis of ankle and foot,踝和足冻伤伴组织坏死,zh-CN
+chemical burn of ankle and foot,踝和足化学性烧伤,zh-CN
+superficial frostbite of ankle and foot,踝和足浅表冻伤,zh-CN
+burn of ankle and foot,踝和足烧伤,zh-CN
+necrotizing fasciitis of ankle,踝坏死性筋膜炎,zh-CN
+necrosis,坏死,zh-CN
+circumferential deep burn,环形深度烧伤,zh-CN
+circumferential scar contracture,环状瘢痕挛缩,zh-CN
+dressing change fever,换药热,zh-CN
+devastating burn,毁损性烧伤,zh-CN
+scar contracture of perineum,会阴瘢痕挛缩,zh-CN
+electric injury of perineum,会阴部电烧伤,zh-CN
+chemical burn of perineum,会阴部化学性烧伤,zh-CN
+skin and soft tissue defect of perineum complicated infection,会阴部皮肤软组织缺损并感染,zh-CN
+avulsion injury of perineum,会阴部皮肤撕脱伤,zh-CN
+perineal burn,会阴部烧伤,zh-CN
+flame burn,火焰烧伤,zh-CN
+critical phase,极期,zh-CN
+acute radiation disease,急性放射病,zh-CN
+acute hepatic injury,急性肝功能损伤,zh-CN
+acute hepatic dysfunction,急性肝功能不全,zh-CN
+acute coagulation disorder,急性凝血功能障碍,zh-CN
+acute upper air-way obstruction,急性上呼吸道梗阻,zh-CN
+acute renal insufficiency,急性肾功能不全,zh-CN
+secondary multiple organs dysfunction syndrome,继发型多器官功能障碍综合征,zh-CN
+delayed two-phase MODS,继发型多器官功能障碍综合征,zh-CN
+extrinsic scar contracture,继发性瘢痕挛缩,zh-CN
+sandwich like muscle necrosis,夹心坏死,zh-CN
+latent phase,假愈期,zh-CN
+electric burn of fourth degree of shoulder and upper limb with necrosis of limb,肩和上肢IV度电烧伤合并肢体坏死,zh-CN
+chemical burn of fourth degree of shoulder and upper limb with necrosis of limb,肩和上肢IV度化学性烧伤合并肢体坏死,zh-CN
+burn of fourth degree of shoulder and upper limb with necrosis of limb,肩和上肢IV度烧伤合并肢体坏死,zh-CN
+electric burn of shoulder and upper limb (except wrist and hand),肩和上肢电烧伤（除外腕和手）,zh-CN
+chemical burn of shoulder and upper limb (except wrist and hand),肩和上肢化学性烧伤（除外腕和手）,zh-CN
+burn of shoulder and upper limb (except wrist and hand),肩和上肢烧伤（除外腕和手）,zh-CN
+osteomyelitis of scapula,肩胛骨骨髓炎,zh-CN
+alkali burn,碱烧伤,zh-CN
+chemical burn of cornea and conjunctiva,角膜结膜化学性烧伤,zh-CN
+chemical burn of conjunctiva,结膜化学性烧伤,zh-CN
+mustard gas burn,芥子气烧伤,zh-CN
+convulsion,惊厥,zh-CN
+status convulsion,惊厥持续状态,zh-CN
+scar of neck,颈部瘢痕,zh-CN
+cervical keloid,颈部瘢痕疙瘩,zh-CN
+cervical scar contracture,颈部瘢痕挛缩,zh-CN
+type III,颈部瘢痕挛缩畸形III期,zh-CN
+type IV,颈部瘢痕挛缩畸形IV期,zh-CN
+frostbite with tissue necrosis of neck,颈部冻伤伴有组织坏死,zh-CN
+superficial frostbite of neck,颈部浅表冻伤,zh-CN
+burn of neck,颈部烧伤,zh-CN
+neck-chest scar,颈胸瘢痕,zh-CN
+cervical thoracic adhesion,颈胸粘连,zh-CN
+dysbacteriosis,菌群失调,zh-CN
+caustic alkali burn,苛性碱烧伤,zh-CN
+mental cervical adhesion,颏颈粘连,zh-CN
+scar of oral area,口部瘢痕,zh-CN
+chemical burn of mouth and pharynx,口和咽化学性烧伤,zh-CN
+scar contracture of corner of mouth,口角瘢痕挛缩,zh-CN
+perioral scar contracture,口周瘢痕挛缩,zh-CN
+perioral chemical burn,口周化学性烧伤,zh-CN
+perioral burn,口周烧伤,zh-CN
+frostbite with tissue necrosis of hip and thigh,髋和大腿冻伤伴有组织坏死,zh-CN
+superficial frostbite of hip and thigh,髋和大腿浅表冻伤,zh-CN
+electric burn of hip and lower limb (except ankle and foot),髋和下肢电烧伤（除外踝和足）,zh-CN
+chemical burn of hip and lower limb (except ankle and foot),髋和下肢化学性烧伤（除外踝和足）,zh-CN
+burn of hip and lower limb (except ankle and foot),髋和下肢烧伤（除外踝和足）,zh-CN
+electric burn of fourth degree of hip and lower limb with necrosis of limb,髋和下肢IV度电烧伤合并肢体坏死,zh-CN
+chemical burn of fourth degree of hip and lower limb with necrosis of limb,髋和下肢IV度化学性烧伤合并肢体坏死,zh-CN
+osteomyelitis of rib,肋骨骨髓炎,zh-CN
+chemical burn involving larynx,累及喉和气管及肺的化学性烧伤,zh-CN
+trachea and lung,累及喉和气管及肺的化学性烧伤,zh-CN
+superficial frostbite involving multiple parts of body,累及身体多个部位的浅表冻伤,zh-CN
+bitumen burn,沥青烧伤,zh-CN
+mitten deformity,连指手套状并指,zh-CN
+temporary lid occlusion suture,临时性睑裂缝合,zh-CN
+phosphorus burn,磷烧伤,zh-CN
+chemical burn caused by sulfuric acid,硫酸化学伤,zh-CN
+fistula,瘘管,zh-CN
+chronic radiation photosensitive dermatitis,慢性辐射光敏性皮炎,zh-CN
+chronic radiation injury of skin,慢性皮肤放射损伤,zh-CN
+defect of eyebrow,眉缺损,zh-CN
+magnesium burn,镁烧伤,zh-CN
+chemical burn of internal genitourinary organ,泌尿生殖器官宫内化学性烧伤,zh-CN
+facial depressed scar,面部凹陷瘢痕,zh-CN
+scar of face,面部瘢痕,zh-CN
+electric burn of face,面部电烧伤,zh-CN
+facial frostbite,面部冻伤,zh-CN
+chemical burn of face,面部化学性烧伤,zh-CN
+burn of face,面部烧伤,zh-CN
+through and through cheek defect,面部颊洞穿缺损,zh-CN
+facial and cervical scar contracture and deformity,面颈部瘢痕挛缩畸形,zh-CN
+avulsion injury of face and neck,面颈部皮肤撕脱伤,zh-CN
+scar of male genitalia,男性生殖器瘢痕,zh-CN
+encephalemia,脑充血,zh-CN
+radiation disease with brain manifestation,脑型放射病,zh-CN
+chemical burn of internal organ,内部器官化学性烧伤,zh-CN
+burn of internal organ,内部器官烧伤,zh-CN
+endogenous infection,内源性感染,zh-CN
+epicanthus,内眦赘皮,zh-CN
+mucosal infection,黏膜感染,zh-CN
+zone of coagulation necrosis,凝固性坏死区,zh-CN
+pyoderma,脓皮病,zh-CN
+pus cell,脓细胞,zh-CN
+abscess,脓肿,zh-CN
+scar of female genitalia,女性生殖器官瘢痕,zh-CN
+skin flap transplantation infection,皮瓣移植感染,zh-CN
+skin bruise,皮肤擦伤,zh-CN
+local infection of skin and subcutaneous tissue,皮肤和皮下组织局部感染,zh-CN
+skin defect,皮肤缺损,zh-CN
+skin and soft tissue defect,皮肤软组织缺损,zh-CN
+skin burn,皮肤烧伤,zh-CN
+skin avulsion,皮肤撕脱伤,zh-CN
+skin injury,皮肤损伤,zh-CN
+skin graft rejection,皮肤移植排斥,zh-CN
+skin graft failure,皮肤移植失败,zh-CN
+staphylococcal scalded skin syndrome,葡萄球菌性烫伤样皮肤综合征,zh-CN
+webbed scar,蹼状瘢痕,zh-CN
+petrol burn,汽油烧伤,zh-CN
+necrotizing fasciitis of forearm,前臂坏死性筋膜炎,zh-CN
+ulcer of forearm,前臂溃疡,zh-CN
+skin and soft tissue defect of forearm complicated infection,前臂皮肤软组织缺损并感染,zh-CN
+superficial second degree burn,浅II度烧伤,zh-CN
+superficial burn,浅度烧伤,zh-CN
+bridged scar,桥状瘢痕,zh-CN
+invasive wound infection,侵入性创面感染,zh-CN
+mild burn,轻度烧伤,zh-CN
+mild inhalation injury,轻度吸入性损伤,zh-CN
+mild chemical inhalation injury,轻度吸入性损伤（化学性）,zh-CN
+hydrofluoric acid burn,氢氟酸烧伤,zh-CN
+hydrocyanic acid burn,氢氰酸烧伤,zh-CN
+sodium hydroxide burn,氢氧化钠烧伤,zh-CN
+flexion contracture,屈曲挛缩,zh-CN
+scar of trunk,躯干瘢痕,zh-CN
+skin avulsion injury of trunk,躯干部皮肤撕脱伤,zh-CN
+electric burn of trunk,躯干电烧伤,zh-CN
+trunk frostbite,躯干冻伤,zh-CN
+trunk frostbite with tissue necrosis,躯干冻伤伴组织坏死,zh-CN
+chemical burn of trunk,躯干化学性烧伤,zh-CN
+necrotizing fasciitis of trunk,躯干坏死性筋膜炎,zh-CN
+skin and soft tissue defect of trunk complicated infection,躯干皮肤软组织缺损并感染,zh-CN
+superficial trunk frostbite,躯干浅冻伤,zh-CN
+burn of trunk,躯干烧伤,zh-CN
+trunk sequela of burn,躯干烧伤,化学性烧伤和冻伤后遗症,zh-CN
+scar of multiple regions,全身多处瘢痕,zh-CN
+systemic phosphorus poisoning,全身性磷中毒,zh-CN
+osteomyelitis of radius,桡骨骨髓炎,zh-CN
+thermal burn,热烧伤,zh-CN
+hot crush injury,热压伤,zh-CN
+erythema solare,日晒红斑,zh-CN
+sunburn,日晒伤,zh-CN
+scar of breast,乳房瘢痕,zh-CN
+hypopigmentation,色素减退,zh-CN
+depigmentation,色素脱失,zh-CN
+necrotizing fasciitis of upper arm,上臂坏死性筋膜炎,zh-CN
+ulcer of upper arm,上臂溃疡,zh-CN
+skin and soft tissue defect and infection of upper arm,上臂皮肤软组织缺损并感染,zh-CN
+upper limb residual,上肢残端,zh-CN
+upper limb frostbite,上肢冻伤,zh-CN
+upper limb sequela of burn,上肢烧伤,化学性烧伤和冻伤后遗症,zh-CN
+burn,烧伤,zh-CN
+combined burn and blast injury,烧伤,爆震复合伤,zh-CN
+combined burn,烧伤,放射,爆震复合伤,zh-CN
+radiation and blast injury,烧伤,放射,爆震复合伤,zh-CN
+radiation burn injury,烧伤,放射性烧伤,zh-CN
+sequela of burn,烧伤,化学性烧伤和冻伤后遗症,zh-CN
+burned scar contracture,烧伤瘢痕挛缩,zh-CN
+burn wound infection,烧伤创面感染,zh-CN
+burn wound sepsis,烧伤创面脓毒症,zh-CN
+healing period of burn wound,烧伤创面修复期,zh-CN
+burn combined injury,烧伤复合伤,zh-CN
+scar after burn injury,烧伤后瘢痕,zh-CN
+postburn osteophytosis,烧伤后骨赘病,zh-CN
+postburn ankylosis,烧伤后关节僵硬,zh-CN
+postburn hypoimmune response of adaptive immunity,烧伤后获得性免疫功能低下,zh-CN
+postburn adhesion of tendon,烧伤后肌腱粘连,zh-CN
+postburn muscle atrophy,烧伤后肌肉萎缩,zh-CN
+postburn eyebrow defection,烧伤后眉毛缺损,zh-CN
+postburn immune dysfunction,烧伤后免疫功能紊乱,zh-CN
+postburn hyperimmune response of innate immunity,烧伤后天然免疫功能亢进,zh-CN
+postburn shock heart,烧伤后休克心,zh-CN
+postburn pancreatitis,烧伤后胰腺炎,zh-CN
+burn acute infection period,烧伤急性感染期,zh-CN
+burn rehabilitation period,烧伤康复期,zh-CN
+burn endotoxemia,烧伤内毒素血症,zh-CN
+burn edema,烧伤水肿,zh-CN
+burn humoral exudative period,烧伤体液渗出期,zh-CN
+burn exotoxemia,烧伤外毒素血症,zh-CN
+burn shock,烧伤休克,zh-CN
+burn shock stage,烧伤休克期,zh-CN
+deep second degree burn,深II度烧伤,zh-CN
+deep burn,深度烧伤,zh-CN
+mixed antagonist response syndrome,失代偿性炎症反应综合征,zh-CN
+MARS,失代偿性炎症反应综合征,zh-CN
+moist gangrene,湿性坏疽,zh-CN
+lime burn,石灰烧伤,zh-CN
+carbolic acid burn,石炭酸烧伤,zh-CN
+esophageal mucosa keratosis,食管黏膜角化,zh-CN
+retina burn,视网膜烧伤,zh-CN
+scar contracture of dorsum of hand,手背瘢痕挛缩,zh-CN
+hand burn injury,手部烧伤,zh-CN
+avulsion injury of hand,手部撕脱伤,zh-CN
+hand frostbite,手冻疮,zh-CN
+necrotizing fasciitis of hand,手坏死性筋膜炎,zh-CN
+avulsion of hand skin,手皮肤撕脱伤,zh-CN
+deformity after hand burn,手烧伤后畸形,zh-CN
+scar after operation,手术后瘢痕,zh-CN
+scar contracture of palm,手掌瘢痕挛缩,zh-CN
+gangrene of finger,手指坏疽,zh-CN
+scar hyperkeratosis,瘢痕角化过度,zh-CN
+soaking hand,水浸手,zh-CN
+soaking foot,水浸足,zh-CN
+cement burn,水泥烧伤,zh-CN
+absorption period of burn edema,水肿回吸收期,zh-CN
+edematous laryngeal burn,水肿型喉烧伤,zh-CN
+acid burn,酸烧伤,zh-CN
+cicatricial band,索状瘢痕,zh-CN
+osteomyelitis of clavicle,锁骨骨髓炎,zh-CN
+diabetic foot ulcer,糖尿病病足溃疡,zh-CN
+scald,烫伤,zh-CN
+extremely severe burn,特重烧伤,zh-CN
+painful scar,痛性瘢痕,zh-CN
+scar of head,头部瘢痕,zh-CN
+frostbite with tissue necrosis of head,头部冻伤伴组织坏死,zh-CN
+superficial head frostbite,头部浅表冻伤,zh-CN
+head and neck frostbite,头和颈部冻伤,zh-CN
+ulcer of head,头面颈部溃疡,zh-CN
+skin and soft tissue defect of head,头面颈部皮肤软组织缺损并感染,zh-CN
+face and neck complicated infection,头面颈部皮肤软组织缺损并感染,zh-CN
+electric burn of head,头面颈电烧伤,zh-CN
+chemical burn of head,头面颈化学性烧伤,zh-CN
+burn of head,头面颈烧伤,zh-CN
+scalp burn injury,头皮烧伤,zh-CN
+hip scar,臀部瘢痕,zh-CN
+gas explosion burn,瓦斯爆炸伤,zh-CN
+scar of external auditory canal,外耳道瘢痕,zh-CN
+scar contracture of wrist,腕部瘢痕挛缩,zh-CN
+ulcer of wrist,腕部溃疡,zh-CN
+skin and soft tissue defect of wrist complicated infection,腕部皮肤软组织缺损并感染,zh-CN
+fourth degree electric burn of wrist and hand with necrosis of hand or finger,腕和手IV度电烧伤合并手或手指坏死,zh-CN
+fourth degree chemical burn of wrist and hand with necrosis of hand or finger,腕和手IV度化学性烧伤合并手或手指坏死,zh-CN
+fourth degree burn of wrist and hand with necrosis of hand or finger,腕和手IV度烧伤合并手或手指坏死,zh-CN
+electric burn of wrist and hand,腕和手电烧伤,zh-CN
+frostbite with tissue necrosis of wrist and hand,腕和手冻伤伴组织坏死,zh-CN
+chemical burn of wrist and hand,腕和手化学性烧伤,zh-CN
+superficial frostbite of wrist and hand,腕和手浅表冻伤,zh-CN
+microwave burn,微波烧伤,zh-CN
+atrophic scar,萎缩性瘢痕,zh-CN
+gastric mucosal hyperaemia,胃黏膜充血,zh-CN
+gastric mucosal hemorrhage,胃黏膜出血,zh-CN
+gastric mucosal erosion,胃黏膜糜烂,zh-CN
+stable scar,稳定性瘢痕,zh-CN
+scar of knee,膝部瘢痕,zh-CN
+ulcer of knee,膝部溃疡,zh-CN
+skin and soft tissue defect of knee complicated infection,膝部皮肤软组织缺损并感染,zh-CN
+frostbite with tissue necrosis of knee and lower leg,膝和小腿冻伤伴组织坏死,zh-CN
+superficial frostbite of knee and lower leg,膝和小腿浅表冻伤,zh-CN
+lower limb scar,下肢瘢痕,zh-CN
+lower limb frostbite,下肢冻伤,zh-CN
+degloving injury of lower limb,下肢皮肤套脱伤,zh-CN
+lower limb sequela of burn,下肢烧伤、化学性烧伤和冻伤后遗症,zh-CN
+nitric acid burn,硝酸烧伤,zh-CN
+pediatric mild burn,小儿轻度烧伤,zh-CN
+pediatric sepsis post burn,小儿烧伤脓毒血症,zh-CN
+pediatric burn shock,小儿烧伤休克,zh-CN
+pediatric extraordinarily severe burn,小儿特重烧伤,zh-CN
+pediatric moderate burn,小儿中度烧伤,zh-CN
+pediatric severe burn,小儿重度烧伤,zh-CN
+microstomia,小口畸形,zh-CN
+scar of lower leg,小腿瘢痕,zh-CN
+lower leg frostbite with tissue necrosis,小腿冻伤伴组织坏死,zh-CN
+necrotizing fasciitis of lower leg,小腿坏死性筋膜炎,zh-CN
+lower leg ulcer,小腿溃疡,zh-CN
+skin and soft tissue defect of lower leg complicated infection,小腿皮肤软组织缺损并感染,zh-CN
+superficial lower leg frostbite,小腿浅表冻伤,zh-CN
+scarlatiniform staphylococcal infection,猩红热样葡萄球菌感染,zh-CN
+chest scar,胸部瘢痕,zh-CN
+thoracic keloid,胸部瘢痕疙瘩,zh-CN
+thoracic scar resection,胸部瘢痕切除术,zh-CN
+thoracic frostbite,胸部冻伤,zh-CN
+frostbite with tissue necrosis of thorax,胸部冻伤伴组织坏死,zh-CN
+infecting caused by thoracic silicone plate implant,胸部硅胶植入感染,zh-CN
+superficial frostbite of thorax,胸部浅表冻伤,zh-CN
+osteomyelitis of sternum,胸骨骨髓炎,zh-CN
+vascular electrical injury,血管电损伤,zh-CN
+pressure injury,压力性损伤,zh-CN
+delayed resuscitation,延迟复苏,zh-CN
+hydrochloric acid burn,盐酸烧伤,zh-CN
+scar contracture of face,颜面部瘢痕挛缩,zh-CN
+eye chemical burn with resulting,眼化学性烧伤伴有眼球破裂和破坏,zh-CN
+and destruction of eyeball,rupture,zh-CN
+scar of eyelid,眼睑瘢痕,zh-CN
+oxygen intoxication,氧中毒,zh-CN
+skin avulsion injury of dorsum and waist,腰背部皮肤撕脱伤,zh-CN
+drug induced fever,药物热,zh-CN
+axillary contracture,腋挛缩,zh-CN
+scar of axilla,腋窝瘢痕,zh-CN
+ulcer of axilla,腋窝溃疡,zh-CN
+skin and soft tissue defect of axilla,腋窝皮肤软组织缺损并感染,zh-CN
+skin avulsion injury of axilla,腋窝皮肤撕脱伤,zh-CN
+carbon monoxide poisoning,一氧化碳中毒,zh-CN
+skin flap transplantation necrosis,移植皮瓣坏死,zh-CN
+allo-skin grafted failure,异体植皮失败,zh-CN
+monsvenenis keloid,阴阜瘢痕疙瘩,zh-CN
+penis defect,阴茎缺损,zh-CN
+covert compensated shock,隐性代偿性休克,zh-CN
+zone of stasis,淤滞区,zh-CN
+rapid single-phase multiple organ,原发性多器官功能障碍综合征,zh-CN
+hyperplastic scar,增生性瘢痕,zh-CN
+hyperextension deformity of metacarpophalangeal joint,掌指关节过伸畸形,zh-CN
+claw hand deformity,爪形手,zh-CN
+hyperextension deformity of interphalangeal joint,指间伸畸形,zh-CN
+finger web space adhesion,指蹼粘连,zh-CN
+moderate burn,中度烧伤,zh-CN
+moderate inhalation injury,中度吸入性损伤,zh-CN
+severe inhalation injury,重度吸入性损伤,zh-CN
+severe chemical inhalation injury,重度吸入性损伤(化学性),zh-CN
+scar contracture of elbow,肘部瘢痕挛缩,zh-CN
+ulcer of elbow,肘部溃疡,zh-CN
+skin and soft tissue defect of elbow,肘部皮肤软组织缺损并感染,zh-CN
+pedunculated scar,赘状瘢痕,zh-CN
+autologous skin graft failure,自体植皮失败,zh-CN
+scar contracture of dorsum of foot,足背瘢痕挛缩,zh-CN
+foot scar,足部瘢痕,zh-CN
+ulcer of foot (malignant),足部溃疡(恶性),zh-CN
+ulcer of foot (benign),足部溃疡(良性),zh-CN
+skin ulcer of foot,足部皮肤溃疡,zh-CN
+skin and soft tissue defect of foot,足部皮肤软组织缺损并感染,zh-CN
+skin injury of foot,足部皮肤损伤,zh-CN
+burn of foot,足部烧伤,zh-CN
+scald burn of foot,足部烫伤,zh-CN
+foot frostbite,足冻疮,zh-CN
+skin defect of heel,足跟部皮肤缺损,zh-CN
+necrotizing fasciitis of foot,足坏死性筋膜炎,zh-CN
+ulcer of foot,足溃疡,zh-CN
+obstructive laryngeal burn,阻塞性喉烧伤,zh-CN
+scar tissue pain,瘢痕疼痛,zh-CN
+scar formation,瘢痕形成,zh-CN
+ultra-hyperpyrexia,超高热,zh-CN
+low grade fever,低热,zh-CN
+high grade fever,高热,zh-CN
+crust,痂皮,zh-CN
+necrobiosis,渐进性坏死,zh-CN
+eschar,焦痂,zh-CN
+leathery,皮革样外观,zh-CN
+eschar dissolution,溶痂,zh-CN
+granulation tissue,肉芽组织,zh-CN
+burning sensation of upper abdomen,上腹部烧灼感,zh-CN
+devitalized tissue,失活组织,zh-CN
+blister,水疱,zh-CN
+saltatory wound,跳跃式伤口,zh-CN
+eschar separation,脱痂,zh-CN
+inflammatory edema,炎性水肿,zh-CN
+liquefactive necrosis,液化性坏死,zh-CN
+peribronchial cuff sign,支气管袖口征,zh-CN
+fat necrosis,脂肪坏死,zh-CN
+intermediate-grade fever,中等度热,zh-CN
+Meek graft,Meek 植皮术,zh-CN
+W-plasty,W 成形术,zh-CN
+scar flap,瘢痕瓣术,zh-CN
+keloid resection,瘢痕疙瘩切除术,zh-CN
+scar resection and suture,瘢痕切除缝合术,zh-CN
+cicatractomy,瘢痕切除术,zh-CN
+repaired with sheet skin autograft,瘢痕切除松解自体大张皮片移植术,zh-CN
+repaired with mesh skin autograft,瘢痕切除松解自体网状皮片移植术,zh-CN
+repaired with stamp free skin autograft,瘢痕切除松解自体邮票状皮片移植术,zh-CN
+skin graft after scar resection,瘢痕切除植皮术,zh-CN
+scar resection of bald scalp,瘢痕秃发扩张皮瓣修复术,zh-CN
+repaired with expanded flap,瘢痕秃发扩张皮瓣修复术,zh-CN
+repaired with axial pattern flap by second dorsal interossei artery,瘢痕性拇指内收畸形第二掌骨背侧背侧动脉轴型皮瓣移植术,zh-CN
+repaired with island skin flap by dorsal interossei artery of forearm,瘢痕性拇指内收畸形前臂骨间背侧动脉岛状皮瓣移植术,zh-CN
+repaired with radial artery island flap of forearm,瘢痕性拇指内收畸形前臂桡动脉岛状皮瓣移植术,zh-CN
+repaired with dorsal digital flag flap of index finger,瘢痕性拇指内收畸形示指背旗状皮瓣移植术,zh-CN
+thin split thickness skin graft,薄中厚皮片移植,zh-CN
+split thickness skin autograft on reserved denatured dermis,保留变应原的自体皮片移植术,zh-CN
+eschar excision of back,背部切痂术,zh-CN
+eschar tangential excision of back,背部削痂术,zh-CN
+latissimus dorsi myocutaneous flap,背阔肌肌皮瓣术,zh-CN
+nasolabial fold skin flap,鼻唇沟皮瓣术,zh-CN
+soleus muscle flap,比目鱼肌肌瓣术,zh-CN
+closed drainage,闭式引流,zh-CN
+cultured epidermal cell membrane preparation,表皮细胞培养膜片制备,zh-CN
+epidermal cell suspension preparation,表皮细胞悬液制备,zh-CN
+denudation of eschar,剥痂术,zh-CN
+lateral thoracic free myocutaneous flap,侧胸壁游离肌皮瓣术,zh-CN
+lateral thoracic skin flap,侧胸皮瓣术,zh-CN
+inner lining skin flap,衬里皮瓣术,zh-CN
+ulnar artery branch flap,尺动脉穿支皮瓣术,zh-CN
+cross lip flap,唇交叉瓣术,zh-CN
+tie-over dressing,打包包扎[法],zh-CN
+great omentum graft,大网膜移植术,zh-CN
+pedicled skin flap,带蒂皮瓣术,zh-CN
+hair-bearing free skin graft,带毛发皮片移植术,zh-CN
+harvest scalp with hair follicle,带毛囊头皮取皮术,zh-CN
+island skin flap,岛状皮瓣术,zh-CN
+pollicization of thumb metacarpal,第一掌骨拇指化,zh-CN
+pinch free skin graft,点状皮片移植术,zh-CN
+skin harvesting with electric dermatome,电动取皮机取皮术,zh-CN
+forehead skin flap,额部皮瓣术,zh-CN
+gastrocnemius myocutaneous flap,腓长肌肌皮瓣术,zh-CN
+peroneus brevis myocutaneous flap,腓骨短肌肌皮瓣术,zh-CN
+pulmonary surfactant replacement,肺表面活性物质的替代治疗,zh-CN
+correction of syndactyly and syndactyly,分指植皮术,zh-CN
+correction of syndactyly,分指(趾)术,zh-CN
+sartorius myocutaneous flap,缝匠肌肌皮瓣术,zh-CN
+bolus tie-over dressing,缝线包压法,zh-CN
+irradiated porcine skin,辐照猪皮,zh-CN
+negative pressure wound therapy,负压创面治疗,zh-CN
+composite artificial skin,复合人工皮,zh-CN
+composite tissue graft,复合组织移植,zh-CN
+platelet-rich gel,富血小板凝胶,zh-CN
+laparotomy,腹壁切开减张术,zh-CN
+groin skin flap,腹股沟皮瓣术,zh-CN
+rectus abdominis myocutaneous flap,腹直肌肌皮瓣术,zh-CN
+repaired of stricture in anal region,肛门缩窄修复,zh-CN
+scar resection of perianal region,肛周瘢痕切除局部成形术,zh-CN
+repaired with local plastoplasty,肛周瘢痕切除局部成形术,zh-CN
+functional training,功能训练,zh-CN
+skin harvest with drum dermatome,鼓式取皮机取皮术,zh-CN
+arthroplasty,关节成形术,zh-CN
+articular capsulectomy,关节囊切除术,zh-CN
+tubular skin flap,管状皮瓣术,zh-CN
+skin harvest with humby knife,滚轴取皮刀取皮术,zh-CN
+scar resection of popliteal fossa,腘窝瘢痕松解中厚植皮术,zh-CN
+thick split-thickness skin graft,厚中厚皮片移植术,zh-CN
+first web space scar release,虎口瘢痕松解切除术,zh-CN
+first web space plasty,虎口成形术,zh-CN
+scar resection of ankle,踝部瘢痕切除中厚植皮术,zh-CN
+repaired with pedicled skin flap transfer,会阴瘢痕松解带蒂皮瓣转移术,zh-CN
+repaired with free skin graft,会阴瘢痕松解游离植皮术,zh-CN
+muscle flap,肌瓣术,zh-CN
+myotenolysis,肌腱粘连松解术,zh-CN
+myocutaneous flap,肌皮瓣术,zh-CN
+compression therapy,加压疗法,zh-CN
+scapular skin flap,肩胛区皮瓣术,zh-CN
+progressive resistance training,渐进抗阻训练,zh-CN
+overlap skin flap,交错皮瓣术,zh-CN
+escharectomy,焦痂切除术,zh-CN
+escharotomy,焦痂切开减张术,zh-CN
+fasciocutaneous flap,筋膜皮瓣术,zh-CN
+immersion bath,浸浴,zh-CN
+cervical scar resection,颈部瘢痕切除术,zh-CN
+repaired with axial pattern skin flap,颈部瘢痕切除轴型皮瓣转移修复术,zh-CN
+escharotomy of neck for tension reduce,颈部焦痂切开减张术,zh-CN
+Cervico-humeral flap,颈肱皮瓣术,zh-CN
+superficial cervical artery flap,颈浅动脉皮瓣术,zh-CN
+local extended excision,局部扩大切除术,zh-CN
+local skin flap,局部皮瓣术,zh-CN
+scalp deformity repaired with local flap,局部皮瓣头皮缺损修复术,zh-CN
+tensor fascia lata myocutaneous flap,阔筋膜张肌肌皮瓣术,zh-CN
+continuous suture,连续缝合[法],zh-CN
+adjacent skin flap,邻位皮瓣术,zh-CN
+cross finger flap,邻指皮瓣术,zh-CN
+temporary covering,临时覆盖法,zh-CN
+pitting scar resection of face,面部凹陷瘢痕切除皮下组织瓣转移充填皮瓣转移改良术,zh-CN
+facial scar resection and suture,面部瘢痕切除缝合术,zh-CN
+facial scar resection and local skin flap transplantation,面部瘢痕切除局部皮瓣转移术,zh-CN
+scar resection of face,面部瘢痕切除真皮下血管网皮片移植术,zh-CN
+repaired with subdermal vascular plexus free skin graft,面部瘢痕切除真皮下血管网皮片移植术,zh-CN
+facial scar resection and skin graft,面部瘢痕切除植皮术,zh-CN
+repair of perforating wound of face,面部洞穿性缺损修复术,zh-CN
+eschar excision of face and neck,面部切除痂术,zh-CN
+eschar tangential excision of face and neck,面部削痂术,zh-CN
+eschar grinding,磨痂术,zh-CN
+transplantation of free skin flap with big toe nail,跗甲游离皮瓣移植术,zh-CN
+inlay skin graft,内嵌植皮术,zh-CN
+conditioning of skin flap/tubular flap,皮瓣(管)训练[法],zh-CN
+thinning of skin flap,皮瓣去脂术,zh-CN
+planning of skin flap in reverse,皮瓣试样法,zh-CN
+skin flap delay,皮瓣延迟术,zh-CN
+skin flap graft,皮瓣移植术,zh-CN
+skin graft,皮肤移植术,zh-CN
+skin pulp graft,皮浆植皮术,zh-CN
+intradermal suture,皮内缝合[法],zh-CN
+neurocutaneous vascular flap,皮神经营养血管皮瓣术,zh-CN
+subcutis pedicle skin flap,皮下组织蒂皮瓣术,zh-CN
+skin harvest with air-driven dermatome,气动取皮机取皮术,zh-CN
+forearm reverse interosseous posterior artery flap,前臂骨间背侧动脉皮瓣术,zh-CN
+forearm skin flap,前臂皮瓣术,zh-CN
+forearm free skin flap,前臂游离皮瓣术,zh-CN
+excision of eschar and homograft,切痂异体皮移植术,zh-CN
+excision of eschar and skin graft,切痂植皮术,zh-CN
+repaired with local anaplasty,躯干瘢痕切除局部整形术,zh-CN
+scar lysis and resection of neck,躯干带蒂扩张皮瓣修复颈部瘢痕术,zh-CN
+repaired with pedicled and expanded skin flap of trunk,躯干带蒂扩张皮瓣修复颈部瘢痕术,zh-CN
+pitting scar resection of trunk and extremities,躯干四肢凹陷瘢痕切除皮下组织瓣充填皮瓣转移术,zh-CN
+repaired with flap transplantation,躯干四肢凹陷瘢痕切除皮下组织瓣充填皮瓣转移术,zh-CN
+skin harvest with dermatape,取皮胶膜取皮术,zh-CN
+total nose reconstruction,全鼻再造术,zh-CN
+diorthosis of fist hand deformity,拳状手畸形矫正术,zh-CN
+artificial dermis graft,人工真皮移植术,zh-CN
+cognitive therapy,认知疗法,zh-CN
+mattress suture,褥式缝合[法],zh-CN
+adjust operation of soft tissue expander,软组织扩张器调整术,zh-CN
+extraction of soft tissue expander,软组织扩张器取出术,zh-CN
+catheterization of soft tissue expander,软组织扩张器置入术,zh-CN
+soft tissue expansion,软组织扩张术,zh-CN
+triangle advance skin flap,三角推进皮瓣术,zh-CN
+gauze additive,纱布添加物,zh-CN
+medial upper arm skin flap,上臂内侧皮瓣,zh-CN
+upper arm skin flap,上臂皮瓣术,zh-CN
+repaired of upper lip defect,上唇缺损修复术,zh-CN
+scar resection of upper limb,上肢瘢痕切除局部改形术,zh-CN
+eschar excision of upper limb,上肢肌疝术,zh-CN
+eschar tangential excision of upper limb,上肢削痂术,zh-CN
+burn dressing change,烧伤换药,zh-CN
+debridement of large joint after deep burn,深度烧伤大关节扩创术,zh-CN
+debridement of small joint after deep burn,深度烧伤小关节扩创术,zh-CN
+neurovascular island skin flap,神经血管束岛状皮瓣术,zh-CN
+index finger dorsal skin flap,示指背侧皮瓣术,zh-CN
+reconstruction of thumb by index finger transfer,示指移植拇指再造术,zh-CN
+scar lysis and resection of dorsal/palmar hand,手背 / 掌瘢痕切除松解植皮术,zh-CN
+scar resection of dorsal hand,手背瘢痕切除植皮术,zh-CN
+lysis of hand scar,手部瘢痕松解术,zh-CN
+scar resection of hand,手部皮肤瘢痕切除术,zh-CN
+cicatrectomy of hand,手部皮肤瘢痕切除术,zh-CN
+scar lysis of hand,手部皮肤瘢痕松解成形术,zh-CN
+repaired with dermoplasty,手部皮肤瘢痕松解成形术,zh-CN
+eschar excision of hand,手部切痂术,zh-CN
+eschar tangential excision of hand,手部削痂术,zh-CN
+surgical debridement,手术清创,zh-CN
+scar resection of palm,手掌瘢痕切除植皮术,zh-CN
+partial scar resection of palm,手掌部分瘢痕切除植皮术,zh-CN
+scar lysis and resection of finger,手指瘢痕切除松解植皮术,zh-CN
+eschar excision of finger (fingers),手指(多指)切痂术,zh-CN
+eschar tangential excision of finger (fingers),手指(多指)削痂术,zh-CN
+bilobate skin flap,双叶皮瓣术,zh-CN
+hydrotherapy,水疗法,zh-CN
+random pattern skin flap,随意型皮瓣术,zh-CN
+allogenic skin,同种异体皮肤,zh-CN
+allograft (homograft),同种异体移植,zh-CN
+dialysis,透析,zh-CN
+free hand excision of skin graft,徒手取皮术,zh-CN
+advanced helical flap,推进耳轮瓣术,zh-CN
+advanced skin flap,推进皮瓣术,zh-CN
+gluteus maximus myocutaneous flap,臀大肌肌皮瓣术,zh-CN
+acellular dermal matrix,脱细胞真皮基质,zh-CN
+onlay skin graft,外嵌植皮术,zh-CN
+scar resection of wrist,腕部瘢痕切除游离植皮术,zh-CN
+mesh free skin graft,网状皮片移植术,zh-CN
+mesh skin preparation,网状皮制备,zh-CN
+micro skin graft,微粒皮移植术,zh-CN
+five-flap plasty,五瓣成形术,zh-CN
+scar resection of knee,膝部瘢痕切除交腿皮瓣修复术,zh-CN
+repaired of lower lip ectropion,下唇外翻修复术,zh-CN
+eschar excision of lower limb,下肢切痂术,zh-CN
+eschar tangential excision of lower limb,下肢削痂术,zh-CN
+scar resection of leg,小腿瘢痕切除交腿皮瓣修复术,zh-CN
+trapezius myocutaneous flap,斜方肌肌皮瓣术,zh-CN
+eschar excision of chest,胸部切痂术,zh-CN
+eschar tangential excision of chest,胸部削痂术,zh-CN
+pectoralis major myocutaneous flap,胸大肌肌皮瓣术,zh-CN
+deltopectoral skin flap,胸三角皮瓣术,zh-CN
+sternocleidomastoid myocutaneous flap,胸锁乳突肌肌皮瓣术,zh-CN
+rotation skin flap,旋转皮瓣术,zh-CN
+slide-swing flap,旋转推进皮瓣,zh-CN
+tangential excision of eschar,削痂术,zh-CN
+reconstruction of eye socket,眼窝再造术,zh-CN
+amniotic membrane,羊膜,zh-CN
+dlorothosis of hyperextension of toe,仰趾畸形矫正术,zh-CN
+medicated bath,药物浴,zh-CN
+liquid nitrogen preserved skin,液氮冻存皮肤,zh-CN
+repaired with local flap transplantation,腋窝瘢痕松解局部皮瓣移植术,zh-CN
+transposition skin flap,移位皮瓣术,zh-CN
+xenoskin graft,异种皮移植,zh-CN
+xenograft,异种移植,zh-CN
+reconstruction of scrotum,阴囊再造术,zh-CN
+music therapy,音乐疗法,zh-CN
+saphenous neurovascular axial pattern skin flap,隐神经血管蒂轴型皮瓣术,zh-CN
+stamp free skin graft,邮票状皮片移植术,zh-CN
+auricular compound tissue free graft,游离耳廓复合组织移植术,zh-CN
+free myocutaneous flap,游离肌皮瓣术,zh-CN
+reconstruction of eyelashes with free eye-brow graft,游离眉毛移植再造睫毛术,zh-CN
+free skin flap,游离皮瓣术,zh-CN
+free nerve graft,游离神经移植术,zh-CN
+free vascular graft,游离血管移植术,zh-CN
+distant skin flap,远位皮瓣术,zh-CN
+exercise therapy,运动疗法,zh-CN
+dorsal metacarpal arterial skin flap,掌背动脉皮瓣术,zh-CN
+anaplasty of scar contracture of palmar hand,掌侧手部瘢痕挛缩整形术,zh-CN
+dlorothosis of claw hand deformity,爪形手畸形矫正术,zh-CN
+subdermal vascular plexus free skin graft,真皮下血管网皮片移植术,zh-CN
+dermis-fat flap,真皮脂肪瓣术,zh-CN
+fat graft,脂肪移植术,zh-CN
+direct skin flap,直接皮瓣术,zh-CN
+metatarsal skin flap,跖内侧皮瓣术,zh-CN
+scar resection of finger/toe,指 / 趾瘢痕切除植皮术,zh-CN
+division of cicatricial web,指 / 趾蹼瘢痕分指(趾)术,zh-CN
+lysis of finger web/toe web adhesion,指 / 趾蹼瘢痕松解植皮术,zh-CN
+scar resection of finger web,指蹼瘢痕切除局部皮瓣整形术,zh-CN
+web space release,指蹼加深术,zh-CN
+repaired with pedicled skin flap,指蹼粘连皮瓣带蒂皮瓣转移术,zh-CN
+lysis of finger web adhe-sion,指蹼粘连松解游离皮瓣转移血管吻合术,zh-CN
+repaired with free flap and anastomosis of blood vessel,指蹼粘连松解游离皮瓣转移血管吻合术,zh-CN
+axial pattern skin flap,轴型皮瓣术,zh-CN
+scar resection of elbow,肘部瘢痕切除植皮术,zh-CN
+pig skin graft,猪皮移植术,zh-CN
+auto-epidermis and variant dermis graft,自体表皮与异体真皮混合植皮术,zh-CN
+cultured epidermal autograft,自体培养表皮细胞移植,zh-CN
+autos and variant skin graft,自体混合植皮术,zh-CN
+scar resection of dorsum of foot,足背皮瓣切除中厚植皮术,zh-CN
+dorsal pedis skin flap,足背皮瓣术,zh-CN
+eschar excision of foot,足部切痂术,zh-CN
+eschar tangential excision of foot,足部削痂术,zh-CN
+plantar medial skin flap,足底内侧皮瓣术,zh-CN
+scar resection of foot and ankle,足踝部瘢痕切除交腿皮瓣修复术,zh-CN
+repaired with cross leg flap,足踝部瘢痕切除交腿皮瓣修复术,zh-CN
+eschar excision of phalanges of foot,足趾切痂术,zh-CN
+eschar tangential excision of phalanges of foot,足趾削痂术,zh-CN
+occupational therapy,作业疗法,zh-CN
+pluck out hair test,拔毛试验,zh-CN
+microcirculation assay of wound surface,创面微循环检测,zh-CN
+temperature test of wound surface,创面温度测定,zh-CN
+infrared photography,红外摄影,zh-CN
+basal metabolic rate,基础代谢率,zh-CN
+indirect calorimetry,间接测热法,zh-CN
+chlortetracycline fluorescence assay,金霉素荧光法,zh-CN
+percutaneous oxygen monitoring,经皮到氧检测,zh-CN
+colony forming unit (cfu) per gram tissue,每克组织菌量,zh-CN
+quantitative determination of bacterial under eschar tissue,烧伤痂下组织细菌定量检测,zh-CN
+rehabilitation evaluation of burn,烧伤康复评定,zh-CN
+quantitative determination of bacterial of burned tissue,烧伤组织细菌定量检测,zh-CN
+manual muscle test,徒手肌力评定,zh-CN
+consecutive pulmonary scintigraphy,氙 133(¹³³Xe)连续闪烁摄影肺扫描 ¹³³Xe,zh-CN
+bromophenol blue staining,溴酚蓝染色,zh-CN
+direct calorimetry,直接测热法,zh-CN

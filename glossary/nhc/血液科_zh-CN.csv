@@ -1,0 +1,547 @@
+source,target,tgt_lng
+ALK-positive large B cell lymphoma,ALK阳性大B细胞淋巴瘤,zh-CN
+ALK positive,ALK阳性间变大细胞淋巴瘤,zh-CN
+ALK negative,ALK阴性间变大细胞淋巴瘤,zh-CN
+Bing-Neel syndrome,Bing-Neel综合征,zh-CN
+BCR-ABL1-like,B淋巴母细胞白血病/淋巴瘤,BCR-ABL1样,zh-CN
+B-lymphoblastic leukemia/lymphoma with iAMP21,B淋巴母细胞白血病/淋巴瘤伴iAMP21,zh-CN
+B-lymphoblastic leukemia/lymphoma with t(1,B淋巴母细胞白血病/淋巴瘤伴t(1;19)(q23;p13.3);E2A-PBX1(TCF3-PBX1),zh-CN
+E2A-PBX1(TCF3-PBX1),B淋巴母细胞白血病/淋巴瘤伴t(1;19)(q23;p13.3);E2A-PBX1(TCF3-PBX1),zh-CN
+B-lymphoblastic leukemia/lymphoma with t(12,B淋巴母细胞白血病/淋巴瘤伴t(12;21)(p13;q22);TEL-AML1(ETV6-RUNX1),zh-CN
+TEL-AML1(ETV6-RUNX1),B淋巴母细胞白血病/淋巴瘤伴t(12;21)(p13;q22);TEL-AML1(ETV6-RUNX1),zh-CN
+B-lymphoblastic leukemia/lymphoma with t(5,B淋巴母细胞白血病/淋巴瘤伴t(5;14)(q31;q32);IL3-IGH,zh-CN
+IL3-IGH,B淋巴母细胞白血病/淋巴瘤伴t(5;14)(q31;q32);IL3-IGH,zh-CN
+B-lymphoblastic leukemia/lymphoma with t(9,B淋巴母细胞白血病/淋巴瘤伴t(9;22)(q34;q11.2);BCR-ABL1,zh-CN
+B-lymphoblastic leukemia/lymphoma with t(v,B淋巴母细胞白血病/淋巴瘤伴t(v;11q23);KMT2A重排,zh-CN
+B-lymphoblastic leukemia/lymphoma with hyperdiploidy,B淋巴母细胞白血病/淋巴瘤伴超二倍体,zh-CN
+B-lymphoblastic leukemia/lymphoma with recurrent genetic abnormality,B淋巴母细胞白血病/淋巴瘤伴重现遗传学异常,zh-CN
+B-lymphoblastic leukemia/lymphoma with hypodiploidy,B淋巴母细胞白血病/淋巴瘤伴亚二倍体,zh-CN
+B cell lymphoma,B细胞淋巴瘤,特征介于DLBCL和伯基特淋巴瘤之间,不能分类,zh-CN
+with features intermediate between DLBCL and Burkitt lymphoma,B细胞淋巴瘤,特征介于DLBCL和伯基特淋巴瘤之间,不能分类,zh-CN
+Diamond-Blackfan syndrome,Diamond-Blackfan综合征,zh-CN
+EBV-positive mucocutaneous ulcer,EBV阳性黏膜皮肤溃疡,zh-CN
+EBV-positive diffuse large B cell lymphoma,EB病毒阳性弥漫大B细胞淋巴瘤,非特指型,zh-CN
+ECD,Erdheim-Chester病,zh-CN
+HHV8-associated lymphoproliferative disorder,HHV8相关淋巴增殖性疾病,zh-CN
+HHV8-positive diffuse large B cell lymphoma(DLBCL),HHV8阳性弥漫大B细胞淋巴瘤,非特指型,zh-CN
+HHV8-positive germinotropic lymphoproliferative disorder,HHV8阳性生发中心淋巴增殖性疾病,zh-CN
+lymphoma associated with HIV infection,HIV感染相关淋巴瘤,zh-CN
+NK-lymphoblastic leukemia/lymphoma,NK淋巴母细胞白血病/淋巴瘤,zh-CN
+Ph-positive acute lymphoblastic leukemia,Ph阳性急性淋巴细胞白血病,zh-CN
+POEMS syndrome,POEMS综合征,zh-CN
+Rhnull disease,Rhnull病,zh-CN
+Rh deficiency syndrome,Rh缺乏综合征,zh-CN
+Richter syndrome,Richter综合征,zh-CN
+Sézary syndrome,Sézary综合征,zh-CN
+TAFRO syndrome,TAFRO综合征,zh-CN
+TEMPI syndrome,TEMPI综合征,zh-CN
+chronic active EB infection of T and NK cell type,T和NK细胞型慢性活动性EBV感染,系统型,zh-CN
+systemic form,T和NK细胞型慢性活动性EBV感染,系统型,zh-CN
+T-lymphoblastic leukemia/lymphoma,T淋巴母细胞白血病/淋巴瘤,zh-CN
+T cell/histiocyte-rich large B cell lymphoma,T细胞/组织细胞富集型大B细胞淋巴瘤,zh-CN
+T cell large granular lymphocytic leukemia,T细胞大颗粒淋巴细胞白血病,zh-CN
+X-linked lymphoproliferative syndrome,X连锁淋巴细胞增殖综合征,zh-CN
+X-linked agammaglobulinemia,X连锁无丙种球蛋白血症,zh-CN
+aleukemic leukemia,白细胞不增多性白血病,zh-CN
+aleukemia,白细胞缺乏症,zh-CN
+leukostasis,白细胞淤滞症,zh-CN
+leukocytosis,白细胞增多,zh-CN
+leukemic non-nodal mantle cell lymphoma,白血病性非结节套细胞淋巴瘤,zh-CN
+leukemic reticuloendotheliosis,白血病性网状内皮组织增殖,zh-CN
+nodal peripheral T cell lymphoma with T follicular helper phenotype,伴TFH表型的结节性外周T细胞淋巴瘤,zh-CN
+transient abnormal myelopoiesis associated with Down syndrome,伴唐氏综合征的一过性髓系增生异常,zh-CN
+systemic mastocytosis with an associated haematological neoplasm,伴相关血液系统肿瘤的系统性肥大细胞增多症,zh-CN
+virus-associated hemophagocytic syndrome (HPS),病毒相关噬血细胞综合征,zh-CN
+disseminated juvenile xanthogranuloma,播散性幼年黄色肉芽肿,zh-CN
+Burkitt lymphoma,伯基特淋巴瘤,zh-CN
+Burkitt-like lymphoma with 11q aberration,伯基特样淋巴瘤伴11q异常,zh-CN
+atypical chronic myelogenous leukemia,不典型慢性髓系白血病,BCR-ABL1阴性,zh-CN
+BCR-ABL1-negative,不典型慢性髓系白血病,BCR-ABL1阴性,zh-CN
+non-secretory myeloma,不分泌型骨髓瘤,zh-CN
+indeterminate dendritic cell tumour,不确定的树突细胞肿瘤,zh-CN
+incomplete hematologic response,不完全血液学反应,zh-CN
+partial remission,部分缓解,zh-CN
+partial cytogenetic response,部分细胞遗传学反应,zh-CN
+favism,蚕豆病,zh-CN
+enteropathy-associated T cell lymphoma,肠道相关T细胞淋巴瘤,zh-CN
+adult T cell leukemia,成人T淋巴细胞白血病,zh-CN
+mature B cell neoplasm,成熟B细胞肿瘤,zh-CN
+mature T and NK cell neoplasm,成熟T和NK细胞肿瘤,zh-CN
+continued complete remission,持续性完全缓解,zh-CN
+persistent primary immune thrombocytopenia,持续性原发性免疫性血小板减少症,zh-CN
+pure red cell aplastic anemia,纯红细胞再生障碍性贫血,zh-CN
+PRCA,纯红细胞再生障碍性贫血,zh-CN
+large B cell lymphoma with IRF4 rearrangement,大B细胞淋巴瘤伴IRF4重排,zh-CN
+large granular lymphocytic leukemia,大颗粒淋巴细胞白血病,zh-CN
+macrocytic anemia,大细胞性贫血,zh-CN
+monoclonal B cell lymphocytosis,单克隆B淋巴细胞增多症,zh-CN
+monoclonal immunoglobulin deposition disease,单克隆免疫球蛋白沉积病,zh-CN
+monomorphic B cell post transplant lymphoproliferative disorder(PTLD),单克隆性B细胞淋巴增殖性疾病,zh-CN
+monomorphic T/NK cell post transplant lymphoproliferative disorder(PTLD),单克隆性T/NK细胞移植后淋巴增殖性疾病,zh-CN
+monomorphic epitheliotropic intestinal T cell lymphoma,单克隆性嗜上皮性肠道T细胞淋巴瘤,zh-CN
+monomorphic post-transplant lymphoproliferative disorder(B and T/NK cell type),单克隆性移植后淋巴增殖性疾病(B和T/NK细胞型),zh-CN
+unicentric Castleman disease,单中心卡斯尔曼病,zh-CN
+hypoimmunoglobulinemia,低免疫球蛋白血症,zh-CN
+hypoprothrombinemia,低凝血酶原血症,zh-CN
+hypofibrinogenemia,低纤维蛋白原血症,zh-CN
+hypocellular leukemia,低增生性白血病,zh-CN
+hypoplastic anemia,低增生性贫血,zh-CN
+transient abnormal myelopoiesis,短暂髓系造血异常,zh-CN
+pleomorphic mantle cell lymphoma,多形性套细胞淋巴瘤,zh-CN
+polymorphic post-transplant lymphoproliferative disorder,多形性移植后淋巴增殖性疾病,zh-CN
+multicentric Castleman disease,多中心卡斯尔曼病,zh-CN
+indolent lymphoma,惰性淋巴瘤,zh-CN
+indolent systemic mastocytosis,惰性系统性肥大细胞增多症,zh-CN
+malignant histiocytosis,恶性组织细胞增多症,zh-CN
+EBV-positive T cell and NK cell lymphoproliferative disease of childhood,儿童EBV阳性T细胞和NK细胞淋巴增殖性疾病,zh-CN
+childhood myelodysplastic syndrome,儿童骨髓增生异常综合征,zh-CN
+paediatric nodal marginal zone lymphoma,儿童淋巴结边缘区淋巴瘤,zh-CN
+refractory cytopenia of childhood,儿童慢性中性粒细胞减少,zh-CN
+systemic EBV-positive T cell lymphoma of childhood,儿童系统性EBV阳性T细胞淋巴瘤,zh-CN
+pediatric follicular lymphoma,儿童型滤泡淋巴瘤,zh-CN
+reactive plasmacytosis,反应性浆细胞增多症,zh-CN
+reactive histiocytosis,反应性组织细胞增多症,zh-CN
+Fanconi anemia,范科尼贫血,zh-CN
+non-destructive post-transplant lymphoproliferative disorder,非破坏性移植后淋巴增殖性疾病,zh-CN
+non-myeloablative allogeneic blood stem cell transplantation,非清髓异基因造血干细胞移植,zh-CN
+non-myeloablative blood stem cell transplantation,非清髓造血干细胞移植,zh-CN
+nonsevere aplastic anemia,非重型再生障碍性贫血,zh-CN
+mast cell leukemia,肥大细胞白血病,zh-CN
+mast cell sarcoma,肥大细胞肉瘤,zh-CN
+mastocytosis,肥大细胞增多症,zh-CN
+relapse,复发,zh-CN
+lymphocyte-rich classic Hodgkin lymphoma,富含有淋巴细胞经典霍奇金淋巴瘤,zh-CN
+hepatosplenic T cell lymphoma,肝脾T细胞淋巴瘤,zh-CN
+hepatitis associated aplastic anemia,肝炎相关再生障碍性贫血,zh-CN
+infection-associated hemophagocytic syndrome,感染相关噬血细胞综合征,zh-CN
+hyperleukocytic leukemia,高白细胞白血病,zh-CN
+hypergammaglobulinaemia,高丙种球蛋白血症,zh-CN
+hyperbilirubinemia,高胆红素血症,zh-CN
+highly aggressive lymphoma,高度侵袭性淋巴瘤,zh-CN
+high-grade B cell lymphoma with MYC and BCL2 and/or BCL6 rearrangement,高级别B细胞淋巴瘤伴MYC、BCL2和/或BCL6重排,zh-CN
+high phosphatidylcholine hemolytic anemia,高磷脂酰胆碱溶血性贫血,zh-CN
+testicular follicular lymphoma,睾丸滤泡淋巴瘤,zh-CN
+infarction,梗死,zh-CN
+solitary plasmacytoma,孤立性浆细胞瘤,zh-CN
+glutathione reductase deficiency,谷胱甘肽还原酶缺陷症,zh-CN
+glutathione synthetase deficiency,谷胱甘肽合成酶缺陷症,zh-CN
+myelophthisic anemia,骨髓病性贫血,zh-CN
+myelodysplasia,骨髓发育不良,zh-CN
+bone marrow mastocytosis,骨髓肥大细胞增多症,zh-CN
+myelofibrosis,骨髓纤维化,zh-CN
+bone marrow transplant donor,骨髓移植供者,zh-CN
+bone marrow suppression,骨髓抑制,zh-CN
+unclassified,骨髓增生异常综合征，未分类的,zh-CN
+myelodysplastic syndrome with single lineage dysplasia,骨髓增生异常综合征伴单系发育异常,zh-CN
+myelodysplastic syndrome with multilineage dysplasia,骨髓增生异常综合征伴多系发育异常,zh-CN
+myelodysplastic syndrome with isolated 5q deletion,骨髓增生异常综合征伴孤立性5q缺失,zh-CN
+myelodysplastic syndrome with ring sideroblasts,骨髓增生异常综合征伴环形铁粒幼细胞,zh-CN
+myelodysplastic syndrome with excess blasts,骨髓增生异常综合征伴原始细胞增多,zh-CN
+fructose diphosphate aldolase deficiency,果糖二磷酸醛缩酶缺乏症,zh-CN
+allergic purpura,过敏性紫癜,zh-CN
+hemosiderosis,含铁血黄素沉着症,zh-CN
+hemosiderinuria,含铁血黄素尿,zh-CN
+Hand-Schuller-Christian disease,汉-许-克病,zh-CN
+kernicterus,核黄疸,zh-CN
+ineffective erythropoiesis,红细胞无效性生成,zh-CN
+erythrocytosis,红细胞增多症,zh-CN
+chemotherapy-induced bone marrow suppression,化疗导致骨髓抑制,zh-CN
+post-chemotherapy leukopenia,化疗后白细胞减少症,zh-CN
+chemotherapy-related thrombocytopenia,化疗相关血小板减少症,zh-CN
+remission,缓解,zh-CN
+gray zone lymphoma,灰区淋巴瘤,zh-CN
+gray platelet syndrome,灰色血小板综合征,zh-CN
+mixed lymphocyte culture,混合淋巴细胞培养,zh-CN
+mixed cellularity classic Hodgkin lymphoma,混合细胞型经典霍奇金淋巴瘤,zh-CN
+mixed porphyria,混合型卟啉病,zh-CN
+activated protein C resistance,活化蛋白C抵抗,zh-CN
+acquired immunodeficiency syndrome,获得性免疫缺陷综合征,zh-CN
+acquired coagulation inhibitor,获得性凝血抑制物,zh-CN
+acquired hemophilia,获得性血友病,zh-CN
+acquired thrombophilia,获得性易栓症,zh-CN
+very severe aplastic anemia,极重型再生障碍性贫血,zh-CN
+blast crisis,急变期,zh-CN
+acute leukemia,急性白血病,zh-CN
+acute monocytic leukemia,急性单核细胞白血病,zh-CN
+acute non-lymphocytic leukemia,急性非淋巴细胞白血病,zh-CN
+acute erythroleukemia,急性红白血病,zh-CN
+B/myeloid,急性混合表型白血病,B细胞/髓系,非特指型,zh-CN
+T/myeloid,急性混合表型白血病,T细胞/髓系,非特指型,zh-CN
+rare type,急性混合表型白血病,非特指,罕见类型,zh-CN
+mixed-phenotype acute leukemia with t(9,急性混合细胞白血病伴t(9;22)(q34;q11.2);BCR-ABL1,zh-CN
+mixed-phenotype acute leukemia with t(v,急性混合细胞白血病伴t(v;11q23);KMT2A重排,zh-CN
+KMT2A-rearranged,急性混合细胞白血病伴t(v;11q23);KMT2A重排,zh-CN
+acute megakaryoblastic leukemia,急性巨核细胞白血病,zh-CN
+acute myelomonocytic leukemia,急性粒-单核细胞白血病,zh-CN
+acute lymphoblastic leukemia,急性淋巴细胞白血病,zh-CN
+acute lymphoblastic leukemia L1,急性淋巴细胞白血病L1型,zh-CN
+acute lymphoblastic leukemia L2,急性淋巴细胞白血病L2型,zh-CN
+acute lymphoblastic leukemia L3,急性淋巴细胞白血病L3型,zh-CN
+acute lymphoblastic leukemia with myeloid antigen expression,急性淋巴细胞白血病伴髓系抗原表达,zh-CN
+acute pannyelosis with myelofibrosis,急性全髓增生症伴骨髓纤维化,zh-CN
+acute basophilic leukemia,急性嗜碱性粒细胞白血病,zh-CN
+acute eosinophilic leukemia,急性嗜酸性粒细胞白血病,zh-CN
+acute biphenotypic leukemia,急性双表型白血病,zh-CN
+acute myeloid leukemia with BCR-ABL1,急性髓系白血病伴BCR-ABL1,zh-CN
+acute myeloid leukemia with biallelic mutation of CEBPA,急性髓系白血病伴CEBPA双等位基因突变,zh-CN
+acute myeloid leukemia with inv(16)(p13.1,急性髓系白血病伴inv(16)(p13.1;q22)或t(16;16)(p13.1;q22);CBFB-MYH11,zh-CN
+q22) or t(16,急性髓系白血病伴inv(16)(p13.1;q22)或t(16;16)(p13.1;q22);CBFB-MYH11,zh-CN
+CBFB-MYH11,急性髓系白血病伴inv(16)(p13.1;q22)或t(16;16)(p13.1;q22);CBFB-MYH11,zh-CN
+acute myeloid leukemia with inv(3)(q21,急性髓系白血病伴inv(3)(q21;q26.2)或t(3;3)(q21;q26.2);RPN1-EV11,zh-CN
+q26.2) or t(3,急性髓系白血病伴inv(3)(q21;q26.2)或t(3;3)(q21;q26.2);RPN1-EV11,zh-CN
+RPN1-EV11,急性髓系白血病伴inv(3)(q21;q26.2)或t(3;3)(q21;q26.2);RPN1-EV11,zh-CN
+acute myeloid leukemia with NPM1 mutation,急性髓系白血病伴NPM1突变,zh-CN
+acute myeloid leukemia with RUNX1 mutation,急性髓系白血病伴RUNX1突变,zh-CN
+acute myeloid leukemia with t(1,急性髓系白血病伴t(1;22)(p13;q13);RBM15-MKL1,zh-CN
+RBM15-MKL1,急性髓系白血病伴t(1;22)(p13;q13);RBM15-MKL1,zh-CN
+acute myeloid leukemia with t(6,急性髓系白血病伴t(6;9)(p23;q34);DEK-NUP214,zh-CN
+DEK-NUP214,急性髓系白血病伴t(6;9)(p23;q34);DEK-NUP214,zh-CN
+acute myeloid leukemia with t(8,急性髓系白血病伴t(8;21)(q22;q22);RUNX1-RUNX1T1,zh-CN
+RUNX1-RUNX1T1,急性髓系白血病伴t(8;21)(q22;q22);RUNX1-RUNX1T1,zh-CN
+acute myeloid leukemia with t(9,急性髓系白血病伴t(9;11)(p22;q23);MLLT3-MLL,zh-CN
+MLLT3-MLL,急性髓系白血病伴t(9;11)(p22;q23);MLLT3-MLL,zh-CN
+acute myeloid leukemia with recurrent genetic abnormality,急性髓系白血病伴重现遗传学异常,zh-CN
+acute myeloid leukemia with multi-lineage dysplasia,急性髓系白血病伴多系病态造血,zh-CN
+acute myeloid leukemia with myelodysplasia-related change,急性髓系白血病伴骨髓增生异常相关改变,zh-CN
+acute myeloid leukemia with partial differentiation,急性髓系白血病部分分化型,zh-CN
+acute myeloid leukemia with minimal differentiation,急性髓系白血病微分化型,zh-CN
+acute myeloid leukemia without differentiation,急性髓系白血病未分化型,zh-CN
+acute undifferentiated leukemia,急性未分化白血病,zh-CN
+acute leukemia of ambiguous lineage,急性未明系列白血病,zh-CN
+acute graft versus host disease,急性移植物抗宿主病,zh-CN
+acute aplastic anemia,急性再生障碍性贫血,zh-CN
+acute promyelocytic leukemia,急性早幼粒细胞白血病,zh-CN
+acute promyelocytic leukemia with PML-RARA,急性早幼粒细胞白血病伴PML-RARA,zh-CN
+hexokinase deficiency,己糖激酶缺陷症,zh-CN
+secondary myelofibrosis,继发性骨髓纤维化,zh-CN
+secondary immune thrombocytopenia,继发性免疫性血小板减少症,zh-CN
+secondary hemophagocytic syndrome,继发性噬血细胞综合征,zh-CN
+accelerated phase,加速期,zh-CN
+familial lecithin cholesterol acyltransferase deficiency,家族性卵磷脂胆固醇酰基转移酶缺陷症,zh-CN
+familial platelet syndrome,家族性血小板综合征,zh-CN
+methylmalonic aciduria with hyperhomocysteinemia,甲基丙二酸尿症合并高同型半胱氨酸血症,zh-CN
+cystinosis,胱氨酸症,zh-CN
+methylmalonic acidemia with hyperhomocysteinemia,甲基丙二酸血症合并高同型半胱氨酸血症,zh-CN
+pseudothrombocytopenia,假性血小板减少症,zh-CN
+plasmablastic lymphoma,浆母细胞淋巴瘤,zh-CN
+plasma cell leukemia,浆细胞白血病,zh-CN
+plasma cell neoplasm,浆细胞肿瘤,zh-CN
+plasma cell neoplasm with paraneoplastic syndrome,浆细胞肿瘤伴副肿瘤综合征,zh-CN
+nodular lymphocyte predominant Hodgkin lymphoma,结节性淋巴细胞为主型霍奇金淋巴瘤,zh-CN
+nodular sclerosis classic Hodgkin lymphoma,结节硬化型经典霍奇金淋巴瘤,zh-CN
+extranodal NK/T cell lymphoma,结外NK/T细胞淋巴瘤,鼻型,zh-CN
+nasal type,结外NK/T细胞淋巴瘤,鼻型,zh-CN
+extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue,结外黏膜相关淋巴组织边缘区淋巴瘤,zh-CN
+classic Hodgkin lymphoma,经典霍奇金淋巴瘤,zh-CN
+classic Hodgkin lymphoma post-transplant lymphoproliferative disorder,经典霍奇金淋巴瘤移植后淋巴增殖性疾病,zh-CN
+macrocythemia,巨红细胞性,zh-CN
+Bernard-Soulier syndrome,巨血小板综合征,zh-CN
+megaloblastic anemia,巨幼细胞贫血,zh-CN
+antithrombin deficiency,抗凝血酶缺陷症,zh-CN
+anticoagulation therapy,抗凝治疗,zh-CN
+antithrombotic therapy,抗血栓治疗,zh-CN
+clonal myeloid disease,克隆性髓系疾病,zh-CN
+Letterer-Siwe disease,莱特勒-西韦病,zh-CN
+Langerhans cell sarcoma,朗格汉斯细胞肉瘤,zh-CN
+cold-autoantibody type autoimmune hemolytic anemia,冷抗体型自身免疫性溶血性贫血,zh-CN
+febrile neutropenia,粒细胞性少伴发热,zh-CN
+dysgranulopoiesis,粒细胞生成障碍,zh-CN
+sickle cell anemia,镰状细胞贫血,zh-CN
+lymphoplasmacytic lymphoma,淋巴浆细胞淋巴瘤,zh-CN
+LPL,淋巴浆细胞淋巴瘤,zh-CN
+nodal marginal zone lymphoma,淋巴结边缘区淋巴瘤,zh-CN
+lymphoma-associated hemophagocytic syndrome (HPS),淋巴瘤相关噬血细胞综合征,zh-CN
+lymphomatoid papulosis,淋巴瘤样丘疹病,zh-CN
+lymphocytopenia,淋巴细胞减少,zh-CN
+lymphocyte-depleted classic Hodgkin lymphoma,淋巴细胞消减型经典霍奇金淋巴瘤,zh-CN
+lymphocytosis,淋巴细胞增多,zh-CN
+triose phosphate isomerase deficiency,磷酸丙糖异构酶缺陷症,zh-CN
+phosphoglycerate kinase deficiency,磷酸甘油酸激酶缺乏症,zh-CN
+phosphofructokinase deficiency,磷酸果糖激酶缺陷症,zh-CN
+phosphohexokinase deficiency,磷酸己糖激酶缺乏症,zh-CN
+phosphoglucisomerase deficiency,磷酸葡萄糖异构酶缺陷症,zh-CN
+ovalocytosis,卵圆形红细胞症,zh-CN
+chloroma,绿色瘤,zh-CN
+follicular dendritic cell sarcoma,滤泡树突细胞肉瘤,zh-CN
+follicular T cell lymphoma,滤泡T细胞淋巴瘤,zh-CN
+chronic lymphoproliferative disorder of NK cell,慢性NK细胞淋巴增殖性疾病,zh-CN
+anemia of chronic disease,慢性病贫血,zh-CN
+chronic nonspecific myelofibrosis,慢性非特异性骨髓纤维化,zh-CN
+chronic myelo-monocytic leukemia,慢性粒-单核细胞白血病,zh-CN
+chronic lymphocytic leukemia,慢性淋巴细胞白血病,zh-CN
+chronic lymphocytic leukemia/small lymphocytic lymphoma,慢性淋巴细胞白血病/小淋巴细胞淋巴瘤,zh-CN
+chronic lymphocytic proliferative disease,慢性淋巴细胞增殖性疾病,zh-CN
+chronic phase,慢性期,zh-CN
+chronic eosinophilic leukemia,慢性嗜酸性粒细胞白血病,非特指型,zh-CN
+chronic myelogenous leukemia,慢性髓系白血病,BCR-ABL1阳性,zh-CN
+BCR-ABL1 positive,慢性髓系白血病,BCR-ABL1阳性,zh-CN
+chronic idiopathic myelofibrosis,慢性特发性骨髓纤维化,zh-CN
+diffuse large B cell lymphoma associated with chronic inflammation,慢性炎症相关弥漫大B细胞淋巴瘤,zh-CN
+chronic primary immune thrombocytopenia,慢性原发性免疫性血小板减少症,zh-CN
+chronic aplastic anemia,慢性再生障碍性贫血,zh-CN
+hairy cell leukemia,毛细胞白血病,zh-CN
+hairy cell leukemia variant,毛细胞白血病变异型,zh-CN
+smouldering plasma cell myeloma,冒烟性浆细胞骨髓瘤,zh-CN
+smouldering systemic mastocytosis,冒烟性系统性肥大细胞增多症,zh-CN
+diffuse large B cell lymphoma,弥漫大B细胞淋巴瘤,非特指型,zh-CN
+disseminated intravascular coagulation,弥散性血管内凝血,zh-CN
+pyrimidine 5'-nucleotide enzyme deficiency,嘧啶5'-核苷酸酶缺陷症,zh-CN
+immunization,免疫接种,zh-CN
+immunologic tolerance,免疫耐受,zh-CN
+immunoglobulin light chain amyloidosis,免疫球蛋白轻链淀粉样变性,zh-CN
+immunodeficiency,免疫缺陷,zh-CN
+immunodeficiency associated lymphoproliferative disease,免疫缺陷相关淋巴增殖性疾病,zh-CN
+immune-related adverse event,免疫相关不良事件,zh-CN
+immune hemolytic anemia,免疫性溶血性贫血,zh-CN
+immune cytopenia,免疫性血细胞减少症,zh-CN
+immune thrombocytopenia,免疫性血小板减少症,zh-CN
+immunosuppression,免疫抑制,zh-CN
+blastoid mantle cell lymphoma,母细胞性套细胞淋巴瘤,zh-CN
+blastic plasmacytoid dendritic cell neoplasm,母细胞性浆细胞样树突细胞肿瘤,zh-CN
+refractory leukemia,难治性白血病,zh-CN
+refractory primary immune thrombocytopenia,难治性原发性免疫性血小板减少症,zh-CN
+prothrombin deficiency [syndrome],凝血酶原缺陷[症],zh-CN
+reject reaction,排斥反应,zh-CN
+cutaneous mastocytosis,皮肤肥大细胞增多症,zh-CN
+subcutaneous panniculitis-like T cell lymphoma,皮下脂膜炎样T细胞淋巴瘤,zh-CN
+splenomegaly,脾大,zh-CN
+splenic sequestration,脾隔离症,zh-CN
+hyposplenism,脾功能减退症,zh-CN
+splenic B cell lymphoma/leukemia,脾脏B细胞淋巴瘤/白血病,不能分类,zh-CN
+splenic diffuse red pulp small B cell lymphoma,脾脏弥漫性红髓小B细胞淋巴瘤,zh-CN
+anemia,贫血,zh-CN
+anemia and thrombocytopenia,贫血及血小板减少,zh-CN
+glucose-6-phosphate dehydrogenase deficiency,葡萄糖-6-磷酸脱氢酶缺乏症,zh-CN
+glucose phosphate isomerase deficiency,葡萄糖磷酸异构酶缺陷症,zh-CN
+Plummer-Vinson syndrome,普卢默-文森综合征,zh-CN
+common variable immunodeficiency disease,普通变异型免疫缺陷病,zh-CN
+other ambiguous lineage leukemia,其他系别不明白血病,zh-CN
+other iatrogenic immunodeficiency-associated lymphoproliferative disorders,其他医源性免疫缺陷相关淋巴增殖性疾病,zh-CN
+umbilical cord blood hematopoietic stem cell transplantation,脐带血造血干细胞移植,zh-CN
+aggressive NK cell leukemia,侵袭性NK细胞白血病,zh-CN
+aggressive lymphoma,侵袭性淋巴瘤,zh-CN
+aggressive systemic mastocytosis,侵袭性系统性肥大细胞增多症,zh-CN
+light chain and heavy chain deposition disease,轻链和重链沉积病,zh-CN
+myeloablative hematopoietic stem cell transplantation,清髓性造血干细胞移植,zh-CN
+spherocytosis,球形[红]细胞增多症,zh-CN
+pancytopenia,全血细胞减少症,zh-CN
+aldolase deficiency,醛缩酶缺陷症,zh-CN
+iron deficient erythropoiesis,缺铁性红细胞生成,zh-CN
+iron deficiency anemia,缺铁性贫血,zh-CN
+IDA,缺铁性贫血,zh-CN
+hemolysis,溶血,zh-CN
+hemolytic crisis,溶血危象,zh-CN
+haemolytic anemia,溶血性贫血,zh-CN
+breast implant-associated anaplastic large cell lymphoma,乳房植入物相关性大细胞淋巴瘤,zh-CN
+monoclonal gammopathy of renal significance,肾意义的单克隆丙球蛋白病,zh-CN
+duodenal-type follicular lymphoma,十二指肠型滤泡淋巴瘤,zh-CN
+eosinophilic granuloma,嗜酸性粒细胞肉芽肿,zh-CN
+hypereosinophilic syndrome,嗜酸性粒细胞增多综合征,zh-CN
+hemophagocytic lymphohistiocytosis,噬血细胞性淋巴组织细胞增生症,zh-CN
+hemophagocytic syndrome,噬血细胞综合征,zh-CN
+post-transfusion purpura,输血后紫癜,zh-CN
+transfusion-associated graft versus host disease,输血相关移植物抗宿主病,zh-CN
+double/triple hit lymphoma,双/三打击淋巴瘤,zh-CN
+double-expressor lymphoma,双表达淋巴瘤,zh-CN
+hydroa vacciniforme-like lymphoproliferative disorder,水痘疫苗样淋巴细胞增殖性疾病,zh-CN
+extramedullary leukemia,髓外白血病,zh-CN
+extramedullary relapse,髓外复发,zh-CN
+myeloid/lymphoid neoplasm with rearrangement of FGFR1,髓系或淋巴组织肿瘤伴FGFR1基因重排,zh-CN
+myeloid/lymphoid neoplasm with PCM1-JAK2,髓系或淋巴组织肿瘤伴PCM1-JAK2异常,zh-CN
+myeloid/lymphoid neoplasm with rearrangement of PDGFRA,髓系或淋巴组织肿瘤伴PDGFRA基因重排,zh-CN
+myeloid/lymphoid neoplasm with rearrangement of PDGFRB,髓系或淋巴组织肿瘤伴PDGFRB基因重排,zh-CN
+myeloid/lymphoid neoplasm with eosinophilia and rearrangement of PDGFRA,髓系或淋巴组织肿瘤伴嗜酸性粒细胞增多和PDGFRA,PDGFRB,FGFR1或PCM1-JAK2基因异常,zh-CN
+PDGFRB,髓系或淋巴组织肿瘤伴嗜酸性粒细胞增多和PDGFRA,PDGFRB,FGFR1或PCM1-JAK2基因异常,zh-CN
+FGFR1,髓系或淋巴组织肿瘤伴嗜酸性粒细胞增多和PDGFRA,PDGFRB,FGFR1或PCM1-JAK2基因异常,zh-CN
+or with PCM1-JAK2,髓系或淋巴组织肿瘤伴嗜酸性粒细胞增多和PDGFRA,PDGFRB,FGFR1或PCM1-JAK2基因异常,zh-CN
+myeloid proliferation associated with Down syndrome,唐氏综合征相关髓系增殖症,zh-CN
+glycogen storage disease type Ⅺ,糖原贮积病Ⅺ型,zh-CN
+mantle cell lymphoma,套细胞淋巴瘤,zh-CN
+idiopathic hypereosinophilic syndrome,特发性高嗜酸性粒细胞综合征,zh-CN
+idiopathic myelofibrosis,特发性骨髓纤维化,zh-CN
+iron overload anemia,铁负荷过多性贫血,zh-CN
+sideroblastic anemia,铁粒幼细胞性贫血,zh-CN
+HLA-identical sibling allogeneic hematopoietic stem cell transplantation,同基因全合异基因造血干细胞移植,zh-CN
+allograft,同种异体移植物,zh-CN
+elliptocytosis anemia,椭圆形红细胞贫血,zh-CN
+peripheral T cell lymphoma,外周T细胞淋巴瘤,非特指型,zh-CN
+peripheral blood hematopoietic stem cell transplantation,外周造血干细胞移植,zh-CN
+complete donor cell chimerism,完全供者细胞嵌合体,zh-CN
+complete remission,完全缓解,zh-CN
+complete cytogenetic response,完全细胞遗传学反应,zh-CN
+complete cytogenetic remission,完全细胞遗传学缓解,zh-CN
+complete hematologic response,完全血液学反应,zh-CN
+Wiskott-Aldrich syndrome,威斯科特-奥尔德里奇综合征,zh-CN
+WAS,威斯科特-奥尔德里奇综合征,zh-CN
+minimal residual disease,微小残留病变,zh-CN
+minor cytogenetic response,微小细胞遗传学反应,zh-CN
+dysfibrinogenemia,异常纤维蛋白原血症,zh-CN
+allogeneic peripheral blood hematopoietic stem cell transplantation,异基因外周血造血干细胞移植,zh-CN
+thrombophilia,易栓症,zh-CN
+IgM monoclonal gammopathy of undetermined significance,意义未明的IgM型单克隆丙种球蛋白病,zh-CN
+monoclonal gammopathy of undetermined significance,意义未明的单克隆丙种球蛋白病,zh-CN
+non-IgM monoclonal gammopathy of undetermined significance,意义未明的非IgM型单克隆丙种球蛋白病,zh-CN
+idiopathic cytopenia of undetermined significance,意义未明的特发性血细胞减少症,zh-CN
+combined deficiency of factor V and Ⅷ,因子V和Ⅷ联合缺陷症,zh-CN
+prolymphocytic leukemia,幼淋细胞白血病,zh-CN
+protoporphyria,原卟啉病,zh-CN
+primary immune thrombocytopenia,原发免疫性血小板减少症,zh-CN
+primary amyloidosis,原发性淀粉样变性,zh-CN
+primary myelofibrosis,原发性骨髓纤维化,zh-CN
+primary immunodeficiency disease,原发性免疫缺陷病,zh-CN
+primary cutaneous CD30+ T cell lymphoproliferative disorder,原发性皮肤CD30阳性T细胞淋巴增殖性疾病,zh-CN
+primary cutaneous CD4+ small/medium T cell lymphoproliferative disorder,原发性皮肤CD4阳性小/中等大小T细胞淋巴增殖性疾病,zh-CN
+primary cutaneous CD8+ aggressive epidermotropic cytotoxic T cell lymphoma,原发性皮肤CD8阳性侵袭表皮细胞毒性T细胞淋巴瘤,zh-CN
+primary cutaneous gamma delta T cell lymphoma,原发性皮肤γδT细胞淋巴瘤,zh-CN
+primary cutaneous anaplastic large cell lymphoma,原发性皮肤间变性大细胞淋巴瘤,zh-CN
+primary cutaneous follicle center lymphoma,原发性皮肤滤泡中心淋巴瘤,zh-CN
+primary cutaneous diffuse large B cell lymphoma,原发性皮肤弥漫大B细胞淋巴瘤,腿型,zh-CN
+leg type,原发性皮肤弥漫大B细胞淋巴瘤,腿型,zh-CN
+rare subtype,原发性皮肤外周T细胞淋巴瘤,罕见类型,zh-CN
+primary cutaneous acral CD8+ T cell lymphoma,原发性皮肤肢端CD8阳性T细胞淋巴瘤,zh-CN
+primary effusion lymphoma,原发性渗出性淋巴瘤,zh-CN
+primary hemophagocytic syndrome,原发性噬血细胞综合征,zh-CN
+essential thrombocytosis,原发性血小板增多症,zh-CN
+primary central nervous system diffuse large B cell lymphoma,原发性中枢神经系统弥漫大B细胞淋巴瘤,zh-CN
+primary mediastinal (thymic) large B cell lymphoma,原发性纵隔(胸腺)大B细胞淋巴瘤,zh-CN
+hemolysis in situ,原位溶血,zh-CN
+in situ mantle cell neoplasia,原位套细胞淋巴瘤,zh-CN
+aplastic crisis,再生障碍危象,zh-CN
+aplastic anemia,再生障碍性贫血,zh-CN
+early precursor B cell acute lymphoblastic leukemia,早期前体B淋巴细胞白血病,zh-CN
+early precursor T cell acute lymphoblastic leukemia,早期前体T淋巴细胞白血病,zh-CN
+dysplastic anemia,增生不良性贫血,zh-CN
+hyperplastic anemia,增生性贫血,zh-CN
+paroxysmal nocturnal hemoglobinuria,阵发性睡眠性血红蛋白尿症,zh-CN
+normocytic anemia,正细胞贫血,zh-CN
+normocytic and normochromic anemia,正细胞正色素性贫血,zh-CN
+poor graft function,植入功能不良,zh-CN
+interdigitating dendritic cell sarcoma,指状突树突细胞肉瘤,zh-CN
+therapy-related myelodysplastic syndrome,治疗相关骨髓增生异常综合征,zh-CN
+t-MDS,治疗相关骨髓增生异常综合征,zh-CN
+therapy-related acute myeloid leukemia,治疗相关急性髓系白血病,zh-CN
+therapy-related myeloid neoplasm,治疗相关髓系肿瘤,zh-CN
+therapeutic plateletpheresis,治疗性血小板单采,zh-CN
+neutropenia,中性粒细胞减少,zh-CN
+neutrophilia,中性粒细胞增多症,zh-CN
+tumor-associated hemophagocytic syndrome (HPS),肿瘤相关噬血细胞综合征,zh-CN
+severe thrombocytopenia,重度血小板减少症,zh-CN
+severe primary immune thrombocytopenia,重度原发性免疫性血小板减少症,zh-CN
+severe aplastic anemia,重型再生障碍性贫血,zh-CN
+severe aplastic anemia type Ⅰ,重型再生障碍性贫血Ⅰ型,zh-CN
+cyclic neutropenia,周期性中性粒细胞减少症,zh-CN
+thalassemia,珠蛋白生成障碍性贫血,zh-CN
+autoimmune disease,自身免疫性疾病,zh-CN
+autoimmune hemolytic anemia,自身免疫性溶血性贫血,zh-CN
+AIHA,自身免疫性溶血性贫血,zh-CN
+autoimmune thrombocytopenic purpura,自身免疫性血小板减少性紫癜,zh-CN
+autologous bone marrow transplantation,自体骨髓移植,zh-CN
+autologous hematopoietic stem cell transplantation,自体造血干细胞移植,zh-CN
+autologous graft,自体造血干细胞,zh-CN
+histiocytic and dendritic cell neoplasm,组织细胞和树突状细胞肿瘤,zh-CN
+histiocytic sarcoma,组织细胞肉瘤,zh-CN
+histiocytosis X,组织细胞增生症X,zh-CN
+histologic transformation,组织学转化,zh-CN
+haemorrhage,出血,zh-CN
+hemorrhagic spot,出血点,zh-CN
+maldevelopment,发育不良,zh-CN
+angular cheilosis,口角干裂,zh-CN
+ecchymoma,皮下血肿,zh-CN
+anorexia,食欲减退,zh-CN
+marasmus,消瘦,zh-CN
+bloody bulla,血疱,zh-CN
+T cell depletion,T细胞去除,zh-CN
+leukapheresis,白细胞单采术,zh-CN
+blood component transfusion,成分输血,zh-CN
+donor lymphocyte infusion,供者淋巴细胞输注,zh-CN
+bone marrow collection,骨髓采集术,zh-CN
+bone marrow aspiration,骨髓穿刺,zh-CN
+bone marrow stem cell harvest,骨髓干细胞采集,zh-CN
+bone marrow transplantation,骨髓移植,zh-CN
+intravenous immune globulin,静脉注射免疫球蛋白,zh-CN
+antiplatelet therapy,抗血小板治疗,zh-CN
+infusion of coagulation factors,凝血因子输注,zh-CN
+cord blood transplantation,脐血移植,zh-CN
+thrombolytic therapy,溶栓疗法,zh-CN
+leukocyte-depleted erythrocyte transfusion,输注去白细胞红细胞,zh-CN
+ineffective hematopoiesis,无效造血,zh-CN
+cell therapy,细胞治疗,zh-CN
+fine needle aspiration,细针穿刺,zh-CN
+FNA,细针穿刺,zh-CN
+plateletpheresis,血小板单采术,zh-CN
+platelet transfusion,血小板输注,zh-CN
+allogenic bone marrow transplantation,异基因骨髓移植,zh-CN
+allogeneic hematopoietic stem cell transplantation,异基因造血干细胞移植,zh-CN
+hematopoietic stem cell harvest,造血干细胞采集,zh-CN
+hematopoietic stem cell transplantation,造血干细胞移植,zh-CN
+hemostasis,止血,zh-CN
+autologous hematopoietic stem cell harvest,自体造血干细胞采集,zh-CN
+Perls stain,Perls染色,zh-CN
+complement lysis sensitivity test,补体溶血敏感试验,zh-CN
+monoclonal antibody-specific immobilization of platelet antigen,单克隆抗体特异性捕获血小板抗原试验,zh-CN
+MAIPA,单克隆抗体特异性捕获血小板抗原试验,zh-CN
+protein electrophoresis,蛋白电泳,zh-CN
+high performance liquid chromatography,高效液相色谱法,zh-CN
+HPLC,高效液相色谱法,zh-CN
+peroxidase stain,过氧化物酶染色,zh-CN
+immunoperoxidase technique,过氧化物免疫酶标法,zh-CN
+genome sequencing,基因组测序,zh-CN
+Giemsa stain,吉姆萨染色,zh-CN
+toluidine blue correction test,甲苯胺蓝纠正试验,zh-CN
+indirect Coombs test,间接抗人球蛋白试验,zh-CN
+crossmatching,交叉配血,zh-CN
+polymerase chain reaction,聚合酶链反应,zh-CN
+PCR,聚合酶链反应,zh-CN
+Coombs test,抗人球蛋白试验,zh-CN
+lupus anticoagulant assay,狼疮抗凝物试验,zh-CN
+flow cytometry,流式细胞术,zh-CN
+Romanowsky stain,罗氏染色,zh-CN
+capillary fragility test,毛细血管脆性试验,zh-CN
+immunophenotype,免疫分型,zh-CN
+immuno-fixed electrophoresis,免疫固定电泳,zh-CN
+immunohistochemical stain,免疫细胞化学染色,zh-CN
+immunohistochemistry stain,免疫组织化学染色,zh-CN
+activity of thrombin activated fibrinolysis inhibitor assay,凝血酶激活的纤溶抑制物活性测定,zh-CN
+coagulation factor Ⅷ inhibitor assay,凝血因子Ⅷ抑制物试验,zh-CN
+qualitative test of coagulation factor Ⅻ,凝血因子Ⅻ定性试验,zh-CN
+coagulation factor Ⅻ subunit antigen test,凝血因子Ⅻ亚基抗原测定,zh-CN
+chromosome karyotyping,染色体核型分析,zh-CN
+chromosome banding,染色体显带,zh-CN
+ristocetin-induced platelet aggregation,瑞斯托菌素诱发血小板聚集反应,zh-CN
+cobra venom factor (CoF) hemolysis test,蛇毒因子溶血试验,zh-CN
+haematoxylin and eosin staining,苏木精-伊红染色,zh-CN
+acid phosphatase stain,酸性磷酸酶染色,zh-CN
+sucrose solution hemolysis test,糖水溶血试验,zh-CN
+peripheral blood smear,外周血涂片,zh-CN
+Schilling test,希林试验,zh-CN
+cytochemical stain,细胞化学染色,zh-CN
+cytogenetic analysis,细胞遗传学分析,zh-CN
+serum/urine free-light chain assay,血/尿游离轻链定量,zh-CN
+haemoglobin electrophoresis,血红蛋白电泳测定,zh-CN
+plasma 6-keto-prostaglandin F1α (6-keto-PGF1α) test,血浆6-酮-前列腺素F1α,zh-CN
+plasma D-dimer test,血浆D-二聚体测定,zh-CN
+plasma protein C activity test,血浆蛋白C活性测定,zh-CN
+plasma antithrombin activity test,血浆抗凝血酶Ⅲ活性试验,zh-CN
+plasma protamine sulfate paracoagulation test,血浆硫酸鱼精蛋白副凝固试验,zh-CN
+plasma endothelin-1 (ET-1) test,血浆内皮素-1测定,zh-CN
+plasma thrombomodulin antigen test,血浆凝血酶调节蛋白抗原测定,zh-CN
+complex of plasma thrombin-antithrombin test,血浆凝血酶-抗凝血酶复合物测定,zh-CN
+quantitative measurement of plasma heparin and low molecular weight heparin,血浆普通肝素和低分子肝素定量测定,zh-CN
+plasma plasminogen activity test,血浆纤溶酶原活性测定,zh-CN
+plasma fibrinogen degradation product test,血浆纤维蛋白原降解产物测定,zh-CN
+plasma factor Ⅱ、V、Ⅶ、X coagulant activity test,血浆因子Ⅱ、V、Ⅶ、X促凝活性测定,zh-CN
+plasma factor Ⅷ、Ⅸ、Ⅺ、Ⅻ coagulant activity test,血浆因子Ⅷ、Ⅸ、Ⅺ、Ⅻ促凝活性测定,zh-CN
+plasma factor Xa inhibition test,血浆因子Xa抑制试验,zh-CN
+plasma tissue factor activity test,血浆组织因子活性测定,zh-CN
+serum immunoglobulin quantitative assay,血清免疫球蛋白定量,zh-CN
+platelet agglutination test,血小板聚集试验,zh-CN
+platelet adhesion test,血小板黏附试验,zh-CN
+platelet-associated antibody characterization assay,血小板相关抗体特性检测技术,zh-CN
+platelet-associated immunoglobulin test,血小板相关免疫球蛋白测定,zh-CN
+platelet immunofluorescence test,血小板荧光免疫检验法,zh-CN
+PIFT,血小板荧光免疫检验法,zh-CN
+fluorescence in situ hybridization,荧光原位杂交,zh-CN
+FISH,荧光原位杂交,zh-CN
+in situ hybridization,原位杂交,zh-CN
+direct Coombs test,直接抗人球蛋白实验,zh-CN
+tissue factor pathway inhibitor activity assay,组织因子途径抑制物活性测定,zh-CN
