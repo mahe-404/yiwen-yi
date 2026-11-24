@@ -1,6 +1,6 @@
 # 把卫健委《常用临床医学名词(2023版)》42217 条转成沉浸式翻译术语库格式
 $ErrorActionPreference = 'Stop'
-$root = 'D:\脚本项目\_imt-research'
+$root = Split-Path -Parent $PSScriptRoot   # 仓库根（脚本在 src/ 下）
 $src  = Join-Path $root 'src\nhc_clinical_terms.json'
 $out  = Join-Path $root 'glossary\nhc'
 New-Item -ItemType Directory -Force -Path $out | Out-Null

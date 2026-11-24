@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$root = 'D:\脚本项目\_imt-research'
+$root = Split-Path -Parent $PSScriptRoot   # 仓库根（脚本在 src/ 下）
 $gl   = Join-Path $root 'glossary'
 
 # ---------- 1. 收集原始条目 ----------

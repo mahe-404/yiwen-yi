@@ -3,8 +3,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const GLOSSARY = 'D:\\脚本项目\\_imt-research\\glossary';
-const OUT = 'D:\\脚本项目\\_imt-research\\extension\\data';
+// 按本文件位置推目录，别写死绝对路径 —— 别人 clone 到哪儿都能跑
+const GLOSSARY = path.resolve(__dirname, '..', 'glossary');
+const OUT = path.resolve(__dirname, 'data');
 
 function readCsv(file) {
   const txt = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '');

@@ -46,7 +46,7 @@ python cli.py install-extension
 
 ```
 检测到 Edge
-  扩展目录  D:\脚本项目\_imt-research\extension
+  扩展目录  D:\你放的位置\extension
   当前状态  已安装（ID ifbigkjjgchbogkgmicdbooommfljmkf）
   按 --yes 处理：直接重新加载
   正在关闭浏览器 … 已关闭

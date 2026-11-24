@@ -206,7 +206,10 @@ if __name__ == "__main__":
     import sys
     import time
 
-    d = sys.argv[1] if len(sys.argv) > 1 else r"D:\脚本项目\_imt-research\glossary"
+    # 默认读仓库根下的 glossary/，按本文件位置推，不写死绝对路径
+    d = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "glossary"
+    )
     t0 = time.time()
     idx = load_index(d)
     print(f"术语 {len(idx)} 条，构建 {time.time() - t0:.2f}s")
