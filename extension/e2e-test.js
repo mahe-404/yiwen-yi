@@ -8,7 +8,7 @@ const path = require('path');
 const EDGE = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const EXT = __dirname;
 const PORT = 9227;
-const WEB = 8899;
+const WEB = Number(process.env.MTR_E2E_PORT || 8899);  // 端口被占时用 MTR_E2E_PORT 换一个
 const PROFILE = path.join(os.tmpdir(), 'mtr-e2e2-' + Date.now());
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

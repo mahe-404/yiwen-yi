@@ -28,3 +28,10 @@ x135/
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# ---- 测试产物 ----
+tests/_out/
+tests/_cli_out/
+tests/*.log
+tests/_cache_test.sqlite
+glossary/_扩展安装结果.html

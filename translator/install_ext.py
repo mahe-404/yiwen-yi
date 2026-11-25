@@ -247,6 +247,19 @@ def launch_with_extension(
 
 # ---------------------------------------------------------------- 主流程
 
+def _ask(prompt: str) -> str:
+    """读一行确认；非交互环境按「不继续」处理。
+
+    没有这层保护时，管道 / 计划任务 / 被别的脚本 subprocess 调起来的情况下，
+    `input()` 拿不到 stdin 会抛 EOFError，整个安装流程直接崩在这里。
+    """
+    try:
+        return input(prompt).strip().lower()
+    except EOFError:
+        print()
+        return ""
+
+
 def install(
     ext_dir: str,
     *,
@@ -277,13 +290,13 @@ def install(
             if assume_yes:
                 log("  按 --yes 处理：直接重新加载")
             else:
-                again = input("  已经装好了，要重新加载一次吗（改了代码后用）？[y/N] ").strip().lower()
+                again = _ask("  已经装好了，要重新加载一次吗（改了代码后用）？[y/N] ")
                 if again != "y":
                     continue
 
         if b.running and not assume_yes:
             log("\n  安装需要重启浏览器，标签页会自动恢复（未保存的表单会丢）。")
-            ans = input("  继续？[y/N] ").strip().lower()
+            ans = _ask("  继续？[y/N] ")
             if ans != "y":
                 log("  已跳过")
                 return 1

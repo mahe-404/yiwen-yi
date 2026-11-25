@@ -42,10 +42,26 @@ def main(argv: list[str] | None = None) -> int:
         from install_ext import install
 
         ext_dir = os.path.abspath(os.path.join(HERE, "..", "extension"))
-        for a in argv[1:]:
+        browser = None
+        rest = argv[1:]
+        i = 0
+        # 逐个走，认出 --browser 的值 —— 早先的写法把所有非 -- 开头的词都当目录，
+        # 于是 `install-extension --browser chrome` 会把 "chrome" 当扩展目录，
+        # 报「这个目录里没有 manifest.json」。
+        while i < len(rest):
+            a = rest[i]
+            if a == "--browser" and i + 1 < len(rest):
+                browser = rest[i + 1]
+                i += 2
+                continue
             if not a.startswith("--"):
                 ext_dir = a
-        browser = next((argv[i + 1] for i, a in enumerate(argv) if a == "--browser" and i + 1 < len(argv)), None)
+            i += 1
+        if not browser:
+            browser = next(
+                (argv[i + 1] for i, a in enumerate(argv) if a == "--browser" and i + 1 < len(argv)),
+                None,
+            )
         return install(
             ext_dir,
             browser_name=browser,
