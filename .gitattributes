@@ -1,0 +1,12 @@
+# 统一行尾：仓库内存 LF，.bat 例外（批处理要 CRLF）
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=lf
+*.csv text eol=lf
+*.png binary
+*.ico binary
+*.zip binary
+*.npy binary
+*.npz binary
+*.pdf binary
