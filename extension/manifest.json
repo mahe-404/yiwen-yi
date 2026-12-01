@@ -1,19 +1,33 @@
 {
   "manifest_version": 3,
   "name": "医文译 · 医学网页翻译",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "用自己的 DeepSeek Key 翻译医学文献页面，41,969 条术语本地匹配并强制注入",
-  "permissions": ["storage", "activeTab", "scripting", "contextMenus"],
-  "host_permissions": ["https://api.deepseek.com/*"],
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
   "background": {
     "service_worker": "background.js",
     "type": "module"
   },
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
-      "js": ["lib/terms.js", "content.js"],
-      "css": ["content.css"],
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "lib/terms.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
       "run_at": "document_idle",
       "all_frames": false
     }
@@ -25,8 +39,13 @@
   "options_page": "options.html",
   "web_accessible_resources": [
     {
-      "resources": ["data/glossary.json", "data/glossary-lite.json"],
-      "matches": ["<all_urls>"]
+      "resources": [
+        "data/glossary.json",
+        "data/glossary-lite.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
     }
   ],
   "icons": {
@@ -35,7 +54,3 @@
     "128": "icons/icon128.png"
   }
 }
-
-
-
-
