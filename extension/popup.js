@@ -31,7 +31,7 @@ async function send(action) {
 // 初始化
 (async () => {
   const cfg = await chrome.storage.local.get({ apiKey: '', glossary: 'full' });
-  $('#termCount').textContent = cfg.glossary === 'lite' ? '精简库 2,260 条' : '全库 41,627 条';
+  $('#termCount').textContent = cfg.glossary === 'lite' ? '精简库 2,602 条' : '全库 41,969 条';
   if (!cfg.apiKey) {
     $('#keyState').textContent = '未配置 Key';
     $('#keyState').style.color = '#b91c1c';

@@ -9,6 +9,7 @@ $order = @(
     @{ f = '药品中英对照_zh-CN.csv';        cat = '药品' }
     @{ f = '生物医学基础_扩展_zh-CN.csv';   cat = '生物学 · 医学相关' }
     @{ f = 'biology_扩展_zh-CN.csv';        cat = '生物学 · 医学相关' }
+    @{ f = '生物学_扩展_zh-CN.csv';          cat = '生物学 · 基础' }
     @{ f = 'medical_ext_zh-CN.csv';         cat = '通用临床 · 精编' }
 )
 

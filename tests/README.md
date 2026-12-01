@@ -38,7 +38,7 @@ node tests\test_workbench.js
 
 | 文件 | 覆盖 |
 |---|---|
-| `test_engine.py` | 术语库 41,627 条；长术语剪枝、短词边界（rat 不命中 rate）、缩写大小写（PCR/pcr）、复数回退；md 代码块与表格不翻、行内代码占位保护；html 跳过 script/style/pre/nav/footer/svg；pdf 抽取；超长段落切分；dry-run 三件套输出；真 HTTP 下的术语注入、缓存命中、并发、QPS 限速、429 重试、500 失败统计、token 累计 |
+| `test_engine.py` | 术语库 41,969 条；长术语剪枝、短词边界（rat 不命中 rate）、缩写大小写（PCR/pcr）、复数回退；md 代码块与表格不翻、行内代码占位保护；html 跳过 script/style/pre/nav/footer/svg；pdf 抽取；超长段落切分；dry-run 三件套输出；真 HTTP 下的术语注入、缓存命中、并发、QPS 限速、429 重试、500 失败统计、token 累计 |
 | `test_api.py` | 首屏与静态资源；`/api/info`；扩展检测；语义召回（中英文查询、CORS、空查询）；翻译任务全流程；三种下载；文件上传；空内容/未知任务等错误分支 |
 | `test_cli.py` | 正常翻译、`--dry-run`、`--max-chars/--workers/--qps/--model`、多文件、缺 Key、文件不存在、缓存命中与 `--no-cache`、`install-extension` 参数解析 |
 | `ext-e2e-translate.js` | 无头 Edge 加载扩展 → 写配置（Key + baseUrl 指向 mock）→ 打开测试页 → 断言译文注入、库里译法生效、原文保留 |

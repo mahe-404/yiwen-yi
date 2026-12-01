@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "医文译 · 医学网页翻译",
   "version": "0.2.3",
-  "description": "用自己的 DeepSeek Key 翻译医学文献页面，41,627 条术语本地匹配并强制注入",
+  "description": "用自己的 DeepSeek Key 翻译医学文献页面，41,969 条术语本地匹配并强制注入",
   "permissions": ["storage", "activeTab", "scripting", "contextMenus"],
   "host_permissions": ["https://api.deepseek.com/*"],
   "background": {

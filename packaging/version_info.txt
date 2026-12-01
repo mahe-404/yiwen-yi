@@ -21,7 +21,7 @@ VSVersionInfo(
         StringStruct('OriginalFilename', '医文译.exe'),
         StringStruct('ProductName', '医文译'),
         StringStruct('ProductVersion', '1.0.0.0'),
-        StringStruct('Comments', '本地术语库 41,627 条；用你自己的 DeepSeek Key 翻译医学文献'),
+        StringStruct('Comments', '本地术语库 41,969 条；用你自己的 DeepSeek Key 翻译医学文献'),
       ]),
     ]),
     VarFileInfo([VarStruct('Translation', [2052, 1200])]),

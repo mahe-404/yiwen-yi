@@ -27,7 +27,7 @@ r = requests.get(B + "/", timeout=11)
 check("首页", r.status_code == 200 and "extBtn" in r.text, f"{len(r.text)}B")
 
 info = requests.get(B + "/api/info", timeout=11).json()
-check("术语库加载", info.get("terms") == 41627, f"terms={info.get('terms')}")
+check("术语库加载", info.get("terms") == 41969, f"terms={info.get('terms')}")
 check("术语库指向包内", "glossary" in info.get("glossary_dir", ""), info.get("glossary_dir", ""))
 
 ext = requests.get(B + "/api/extension", timeout=31).json()

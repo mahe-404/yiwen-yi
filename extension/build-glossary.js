@@ -28,6 +28,7 @@ const lite = new Map();
 
 // 精编 / 基础高频 / 生物 / 药品 / 通路 进 lite
 for (const f of ['基础高频_zh-CN.csv', '生物医学基础_扩展_zh-CN.csv', 'biology_扩展_zh-CN.csv',
+                 '生物学_扩展_zh-CN.csv',
                  '药品中英对照_zh-CN.csv', '通路与机制_zh-CN.csv', 'medical_ext_zh-CN.csv']) {
   const p = path.join(GLOSSARY, f);
   if (!fs.existsSync(p)) continue;

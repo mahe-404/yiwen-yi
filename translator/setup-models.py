@@ -89,7 +89,7 @@ def build_index(log=print) -> bool:
     if INDEX.is_file():
         log(f"  ✓ 向量表已存在 ({human(INDEX.stat().st_size)})")
         return True
-    log("  构建向量表（41,627 条 × 2 侧，约 8 分钟）…")
+    log("  构建向量表（41,969 条 × 2 侧，约 8 分钟）…")
     sys.path.insert(0, str(HERE))
     try:
         import semantic

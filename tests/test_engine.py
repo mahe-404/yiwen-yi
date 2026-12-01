@@ -88,7 +88,7 @@ def client(mode_ref: str = "good", **kw) -> DeepSeekClient:
 def test_terms() -> None:
     group("A 术语库与匹配")
     idx = load_index(str(GLOSSARY))
-    check("A1 库条数 41,627", len(idx) == 41627, f"实际 {len(idx)}")
+    check("A1 库条数 41,969", len(idx) == 41969, f"实际 {len(idx)}")
 
     pairs = idx.match_pairs("patients with chronic kidney disease")
     d = dict(pairs)

@@ -64,7 +64,7 @@ def test_meta() -> None:
     check("E8 静态资源路由可用", r.status_code == 200, str(r.status_code))
 
     info = requests.get(BASE + "/api/info", timeout=15).json()
-    check("E9 术语条数 41,627", info.get("terms") == 41627, str(info.get("terms")))
+    check("E9 术语条数 41,969", info.get("terms") == 41969, str(info.get("terms")))
     check("E10 返回模型名", bool(info.get("model")), str(info.get("model")))
     check("E11 返回接口地址", "base_url" in info, str(info))
     check("E12 has_key 反映配置真值", info.get("has_key") is True, str(info.get("has_key")))

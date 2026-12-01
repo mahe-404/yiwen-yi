@@ -182,7 +182,7 @@ def setup_models(mirror: str = "https://hf-mirror.com") -> int:
         print(f"  [OK] {rel}  {out.stat().st_size/1e6:.0f} MB")
 
     print()
-    print("  建索引（41,627 条 × 2 侧，约 8 分钟）…")
+    print("  建索引（41,969 条 × 2 侧，约 8 分钟）…")
     sys.path.insert(0, str(bundled_dir()))
     os.environ["MTERMS_HOME"] = str(home)
     try:

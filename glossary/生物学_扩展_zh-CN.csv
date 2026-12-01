@@ -1,0 +1,352 @@
+source,target,tgt_lng
+# 分子生物学：中心法则与基因调控
+DNA repair,DNA修复,zh-CN
+double-strand break,双链断裂,zh-CN
+homologous recombination repair,同源重组修复,zh-CN
+transcriptional regulation,转录调控,zh-CN
+post-transcriptional regulation,转录后调控,zh-CN
+translational regulation,翻译水平调控,zh-CN
+insulator element,绝缘子元件,zh-CN
+operator,操纵基因,zh-CN
+operon,操纵子,zh-CN
+repressor,阻遏蛋白,zh-CN
+transcriptional activator,转录激活因子,zh-CN
+start codon,起始密码子,zh-CN
+stop codon,终止密码子,zh-CN
+RNA splicing,RNA剪接,zh-CN
+exon skipping,外显子跳跃,zh-CN
+ribosome binding site,核糖体结合位点,zh-CN
+aminoacyl-tRNA,氨酰tRNA,zh-CN
+peptide bond,肽键,zh-CN
+dephosphorylation,去磷酸化,zh-CN
+deubiquitination,去泛素化,zh-CN
+molecular chaperone,分子伴侣,zh-CN
+protein folding,蛋白质折叠,zh-CN
+misfolded protein,错误折叠蛋白,zh-CN
+protein aggregation,蛋白聚集,zh-CN
+antisense RNA,反义RNA,zh-CN
+CRISPR,CRISPR,zh-CN
+CRISPR-Cas9,CRISPR-Cas9,zh-CN
+base editing,碱基编辑,zh-CN
+prime editing,先导编辑,zh-CN
+knock-in,敲入,zh-CN
+transgene,转基因,zh-CN
+expression vector,表达载体,zh-CN
+episome,附加体,zh-CN
+epigenetic modification,表观遗传修饰,zh-CN
+chromatin remodeling,染色质重塑,zh-CN
+genomic imprinting,基因组印记,zh-CN
+X chromosome inactivation,X染色体失活,zh-CN
+dosage compensation,剂量补偿,zh-CN
+response element,应答元件,zh-CN
+locus control region,基因座控制区,zh-CN
+topologically associating domain,拓扑关联结构域,zh-CN
+nuclear receptor,核受体,zh-CN
+G protein-coupled receptor,G蛋白偶联受体,zh-CN
+receptor tyrosine kinase,受体酪氨酸激酶,zh-CN
+MAPK cascade,MAPK级联,zh-CN
+Wnt signaling,Wnt信号,zh-CN
+Notch signaling,Notch信号,zh-CN
+Hedgehog signaling,Hedgehog信号,zh-CN
+JAK-STAT pathway,JAK-STAT通路,zh-CN
+NF-kB pathway,NF-κB通路,zh-CN
+mTOR pathway,mTOR通路,zh-CN
+# 细胞生物学：结构与过程
+lipid bilayer,脂双层,zh-CN
+integral membrane protein,整联膜蛋白,zh-CN
+transmembrane protein,跨膜蛋白,zh-CN
+ion channel,离子通道,zh-CN
+transporter,转运体,zh-CN
+aquaporin,水通道蛋白,zh-CN
+pinocytosis,胞饮,zh-CN
+receptor-mediated endocytosis,受体介导的胞吞,zh-CN
+mitophagy,线粒体自噬,zh-CN
+interphase,分裂间期,zh-CN
+prophase,前期,zh-CN
+metaphase,中期,zh-CN
+anaphase,后期,zh-CN
+telophase,末期,zh-CN
+cytokinesis,胞质分裂,zh-CN
+centrosome,中心体,zh-CN
+centriole,中心粒,zh-CN
+kinetochore,动粒,zh-CN
+cohesin,黏连蛋白,zh-CN
+condensin,凝缩蛋白,zh-CN
+spindle assembly checkpoint,纺锤体组装检查点,zh-CN
+microfilament,微丝,zh-CN
+actin,肌动蛋白,zh-CN
+myosin,肌球蛋白,zh-CN
+kinesin,驱动蛋白,zh-CN
+dynein,动力蛋白,zh-CN
+pseudopodium,伪足,zh-CN
+desmosome,桥粒,zh-CN
+basement membrane,基底膜,zh-CN
+integrin,整合素,zh-CN
+cadherin,钙黏蛋白,zh-CN
+selectin,选择素,zh-CN
+cell adhesion molecule,细胞黏附分子,zh-CN
+glycocalyx,糖萼,zh-CN
+mitochondrion,线粒体,zh-CN
+mitochondrial DNA,线粒体DNA,zh-CN
+rough endoplasmic reticulum,粗面内质网,zh-CN
+smooth endoplasmic reticulum,滑面内质网,zh-CN
+transport vesicle,转运囊泡,zh-CN
+nuclear envelope,核被膜,zh-CN
+nuclear pore,核孔,zh-CN
+nucleoid,拟核,zh-CN
+nucleosome,核小体,zh-CN
+heterochromatin,异染色质,zh-CN
+euchromatin,常染色质,zh-CN
+polyploidy,多倍体,zh-CN
+primary cell,原代细胞,zh-CN
+immortalized cell,永生化细胞,zh-CN
+progenitor cell,祖细胞,zh-CN
+pluripotency,多能性,zh-CN
+totipotency,全能性,zh-CN
+cell differentiation,细胞分化,zh-CN
+dedifferentiation,去分化,zh-CN
+transdifferentiation,转分化,zh-CN
+epithelial-mesenchymal transition,上皮-间质转化,zh-CN
+cell migration,细胞迁移,zh-CN
+cell invasion,细胞侵袭,zh-CN
+cell proliferation,细胞增殖,zh-CN
+contact inhibition,接触抑制,zh-CN
+replicative senescence,复制性衰老,zh-CN
+# 遗传学：变异与遗传方式
+point mutation,点突变,zh-CN
+splice site mutation,剪接位点突变,zh-CN
+structural variant,结构变异,zh-CN
+recombination,重组,zh-CN
+meiotic recombination,减数分裂重组,zh-CN
+crossing over,交叉,zh-CN
+independent assortment,自由组合,zh-CN
+Mendelian inheritance,孟德尔遗传,zh-CN
+X-linked inheritance,X连锁遗传,zh-CN
+expressivity,表现度,zh-CN
+epistasis,上位效应,zh-CN
+pleiotropy,多效性,zh-CN
+de novo mutation,新发突变,zh-CN
+founder mutation,奠基者突变,zh-CN
+driver mutation,驱动突变,zh-CN
+passenger mutation,乘客突变,zh-CN
+oncogene,癌基因,zh-CN
+proto-oncogene,原癌基因,zh-CN
+tumor suppressor gene,抑癌基因,zh-CN
+tumor mutational burden,肿瘤突变负荷,zh-CN
+microsatellite instability,微卫星不稳定性,zh-CN
+chromosomal instability,染色体不稳定性,zh-CN
+synthetic lethality,合成致死,zh-CN
+gene dosage,基因剂量,zh-CN
+genetic background,遗传背景,zh-CN
+inbred strain,近交系,zh-CN
+backcross,回交,zh-CN
+quantitative trait locus,数量性状位点,zh-CN
+polygenic,多基因,zh-CN
+heritability,遗传力,zh-CN
+proband,先证者,zh-CN
+consanguinity,近亲婚配,zh-CN
+wild type,野生型,zh-CN
+# 生物化学：代谢与酶学
+glycogenolysis,糖原分解,zh-CN
+glycogenesis,糖原合成,zh-CN
+citric acid cycle,柠檬酸循环,zh-CN
+Krebs cycle,Krebs循环,zh-CN
+electron transport chain,电子传递链,zh-CN
+ATP synthase,ATP合酶,zh-CN
+substrate-level phosphorylation,底物水平磷酸化,zh-CN
+cholesterol synthesis,胆固醇合成,zh-CN
+transamination,转氨基作用,zh-CN
+deamination,脱氨基作用,zh-CN
+glucuronidation,葡萄糖醛酸化,zh-CN
+enzyme kinetics,酶动力学,zh-CN
+catalytic efficiency,催化效率,zh-CN
+turnover number,转换数,zh-CN
+prosthetic group,辅基,zh-CN
+feedback inhibition,反馈抑制,zh-CN
+rate-limiting step,限速步骤,zh-CN
+activation energy,活化能,zh-CN
+renaturation,复性,zh-CN
+substrate specificity,底物特异性,zh-CN
+binding affinity,结合亲和力,zh-CN
+protein domain,蛋白结构域,zh-CN
+sequence motif,序列基序,zh-CN
+coiled coil,卷曲螺旋,zh-CN
+van der Waals force,范德华力,zh-CN
+amyloid,淀粉样蛋白,zh-CN
+protein-protein interaction,蛋白质相互作用,zh-CN
+allosteric site,变构位点,zh-CN
+# 微生物学
+bacterium,细菌,zh-CN
+archaeon,古菌,zh-CN
+archaea,古菌,zh-CN
+fungi,真菌,zh-CN
+mold,霉菌,zh-CN
+protozoan,原生动物,zh-CN
+helminth,蠕虫,zh-CN
+virion,病毒颗粒,zh-CN
+capsid,衣壳,zh-CN
+bacteriophage,噬菌体,zh-CN
+bacterial conjugation,细菌接合,zh-CN
+competent cell,感受态细胞,zh-CN
+quorum sensing,群体感应,zh-CN
+colony-forming unit,菌落形成单位,zh-CN
+log phase,对数期,zh-CN
+stationary phase,稳定期,zh-CN
+lag phase,迟缓期,zh-CN
+pilus,菌毛,zh-CN
+peptidoglycan,肽聚糖,zh-CN
+lipopolysaccharide,脂多糖,zh-CN
+bacterial outer membrane,细菌外膜,zh-CN
+antibiotic resistance,抗生素耐药,zh-CN
+antibiogram,药敏谱,zh-CN
+bacterial strain,菌株,zh-CN
+clinical isolate,临床分离株,zh-CN
+serotype,血清型,zh-CN
+pathogenicity island,致病岛,zh-CN
+virulence factor,毒力因子,zh-CN
+superantigen,超抗原,zh-CN
+microbiota,微生物群,zh-CN
+dysbiosis,菌群失调,zh-CN
+commensal,共生菌,zh-CN
+# 免疫学
+T cell,T细胞,zh-CN
+B cell,B细胞,zh-CN
+helper T cell,辅助性T细胞,zh-CN
+cytotoxic T cell,细胞毒性T细胞,zh-CN
+regulatory T cell,调节性T细胞,zh-CN
+memory T cell,记忆T细胞,zh-CN
+naive T cell,初始T细胞,zh-CN
+eosinophil,嗜酸性粒细胞,zh-CN
+basophil,嗜碱性粒细胞,zh-CN
+hapten,半抗原,zh-CN
+transforming growth factor,转化生长因子,zh-CN
+colony-stimulating factor,集落刺激因子,zh-CN
+antigen processing,抗原加工,zh-CN
+complement system,补体系统,zh-CN
+antibody-dependent cell-mediated cytotoxicity,抗体依赖细胞介导的细胞毒作用,zh-CN
+clonal selection,克隆选择,zh-CN
+immune privilege,免疫豁免,zh-CN
+cell-mediated immunity,细胞免疫,zh-CN
+inflammasome,炎症小体,zh-CN
+pattern recognition receptor,模式识别受体,zh-CN
+toll-like receptor,Toll样受体,zh-CN
+pathogen-associated molecular pattern,病原体相关分子模式,zh-CN
+damage-associated molecular pattern,损伤相关分子模式,zh-CN
+checkpoint inhibitor,检查点抑制剂,zh-CN
+chimeric antigen receptor,嵌合抗原受体,zh-CN
+humanized antibody,人源化抗体,zh-CN
+# 进化与生态（原库完全空白）
+natural selection,自然选择,zh-CN
+sexual selection,性选择,zh-CN
+directional selection,定向选择,zh-CN
+stabilizing selection,稳定化选择,zh-CN
+disruptive selection,分裂性选择,zh-CN
+fitness,适应度,zh-CN
+adaptive radiation,适应辐射,zh-CN
+convergent evolution,趋同进化,zh-CN
+divergent evolution,趋异进化,zh-CN
+parallel evolution,平行进化,zh-CN
+homology,同源性,zh-CN
+analogy,同功,zh-CN
+homoplasy,同塑性,zh-CN
+phylogeny,系统发育,zh-CN
+phylogenetic tree,系统发育树,zh-CN
+clade,支系,zh-CN
+cladistics,分支系统学,zh-CN
+taxonomy,分类学,zh-CN
+taxon,分类单元,zh-CN
+binomial nomenclature,双名法,zh-CN
+speciation,物种形成,zh-CN
+allopatric speciation,异域物种形成,zh-CN
+sympatric speciation,同域物种形成,zh-CN
+reproductive isolation,生殖隔离,zh-CN
+gene flow,基因流,zh-CN
+genetic drift,遗传漂变,zh-CN
+founder effect,奠基者效应,zh-CN
+bottleneck effect,瓶颈效应,zh-CN
+effective population size,有效群体大小,zh-CN
+molecular clock,分子钟,zh-CN
+coevolution,协同进化,zh-CN
+red queen hypothesis,红皇后假说,zh-CN
+ecosystem,生态系统,zh-CN
+biome,生物群系,zh-CN
+habitat,生境,zh-CN
+ecological niche,生态位,zh-CN
+biodiversity,生物多样性,zh-CN
+species richness,物种丰富度,zh-CN
+keystone species,关键种,zh-CN
+trophic level,营养级,zh-CN
+food web,食物网,zh-CN
+primary productivity,初级生产力,zh-CN
+biogeochemical cycle,生物地球化学循环,zh-CN
+carrying capacity,环境容纳量,zh-CN
+population dynamics,种群动态,zh-CN
+community ecology,群落生态学,zh-CN
+symbiosis,共生,zh-CN
+mutualism,互利共生,zh-CN
+commensalism,偏利共生,zh-CN
+parasitism,寄生,zh-CN
+predation,捕食,zh-CN
+ecological succession,生态演替,zh-CN
+ecosystem services,生态系统服务,zh-CN
+anthropogenic,人为的,zh-CN
+extinction,灭绝,zh-CN
+endangered species,濒危物种,zh-CN
+# 实验技术与模型生物
+tandem mass tag,串联质量标签,zh-CN
+whole-genome sequencing,全基因组测序,zh-CN
+whole-exome sequencing,全外显子组测序,zh-CN
+RNA sequencing,RNA测序,zh-CN
+single-cell RNA sequencing,单细胞RNA测序,zh-CN
+Sanger sequencing,Sanger测序,zh-CN
+X-ray crystallography,X射线晶体学,zh-CN
+electroporation,电穿孔,zh-CN
+lipofection,脂质体转染,zh-CN
+spheroid,球状体,zh-CN
+patient-derived xenograft,患者来源异种移植,zh-CN
+syngeneic model,同基因模型,zh-CN
+Drosophila,果蝇,zh-CN
+C. elegans,秀丽隐杆线虫,zh-CN
+HeLa cell,HeLa细胞,zh-CN
+HEK293 cell,HEK293细胞,zh-CN
+Chinese hamster ovary cell,中国仓鼠卵巢细胞,zh-CN
+# 拉丁不规则复数（医学文献高频，原库只有复数形式）
+nuclei,核,zh-CN
+stimulus,刺激,zh-CN
+stimuli,刺激,zh-CN
+locus,位点,zh-CN
+loci,位点,zh-CN
+criterion,标准,zh-CN
+criteria,标准,zh-CN
+phenomenon,现象,zh-CN
+phenomena,现象,zh-CN
+metastases,转移灶,zh-CN
+thrombi,血栓,zh-CN
+emboli,栓子,zh-CN
+bacillus,杆菌,zh-CN
+bacilli,杆菌,zh-CN
+coccus,球菌,zh-CN
+cocci,球菌,zh-CN
+vertebra,椎骨,zh-CN
+vertebrae,椎骨,zh-CN
+diverticulum,憩室,zh-CN
+diverticula,憩室,zh-CN
+ganglia,神经节,zh-CN
+bronchi,支气管,zh-CN
+alveoli,肺泡,zh-CN
+glomerulus,肾小球,zh-CN
+glomeruli,肾小球,zh-CN
+cortices,皮质,zh-CN
+apex,尖,zh-CN
+apices,尖,zh-CN
+helix,螺旋,zh-CN
+helices,螺旋,zh-CN
+matrix,矩阵,zh-CN
+matrices,矩阵,zh-CN
+index,指数,zh-CN
+indices,指数,zh-CN
+analysis,分析,zh-CN
+analyses,分析,zh-CN
+diagnoses,诊断,zh-CN
+prognoses,预后,zh-CN
+mitotic spindle,有丝分裂纺锤体,zh-CN

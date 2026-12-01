@@ -71,7 +71,7 @@ def test_basic() -> None:
     out = fresh_out()
     r = run([str(FIX / "med.md"), "-o", str(out), "--workers", "2", "--qps", "5"])
     check("J1 正常退出（码 0）", r.returncode == 0, f"rc={r.returncode} {r.stderr[-300:]}")
-    check("J2 打印了术语库条数", "41627" in r.stdout, r.stdout[:200])
+    check("J2 打印了术语库条数", "41969" in r.stdout, r.stdout[:200])
     files = {p.suffix: p for p in out.iterdir()} if out.exists() else {}
     names = [p.name for p in out.iterdir()] if out.exists() else []
     check("J3 生成三个输出文件", len(names) >= 3, str(names))
