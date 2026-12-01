@@ -43,11 +43,48 @@ def load_config() -> dict:
     return {}
 
 
+def _split_paths(raw) -> list[str]:
+    """把 "a;b,c" / 列表 拆成路径列表（供 glossary_extra 用）。"""
+    if not raw:
+        return []
+    items = raw if isinstance(raw, (list, tuple)) else str(raw).replace(";", ",").split(",")
+    out: list[str] = []
+    for p in items:
+        p = str(p).strip().strip('"').strip("'")
+        if p:
+            out.append(os.path.expanduser(p))
+    return out
+
+
+def _extra_glossary_conf() -> tuple[list[str], bool]:
+    """读取额外术语库配置。
+
+    优先级：环境变量 > config.json。
+    YIWENYI_GLOSSARY_EXTRA      多个路径用 ; 或 , 分隔
+    YIWENYI_GLOSSARY_EXTRA_WINS 1/true/yes 表示额外库可覆盖主库译法
+    """
+    cfg = load_config()
+    raw = os.environ.get("YIWENYI_GLOSSARY_EXTRA") or cfg.get("glossary_extra")
+    extra = _split_paths(raw)
+    wins_raw = os.environ.get("YIWENYI_GLOSSARY_EXTRA_WINS")
+    if wins_raw is None:
+        wins = bool(cfg.get("glossary_extra_wins", False))
+    else:
+        wins = wins_raw.strip().lower() in ("1", "true", "yes", "on")
+    return extra, wins
+
+
 def get_index(glossary_dir: str):
     global _INDEX
     with _INDEX_LOCK:
         if _INDEX is None:
-            _INDEX = load_index(glossary_dir)
+            extra, wins = _extra_glossary_conf()
+            if extra:
+                mode = "覆盖主库" if wins else "仅补充，主库优先"
+                print(f"[术语] 额外术语库 {len(extra)} 处（{mode}）：")
+                for p in extra:
+                    print(f"       {p}")
+            _INDEX = load_index(glossary_dir, extra=extra or None, extra_first=wins)
         return _INDEX
 
 

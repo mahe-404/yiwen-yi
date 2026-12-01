@@ -4,5 +4,7 @@
   "base_url": "https://api.deepseek.com",
   "workers": 4,
   "qps": 3,
-  "max_chars": 1600
+  "max_chars": 1600,
+  "glossary_extra": [],
+  "glossary_extra_wins": false
 }

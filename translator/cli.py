@@ -72,6 +72,19 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("inputs", nargs="*", help="待译文件：txt / md / html / pdf")
     ap.add_argument("-o", "--out", default=os.path.join(HERE, "out"), help="输出目录")
     ap.add_argument("--glossary", default=DEFAULT_GLOSSARY, help="术语库目录")
+    ap.add_argument(
+        "--glossary-extra",
+        action="append",
+        default=None,
+        metavar="PATH",
+        help="额外术语库（目录或 CSV 文件，可重复；也支持 ; 或 , 分隔多个）。"
+             "仅本次翻译生效，不写入主库——用于专题/领域术语按需加载。",
+    )
+    ap.add_argument(
+        "--glossary-extra-wins",
+        action="store_true",
+        help="让额外术语库覆盖主库的同名译法。默认只补充、不覆盖（主库优先）。",
+    )
     ap.add_argument("--api-key", default=None)
     ap.add_argument("--model", default=None)
     ap.add_argument("--base-url", default=None)
@@ -99,8 +112,34 @@ def main(argv: list[str] | None = None) -> int:
         print("缺少 API Key：设置环境变量 DEEPSEEK_API_KEY，或在 translator/config.json 里填 api_key。", file=sys.stderr)
         return 2
 
+    extra_glossaries: list[str] = []
+    for item in args.glossary_extra or []:
+        for piece in item.replace(";", ",").split(","):
+            piece = piece.strip()
+            if piece:
+                extra_glossaries.append(piece)
+    # 命令行没给就回落到 config.json 的 glossary_extra
+    if not extra_glossaries:
+        raw_extra = cfg.get("glossary_extra")
+        if raw_extra:
+            items = (
+                raw_extra
+                if isinstance(raw_extra, (list, tuple))
+                else str(raw_extra).replace(";", ",").split(",")
+            )
+            extra_glossaries = [str(p).strip() for p in items if str(p).strip()]
+    extra_wins = bool(args.glossary_extra_wins or cfg.get("glossary_extra_wins", False))
+
     print(f"加载术语库 … {args.glossary}")
-    index = load_index(args.glossary)
+    if extra_glossaries:
+        mode = "覆盖主库" if extra_wins else "仅补充，主库优先"
+        for p in extra_glossaries:
+            print(f"  + 额外术语库：{p}  [{mode}]")
+    index = load_index(
+        args.glossary,
+        extra=extra_glossaries or None,
+        extra_first=extra_wins,
+    )
     print(f"  术语 {len(index)} 条")
 
     client = DeepSeekClient(
