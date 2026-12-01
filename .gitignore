@@ -4,8 +4,9 @@ translator/dist/
 _pkg_lite/
 _pkg_full/
 医文译-*.zip
-医文译-免安装版-*/
-医文译-语义版-*/
+# 发行包解压出来的目录（949 MB，谁解压谁本地留着就好）
+医文译-*/
+医文译-*/*/
 
 # ---- 模型与向量表（875 MB，用 setup-models.py 重建，不进版本库）----
 translator/models/*

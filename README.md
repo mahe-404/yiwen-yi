@@ -166,5 +166,20 @@ python packaging\smoke-test.py
 
 代码 MIT，见 [LICENSE](LICENSE)。
 
+### 术语数据
+
 `glossary/` 里的术语数据整理自公开的医学名词标准（国家卫健委《常用临床医学名词（2023 年版）》
-等），仅用于辅助阅读与翻译参考，不作为临床诊断或用药依据。
+等），仅用于辅助阅读与翻译参考，**不作为临床诊断、用药或任何医疗决策的依据**。
+
+同一英文对应多个中文的条目已整组丢弃（宁可缺，不错译），但机器整理难免有错漏 ——
+拿去用在正式场合前请自行核对。若相关权利方对收录有异议，请开 issue，会立即删除对应数据。
+
+### 第三方组件
+
+- **bge-m3** 语义模型：BAAI 发布，MIT 许可。本仓库不分发权重（542 MB），
+  由 `setup-models.py` 从 [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3) 拉取
+  ONNX 量化版（同一许可）。完整版发行包里包含了它，再分发时请保留此说明。
+- **NHC / ICD-10 / MeSH** 原始词表（`src/`）：分别来自国家卫健委、WHO、美国国家医学图书馆的公开数据。
+- Python 侧依赖 Flask、requests、pypdf、lxml、numpy、onnxruntime、tokenizers；
+  浏览器扩展无第三方运行时依赖。各自遵循其原始许可。
+
