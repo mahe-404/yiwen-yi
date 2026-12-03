@@ -175,19 +175,24 @@ class DeepSeekClient:
         *,
         system_prompt: str,
         terms: list[tuple[str, str]],
+        context: str = "",
     ) -> tuple[str, bool]:
-        """返回 (译文, 是否命中缓存)。"""
+        """返回 (译文, 是否命中缓存)。
+
+        context: 上一段原文的尾部，仅用于让模型接上指代与术语，
+                 不翻译、不输出。缓存 key 包含它，避免跨上下文误复用。
+        """
         if self.dry_run:
             return f"【模拟译文】{text}", False
 
         ck = None
         if self.cache:
-            ck = Cache.key(self.model, system_prompt, text, terms)
+            ck = Cache.key(self.model, system_prompt, (context + "\x00" if context else "") + text, terms)
             hit = self.cache.get(ck)
             if hit is not None:
                 return hit, True
 
-        user = build_user_message(text, terms)
+        user = build_user_message(text, terms, context)
         out = self.chat(system_prompt, user)
         out = out.strip()
         if self.cache and ck:
@@ -195,17 +200,22 @@ class DeepSeekClient:
         return out, False
 
 
-def build_user_message(text: str, terms: list[tuple[str, str]]) -> str:
-    if not terms:
-        return text
-    lines = "\n".join(f"{a} = {b}" for a, b in terms)
-    return (
-        "【术语表】以下英文术语在本段中必须严格使用其后给出的中文译法，"
-        "不得改写、不得另译：\n"
-        f"{lines}\n\n"
-        "【原文】\n"
-        f"{text}"
-    )
+def build_user_message(text: str, terms: list[tuple[str, str]], context: str = "") -> str:
+    parts: list[str] = []
+    if context:
+        parts.append(
+            "【上文（仅供理解语境与指代，不要翻译，不要出现在输出里）】\n"
+            f"{context}\n"
+        )
+    if terms:
+        lines = "\n".join(f"{a} = {b}" for a, b in terms)
+        parts.append(
+            "【术语表】以下英文术语在本段中必须严格使用其后给出的中文译法，"
+            "不得改写、不得另译：\n"
+            f"{lines}\n"
+        )
+    parts.append("【原文】\n" + text)
+    return "\n".join(parts)
 
 
 SYSTEM_PROMPT = """你是一名医学文献翻译专家，服务于中文医学研究者。

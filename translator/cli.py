@@ -90,6 +90,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--base-url", default=None)
     ap.add_argument("--workers", type=int, default=None)
     ap.add_argument("--max-chars", type=int, default=None, help="单块最大字符数")
+    ap.add_argument("--context-chars", type=int, default=None, help="传给模型的上一段原文尾部字符数，0=关闭（默认 280）")
     ap.add_argument("--qps", type=float, default=None, help="每秒请求数上限")
     ap.add_argument("--no-cache", action="store_true")
     ap.add_argument("--dry-run", action="store_true", help="不调 API，只验证管线")
@@ -101,6 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     base_url = args.base_url or cfg.get("base_url") or DEFAULT_BASE
     workers = args.workers or int(cfg.get("workers", 4))
     max_chars = args.max_chars or int(cfg.get("max_chars", 1600))
+    context_chars = args.context_chars if args.context_chars is not None else int(cfg.get("context_chars", 280))
     qps = args.qps if args.qps is not None else float(cfg.get("qps", 3.0))
     cache_path = None if args.no_cache else (cfg.get("cache_path") or os.path.join(HERE, ".cache.sqlite"))
     key = resolve_key(args.api_key, cfg)
@@ -161,7 +163,7 @@ def main(argv: list[str] | None = None) -> int:
 
         job = translate_document(
             path, index, client,
-            max_chars=max_chars, max_workers=workers, progress=show,
+            max_chars=max_chars, max_workers=workers, context_chars=context_chars, progress=show,
         )
         paths = save_outputs(job, args.out, stem, title=stem)
         print(

@@ -74,6 +74,7 @@ def translate_document(
     max_chars: int = 1600,
     max_workers: int = 4,
     system_prompt: str = SYSTEM_PROMPT,
+    context_chars: int = 280,
     progress: Progress = _noop,
 ) -> JobResult:
     t0 = time.time()
@@ -88,6 +89,17 @@ def translate_document(
         if not b.translate:
             results[b.idx].translated = b.text
 
+    # 前文语境：按文档顺序取上一段的尾部，供模型接上指代与术语。
+    # 原文是静态的，不依赖译文，因此不影响并发。
+    ctx_map: dict[int, str] = {}
+    if context_chars > 0:
+        for i, b in enumerate(todo):
+            if i == 0:
+                continue
+            tail = todo[i - 1].masked().strip()
+            if tail:
+                ctx_map[b.idx] = tail[-context_chars:]
+
     done = 0
     lock_holder = {"n": 0}
 
@@ -95,7 +107,10 @@ def translate_document(
         nonlocal done
         pairs = index.match_pairs(b.masked())
         try:
-            out, cached = client.translate(b.masked(), system_prompt=system_prompt, terms=pairs)
+            out, cached = client.translate(
+                b.masked(), system_prompt=system_prompt, terms=pairs,
+                context=ctx_map.get(b.idx, ""),
+            )
             out = Block.unmask(out, b.protected)
         except Exception as exc:  # 单块失败不拖垮整篇
             results[b.idx].error = str(exc)
@@ -141,7 +156,9 @@ def render_bilingual(job: JobResult, title: str = "") -> str:
             continue
         if b.kind == "heading":
             lvl = b.level or 2
-            lines += [f"{'#' * lvl} {r.translated or b.text}", ""]
+            quoted = "\n".join("> " + ln for ln in b.text.splitlines())
+            # 标题也输出原文对照：解析端才能还原层级与双语标题
+            lines += [quoted, "", f"{'#' * lvl} {r.translated or b.text}", ""]
             continue
         if r.error:
             lines += [f"> {b.text}", "", f"*[翻译失败：{r.error}]*", ""]
